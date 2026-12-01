@@ -153,6 +153,14 @@
 .oms-portal .portal-footer { background:#151629; border-color:#444259; color:#e5e3f3; }
 .oms-portal .portal-footer .brand, .oms-portal .footer-links a { color:#f3f0fb; }
 .oms-portal .footer-layout p { color:#c9c5df; }
+@keyframes intern-mindspec-mark {
+  0%, 100% { transform: rotate(0deg) scale(1); opacity: .9; }
+  45% { transform: rotate(4deg) scale(1.08); opacity: 1; }
+  70% { transform: rotate(-3deg) scale(.98); opacity: .96; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .oms-portal .brand-motion { animation: none; }
+}
 @media(max-width:1050px) {
   .oms-portal .portal-wrap { width:91%; }
   .oms-portal .hero-copy h1 { font-size:clamp(53px,6.7vw,74px); }
@@ -201,11 +209,3 @@
 }
 .oms-portal .tool-section { position: relative; }
 .oms-portal #tool-hsqc { position: absolute; top: 0; }
-@keyframes intern-mindspec-mark {
-  0%, 100% { transform: rotate(0deg) scale(1); opacity: .9; }
-  45% { transform: rotate(4deg) scale(1.08); opacity: 1; }
-  70% { transform: rotate(-3deg) scale(.98); opacity: .96; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .oms-portal .brand-motion { animation: none; }
-}

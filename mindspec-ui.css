@@ -1,0 +1,433 @@
+/* MindSpec · 书生·识谱 — Upgraded Workspace & Live Agent Harness Chat UI */
+
+.oms-portal .tool-section {
+  background: linear-gradient(180deg, #f6f8fc 0%, #eef2f9 100%);
+}
+.oms-portal .tool-shell {
+  border-radius: 18px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #d5dfec;
+  box-shadow: 0 18px 46px rgba(17, 26, 48, 0.08), 0 1px 0 rgba(255, 255, 255, 0.85) inset;
+}
+.oms-portal .tool-shell-heading {
+  background: linear-gradient(90deg, #131b32 0%, #1a2644 100%);
+  color: #eef4ff;
+  border-bottom: 1px solid rgba(132, 160, 212, 0.24);
+  padding: 13px 20px;
+}
+.oms-portal .tool-shell-heading .workspace-label {
+  color: #dbe8ff;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+.oms-portal .service-status {
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(154, 184, 236, 0.28);
+  color: #e2eeff;
+  font-size: 12px;
+}
+.oms-portal .service-status[data-ready="true"] {
+  background: rgba(34, 197, 158, 0.16);
+  border-color: rgba(74, 222, 186, 0.45);
+  color: #b7fae9;
+}
+.oms-portal .tool-tabs {
+  background: #f7f9fd;
+  border-right: 1px solid #dde6f2;
+  padding: 12px 10px;
+  gap: 6px;
+}
+.oms-portal .tool-tabs button {
+  border-radius: 10px;
+  padding: 10px 13px;
+  font-weight: 560;
+  color: #3e4d69;
+  border: 1px solid transparent;
+  transition: all 0.16s ease;
+  text-align: left;
+}
+.oms-portal .tool-tabs button:hover {
+  background: #edf3fb;
+  color: #12203b;
+}
+.oms-portal .tool-tabs button[aria-selected="true"] {
+  background: linear-gradient(135deg, #15213e 0%, #1d2f54 100%);
+  color: #ffffff;
+  border-color: #253b69;
+  box-shadow: 0 6px 16px rgba(18, 30, 58, 0.16);
+}
+.oms-portal .tool-form,
+.oms-portal .tool-response {
+  background: #ffffff;
+}
+.oms-portal .tool-form h3 {
+  font-size: 19px;
+  color: #131e38;
+  letter-spacing: -0.02em;
+  margin-bottom: 10px;
+}
+.oms-portal .tool-field {
+  font-size: 13px;
+  font-weight: 580;
+  color: #2a3954;
+}
+.oms-portal .tool-field input,
+.oms-portal .tool-field select,
+.oms-portal .tool-field textarea {
+  border: 1px solid #cbd7e8;
+  border-radius: 10px;
+  background: #fbfcfe;
+  padding: 9px 12px;
+  font-size: 13.5px;
+  color: #121c33;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+.oms-portal .tool-field input:focus,
+.oms-portal .tool-field select:focus,
+.oms-portal .tool-field textarea:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: #168c7c;
+  box-shadow: 0 0 0 3px rgba(22, 140, 124, 0.14);
+}
+.oms-portal .ms-quick-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 4px 0 10px;
+}
+.oms-portal .ms-chip {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid #cfdceb;
+  background: #f2f6fc;
+  color: #263959;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 540;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+.oms-portal .ms-chip:hover {
+  background: #15223f;
+  border-color: #15223f;
+  color: #ffffff;
+}
+.oms-portal .ms-parse-pill {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0 8px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: #edf9f5;
+  border: 1px solid #bfe8dc;
+  color: #11594b;
+  font-size: 12px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.oms-portal .ms-parse-pill.ms-parse-warn {
+  background: #fff7eb;
+  border-color: #f3d2a3;
+  color: #7c4a12;
+}
+.oms-portal .ms-integral-summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0 10px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #edf9f6, #fef6ea);
+  border: 1px solid #cde5df;
+  color: #164840;
+  font-size: 12.5px;
+  font-weight: 580;
+}
+.oms-portal .spectrum-plot {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #dce5f0;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+  padding: 6px 4px;
+}
+
+/* =========================================================
+   MindSpec Live Conversational Agent Harness Chat Studio
+   ========================================================= */
+.ms-chat-shell {
+  margin-bottom: 32px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #cfd9ea;
+  background: #ffffff;
+  box-shadow: 0 20px 54px rgba(14, 24, 48, 0.09);
+}
+.ms-chat-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 22px;
+  background: linear-gradient(135deg, #10192f 0%, #192949 100%);
+  color: #f1f6ff;
+}
+.ms-chat-title-group {
+  display: grid;
+  gap: 3px;
+}
+.ms-chat-title-group h3 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 620;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+.ms-chat-title-group p {
+  margin: 0;
+  font-size: 12.5px;
+  color: #b7c9e6;
+}
+.ms-chat-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.ms-chat-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(92, 230, 208, 0.14);
+  border: 1px solid rgba(92, 230, 208, 0.38);
+  color: #adf7ea;
+  font-size: 12px;
+  font-weight: 540;
+}
+.ms-chat-badge i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #5ce6d0;
+}
+.ms-chat-hdr-btn {
+  padding: 6px 12px;
+  border-radius: 9px;
+  border: 1px solid rgba(154, 184, 236, 0.34);
+  background: rgba(255, 255, 255, 0.08);
+  color: #e6f0ff;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 550;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.ms-chat-hdr-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+/* Collapsible API Settings Drawer */
+.ms-api-drawer {
+  padding: 16px 22px;
+  background: #f4f7fc;
+  border-bottom: 1px solid #d8e2f0;
+  display: grid;
+  gap: 10px;
+}
+.ms-api-drawer[hidden] { display: none; }
+.ms-api-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.ms-api-grid label {
+  display: grid;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #2b3c5a;
+}
+.ms-api-grid input {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #c6d4e7;
+  background: #ffffff;
+  font-size: 13px;
+  color: #131e36;
+}
+.ms-api-drawer-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+  color: #4f617f;
+}
+
+/* Message feed */
+.ms-chat-feed {
+  padding: 20px 22px;
+  min-height: 290px;
+  max-height: 540px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: linear-gradient(180deg, #fafcff 0%, #f4f7fc 100%);
+}
+.ms-msg {
+  max-width: 90%;
+  display: grid;
+  gap: 8px;
+}
+.ms-msg-user {
+  align-self: flex-end;
+}
+.ms-msg-assistant {
+  align-self: flex-start;
+  width: min(100%, 820px);
+}
+.ms-msg-role {
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #607290;
+}
+.ms-msg-user .ms-msg-role { text-align: right; }
+.ms-msg-bubble {
+  padding: 13px 16px;
+  border-radius: 15px;
+  font-size: 14px;
+  line-height: 1.6;
+  word-break: break-word;
+}
+.ms-msg-user .ms-msg-bubble {
+  background: linear-gradient(135deg, #162445 0%, #1f335d 100%);
+  color: #f4f8ff;
+  border-bottom-right-radius: 4px;
+  box-shadow: 0 6px 18px rgba(18, 32, 62, 0.14);
+}
+.ms-msg-assistant .ms-msg-bubble {
+  background: #ffffff;
+  color: #15213a;
+  border: 1px solid #d7e1ef;
+  border-bottom-left-radius: 4px;
+  box-shadow: 0 4px 16px rgba(16, 28, 54, 0.05);
+}
+.ms-msg-bubble p { margin: 0 0 8px; }
+.ms-msg-bubble p:last-child { margin-bottom: 0; }
+.ms-msg-bubble ul { margin: 4px 0 8px; padding-left: 20px; }
+.ms-msg-bubble li { margin: 3px 0; }
+.ms-msg-bubble code {
+  padding: 1px 5px;
+  border-radius: 5px;
+  background: #eef3fa;
+  font-size: 12.5px;
+  color: #193055;
+}
+.ms-msg-tools {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.ms-msg-visual {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed #d7e1ef;
+}
+.ms-msg-meta {
+  font-size: 11.5px;
+  color: #6a7c9a;
+}
+
+/* Composer */
+.ms-chat-prompts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 11px 22px;
+  background: #f6f9fe;
+  border-top: 1px solid #dfe8f4;
+}
+.ms-chat-composer {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  padding: 14px 22px 16px;
+  background: #ffffff;
+  border-top: 1px solid #e1e9f4;
+}
+.ms-chat-composer textarea {
+  flex: 1;
+  min-height: 46px;
+  max-height: 140px;
+  resize: vertical;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #c6d5e8;
+  background: #fbfcfe;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #121c33;
+}
+.ms-chat-composer textarea:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: #168c7c;
+  box-shadow: 0 0 0 3px rgba(22, 140, 124, 0.14);
+}
+.ms-chat-send {
+  padding: 11px 20px;
+  border-radius: 12px;
+  border: 0;
+  background: linear-gradient(135deg, #138575 0%, #0f6f62 100%);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 6px 16px rgba(15, 111, 98, 0.24);
+  transition: transform 0.12s ease, opacity 0.15s ease;
+}
+.ms-chat-send:hover:not(:disabled) { transform: translateY(-1px); }
+.ms-chat-send:disabled { opacity: 0.55; cursor: not-allowed; }
+.ms-try-live-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+  padding: 7px 13px;
+  border-radius: 9px;
+  border: 1px solid #168c7c;
+  background: #eefaf7;
+  color: #0e6357;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ms-try-live-btn:hover {
+  background: #138575;
+  color: #ffffff;
+}
+
+@media (max-width: 800px) {
+  .ms-api-grid { grid-template-columns: 1fr; }
+  .ms-chat-composer { flex-direction: column; align-items: stretch; }
+  .ms-chat-feed { padding: 14px; }
+  .ms-msg { max-width: 100%; }
+}
