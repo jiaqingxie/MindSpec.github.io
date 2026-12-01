@@ -25,7 +25,7 @@
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="索引" href="../genindex.html" />
     <link rel="search" title="搜索" href="../search.html" />
-    <link rel="next" title="HSQC 交叉峰预测" href="nmr-hsqc-transpeaknet.html" />
+    <link rel="next" title="质谱 MS" href="ms.html" />
     <link rel="prev" title="峰到原子的指认" href="nmr-assignment.html" /> 
 </head>
 
@@ -59,12 +59,12 @@
 <li class="toctree-l1"><a class="reference internal" href="../data/index.html">数据</a></li>
 <li class="toctree-l1 current"><a class="reference internal" href="index.html">按谱型浏览任务</a><ul class="current">
 <li class="toctree-l2 current"><a class="reference internal" href="nmr.html">核磁共振 NMR</a><ul class="current">
-<li class="toctree-l3"><a class="reference internal" href="nmr-forward-1H.html">1H 实验峰列表预测</a></li>
+<li class="toctree-l3"><a class="reference internal" href="nmr-forward-1H.html">1H 化学位移预测</a></li>
 <li class="toctree-l3"><a class="reference internal" href="nmr-forward-13C.html">13C 化学位移预测</a></li>
-<li class="toctree-l3"><a class="reference internal" href="nmr-forward-19F.html">19F 溶液化学位移预测</a></li>
-<li class="toctree-l3"><a class="reference internal" href="nmr-forward-31P.html">31P 溶液化学位移预测</a></li>
-<li class="toctree-l3"><a class="reference internal" href="nmr-forward-11B.html">11B 溶液化学位移预测</a></li>
-<li class="toctree-l3"><a class="reference internal" href="nmr-forward-29Si.html">29Si 溶液化学位移预测</a></li>
+<li class="toctree-l3"><a class="reference internal" href="nmr-forward-19F.html">19F 化学位移预测</a></li>
+<li class="toctree-l3"><a class="reference internal" href="nmr-forward-31P.html">31P 化学位移预测</a></li>
+<li class="toctree-l3"><a class="reference internal" href="nmr-forward-11B.html">11B 化学位移预测</a></li>
+<li class="toctree-l3"><a class="reference internal" href="nmr-forward-29Si.html">29Si 化学位移预测</a></li>
 <li class="toctree-l3"><a class="reference internal" href="nmr-retrieval-h-s2m.html">谱到结构检索：¹H</a></li>
 <li class="toctree-l3"><a class="reference internal" href="nmr-retrieval-h-m2s.html">结构到谱检索：¹H</a></li>
 <li class="toctree-l3"><a class="reference internal" href="nmr-generation-h.html">从 ¹H NMR 解析结构</a></li>
@@ -76,7 +76,6 @@
 <li class="toctree-l3"><a class="reference internal" href="nmr-generation-hc.html">从 ¹H + ¹³C NMR 解析结构</a></li>
 <li class="toctree-l3"><a class="reference internal" href="nmr-assignment.html">峰到原子的指认</a></li>
 <li class="toctree-l3 current"><a class="current reference internal" href="#">跨溶剂化学位移迁移</a></li>
-<li class="toctree-l3"><a class="reference internal" href="nmr-hsqc-transpeaknet.html">HSQC 交叉峰预测</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="ms.html">质谱 MS</a></li>
@@ -134,14 +133,9 @@
   
   <section class="tex2jax_ignore mathjax_ignore" id="id1">
 <h1>跨溶剂化学位移迁移<a class="headerlink" href="#id1" title="Link to this heading"></a></h1>
-<p><a class="reference internal" href="../benchmarks/nmr.html"><span class="std std-doc">扩展 NMR 评测</span></a>收录了全部留出实验位点指认、全部符合条件的跨溶剂配对，以及 2,048 候选检索。</p>
 <p>从源溶剂下的实测位移估计目标溶剂中的谱。</p>
 <section id="id2">
-<h2>扩展的跨溶剂实测配对<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
-<p>对已审核参考库中可独立预测的配对全部评测，共 46 种分子、442 对原子位移。参考检索排除查询分子。¹H 的 MAE 为 0.151 ppm，直接沿用原位移为 0.159 ppm（159 个原子）；¹³C 分别为 1.144 和 1.238 ppm（283 个原子）。另有 7 个配对的溶剂组合缺少独立参考。</p>
-</section>
-<section id="id3">
-<h2>输入是什么<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
+<h2>输入是什么<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head"><p>Field</p></th>
@@ -161,8 +155,8 @@
 </tbody>
 </table>
 </section>
-<section id="id4">
-<h2>输出是什么<a class="headerlink" href="#id4" title="Link to this heading"></a></h2>
+<section id="id3">
+<h2>输出是什么<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head"><p>Field</p></th>
@@ -179,8 +173,8 @@
 </tbody>
 </table>
 </section>
-<section id="id5">
-<h2>真实运行案例<a class="headerlink" href="#id5" title="Link to this heading"></a></h2>
+<section id="id4">
+<h2>真实运行案例<a class="headerlink" href="#id4" title="Link to this heading"></a></h2>
 <p>下面展示示例的输入、预测与参考。下载 JSON 可获取完整数值数组及更多示例。</p>
 <p><img alt="nmr.solvent_transfer actual results" src="../_images/nmr-solvent_transfer.png" /></p>
 <p><a class="reference download internal" download="" href="../_downloads/f1eabab9ce9822622f2407e084b55ec1/nmr-solvent_transfer.svg"><span class="xref download myst">SVG</span></a> · <a class="reference download internal" download="" href="../_downloads/715b0028c6a520611e681d119318c271/nmr-solvent_transfer.png"><span class="xref download myst">PNG</span></a> · <a class="reference download internal" download="" href="../_downloads/a901cec9550d2b5cfa0d338b594984a1/nmr-solvent_transfer.json"><span class="xref download myst">Full input/output JSON</span></a></p>
@@ -233,8 +227,8 @@
 </div>
 </details>
 </section>
-<section id="id6">
-<h2>实际评测结果<a class="headerlink" href="#id6" title="Link to this heading"></a></h2>
+<section id="id5">
+<h2>实际评测结果<a class="headerlink" href="#id5" title="Link to this heading"></a></h2>
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head"><p>Dataset / scope</p></th>
@@ -297,21 +291,21 @@
 </tbody>
 </table>
 </section>
-<section id="id7">
-<h2>模型与方法<a class="headerlink" href="#id7" title="Link to this heading"></a></h2>
-<p>碳默认使用拟合的岭回归校正，氢默认使用实验参考模型。参考模型检索具有两种溶剂配对测量的相似分子环境，把参考中的溶剂位移差加到查询位移上，同时返回参考分子和原子编号。</p>
+<section id="id6">
+<h2>模型与方法<a class="headerlink" href="#id6" title="Link to this heading"></a></h2>
+<p>实验参考模型检索具有两种溶剂配对测量的相似分子环境，把参考中的溶剂位移差加到查询位移上，同时返回参考分子和原子编号。</p>
 <p>分别使用 ppm 单位的 MAE 评估 H 与 C 位移。</p>
 </section>
-<section id="id8">
-<h2>复现方式<a class="headerlink" href="#id8" title="Link to this heading"></a></h2>
+<section id="id7">
+<h2>复现方式<a class="headerlink" href="#id7" title="Link to this heading"></a></h2>
 <p><a class="reference internal" href="../notebooks/nmr-solvent_transfer.html"><span class="std std-doc">Notebook with executed figures</span></a> · <a class="reference internal" href="../quickstart.html"><span class="std std-doc">Quick Start</span></a></p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>openmolspec_bench<span class="w"> </span>run<span class="w"> </span>--workspace<span class="w"> </span>/path/to/OpenMolSpec<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--tasks<span class="w"> </span>nmr.solvent_transfer<span class="w"> </span>--limit<span class="w"> </span><span class="m">8</span><span class="w"> </span>--output<span class="w"> </span>results/nmr-solvent_transfer-new.json
 </pre></div>
 </div>
 </section>
-<section id="id9">
-<h2>调用模型与微调<a class="headerlink" href="#id9" title="Link to this heading"></a></h2>
+<section id="id8">
+<h2>调用模型与微调<a class="headerlink" href="#id8" title="Link to this heading"></a></h2>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">openmolspec.benchmark</span><span class="w"> </span><span class="kn">import</span> <span class="n">Benchmark</span>
 <span class="n">benchmark</span> <span class="o">=</span> <span class="n">Benchmark</span><span class="p">(</span><span class="n">workspace</span><span class="o">=</span><span class="s1">'/path/to/workspace'</span><span class="p">,</span>
     <span class="n">python</span><span class="o">=</span><span class="s1">'/path/to/task-env/bin/python'</span><span class="p">,</span>
@@ -327,8 +321,8 @@
 </details>
 <p><a class="reference external" href="https://nmrshiftdb.nmr.uni-koeln.de/">Model implementation / 模型实现</a> · <a class="reference internal" href="../model-audit.html"><span class="std std-doc">Model review / 模型检查</span></a></p>
 </section>
-<section id="id10">
-<h2>参考文献<a class="headerlink" href="#id10" title="Link to this heading"></a></h2>
+<section id="id9">
+<h2>参考文献<a class="headerlink" href="#id9" title="Link to this heading"></a></h2>
 <ul class="simple">
 <li><p>Steinbeck, C., Krause, S. &amp; Kuhn, S. NMRShiftDB—Constructing a Free Chemical Information System with Open-Source Components. Journal of Chemical Information and Computer Sciences 43, 1733–1739 (2003). doi:10.1021/ci0341363. <a class="reference external" href="https://doi.org/10.1021/ci0341363">Source</a></p></li>
 </ul>
@@ -341,7 +335,7 @@
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="页脚">
         <a href="nmr-assignment.html" class="btn btn-neutral float-left" title="峰到原子的指认" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
-        <a href="nmr-hsqc-transpeaknet.html" class="btn btn-neutral float-right" title="HSQC 交叉峰预测" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="ms.html" class="btn btn-neutral float-right" title="质谱 MS" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>

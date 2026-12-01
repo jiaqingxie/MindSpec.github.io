@@ -20,10 +20,10 @@
    "id": "c270ff14a39c",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-11-24T10:06:53.331027Z",
-     "iopub.status.busy": "2026-11-24T10:06:53.330846Z",
-     "iopub.status.idle": "2026-11-24T10:06:53.362940Z",
-     "shell.execute_reply": "2026-11-24T10:06:53.360649Z"
+     "iopub.execute_input": "2026-11-17T20:14:31.090436Z",
+     "iopub.status.busy": "2026-11-17T20:14:31.089402Z",
+     "iopub.status.idle": "2026-11-17T20:14:31.118758Z",
+     "shell.execute_reply": "2026-11-17T20:14:31.118122Z"
     }
    },
    "outputs": [
@@ -78,10 +78,10 @@
    "id": "78e8076a1f36",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-11-24T10:06:53.366304Z",
-     "iopub.status.busy": "2026-11-24T10:06:53.365420Z",
-     "iopub.status.idle": "2026-11-24T10:06:53.373358Z",
-     "shell.execute_reply": "2026-11-24T10:06:53.372441Z"
+     "iopub.execute_input": "2026-11-17T20:14:31.121436Z",
+     "iopub.status.busy": "2026-11-17T20:14:31.121113Z",
+     "iopub.status.idle": "2026-11-17T20:14:31.125714Z",
+     "shell.execute_reply": "2026-11-17T20:14:31.124618Z"
     }
    },
    "outputs": [
@@ -313,10 +313,10 @@
    "id": "1528d1c10959",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-11-24T10:06:53.375309Z",
-     "iopub.status.busy": "2026-11-24T10:06:53.374949Z",
-     "iopub.status.idle": "2026-11-24T10:06:53.840056Z",
-     "shell.execute_reply": "2026-11-24T10:06:53.839061Z"
+     "iopub.execute_input": "2026-11-17T20:14:31.127915Z",
+     "iopub.status.busy": "2026-11-17T20:14:31.127667Z",
+     "iopub.status.idle": "2026-11-17T20:14:31.455000Z",
+     "shell.execute_reply": "2026-11-17T20:14:31.454443Z"
     }
    },
    "outputs": [
@@ -400,10 +400,10 @@
    "id": "0fdfc1c987b5",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-11-24T10:06:53.844197Z",
-     "iopub.status.busy": "2026-11-24T10:06:53.843276Z",
-     "iopub.status.idle": "2026-11-24T10:06:57.605735Z",
-     "shell.execute_reply": "2026-11-24T10:06:57.603634Z"
+     "iopub.execute_input": "2026-11-17T20:14:31.746912Z",
+     "iopub.status.busy": "2026-11-17T20:14:31.746471Z",
+     "iopub.status.idle": "2026-11-17T20:14:34.313994Z",
+     "shell.execute_reply": "2026-11-17T20:14:34.312969Z"
     }
    },
    "outputs": [
@@ -1217,8 +1217,8 @@
   ],
   "openmolspec_execution": {
    "engine": "jupyter",
-   "evaluation_index_sha256": "250e5f79ad07913c972f05b004161fc200b29763e8acc108508a0e92a4ce27b5",
-   "evidence_sha256": "5b6d11acc551d9c60a638419378e3496166445486321aaa749d817765f8e3760",
+   "evaluation_index_sha256": "8302e777ace15736883697b46976a838791c48a1c92583fee806aa011163cb7f",
+   "evidence_sha256": "ecc3503089b5f7343733e8b72b64d6676372c4616ba92a7b0c07f2e5e739901e",
    "model_execution_enabled": false,
    "scope": "real_input_output_recomputed_diagnostics_and_scientific_figures",
    "source_sha256": "53aaf29fa1b5179582818a469d359153575a0bcc5581b72860de27d6d2f3ba93",

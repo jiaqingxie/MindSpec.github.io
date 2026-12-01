@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>11B solution chemical shifts &mdash; OpenMolSpec v1.0</title>
+  <title>11B chemical shift prediction &mdash; OpenMolSpec v1.0</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
@@ -20,12 +20,14 @@
       <script src="../_static/documentation_options.js?v=f2a433a1"></script>
       <script src="../_static/doctools.js?v=9bcbadda"></script>
       <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script>window.MathJax = {"chtml": {"displayAlign": "left"}, "options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+      <script defer="defer" src="../_static/mathjax/tex-mml-chtml.js?v=cadf963e"></script>
       <script defer="defer" src="../_static/openmolspec-viewer.js?v=0bbd0e50"></script>
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="29Si solution chemical shifts" href="nmr-forward-29Si.html" />
-    <link rel="prev" title="31P solution chemical shifts" href="nmr-forward-31P.html" /> 
+    <link rel="next" title="29Si chemical shift prediction" href="nmr-forward-29Si.html" />
+    <link rel="prev" title="31P chemical shift prediction" href="nmr-forward-31P.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -58,12 +60,12 @@
 <li class="toctree-l1"><a class="reference internal" href="../data/index.html">Data</a></li>
 <li class="toctree-l1 current"><a class="reference internal" href="index.html">Tasks by spectroscopy family</a><ul class="current">
 <li class="toctree-l2 current"><a class="reference internal" href="nmr.html">NMR</a><ul class="current">
-<li class="toctree-l3"><a class="reference internal" href="nmr-forward-1H.html">1H experimental peak-list prediction</a></li>
+<li class="toctree-l3"><a class="reference internal" href="nmr-forward-1H.html">1H chemical shift prediction</a></li>
 <li class="toctree-l3"><a class="reference internal" href="nmr-forward-13C.html">13C chemical shift prediction</a></li>
-<li class="toctree-l3"><a class="reference internal" href="nmr-forward-19F.html">19F solution chemical shifts</a></li>
-<li class="toctree-l3"><a class="reference internal" href="nmr-forward-31P.html">31P solution chemical shifts</a></li>
-<li class="toctree-l3 current"><a class="current reference internal" href="#">11B solution chemical shifts</a></li>
-<li class="toctree-l3"><a class="reference internal" href="nmr-forward-29Si.html">29Si solution chemical shifts</a></li>
+<li class="toctree-l3"><a class="reference internal" href="nmr-forward-19F.html">19F chemical shift prediction</a></li>
+<li class="toctree-l3"><a class="reference internal" href="nmr-forward-31P.html">31P chemical shift prediction</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">11B chemical shift prediction</a></li>
+<li class="toctree-l3"><a class="reference internal" href="nmr-forward-29Si.html">29Si chemical shift prediction</a></li>
 <li class="toctree-l3"><a class="reference internal" href="nmr-retrieval-h-s2m.html">Spectrum-to-structure retrieval: ¹H</a></li>
 <li class="toctree-l3"><a class="reference internal" href="nmr-retrieval-h-m2s.html">Structure-to-spectrum retrieval: ¹H</a></li>
 <li class="toctree-l3"><a class="reference internal" href="nmr-generation-h.html">Structure elucidation from ¹H NMR</a></li>
@@ -75,7 +77,6 @@
 <li class="toctree-l3"><a class="reference internal" href="nmr-generation-hc.html">Structure elucidation from ¹H + ¹³C NMR</a></li>
 <li class="toctree-l3"><a class="reference internal" href="nmr-assignment.html">Peak-to-atom assignment</a></li>
 <li class="toctree-l3"><a class="reference internal" href="nmr-solvent_transfer.html">Cross-solvent chemical shift transfer</a></li>
-<li class="toctree-l3"><a class="reference internal" href="nmr-hsqc-transpeaknet.html">HSQC cross-peak prediction</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="ms.html">Mass spectrometry</a></li>
@@ -119,7 +120,7 @@
       <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
           <li class="breadcrumb-item"><a href="index.html">Tasks by spectroscopy family</a></li>
           <li class="breadcrumb-item"><a href="nmr.html">NMR</a></li>
-      <li class="breadcrumb-item active">11B solution chemical shifts</li>
+      <li class="breadcrumb-item active">11B chemical shift prediction</li>
       <li class="wy-breadcrumbs-aside">
             <a href="../_sources/tasks/nmr-forward-11B.md.txt" rel="nofollow"> View page source</a>
       </li>
@@ -131,21 +132,168 @@
              
   
   
-  <section class="tex2jax_ignore mathjax_ignore" id="b-solution-chemical-shifts">
-<h1>11B solution chemical shifts<a class="headerlink" href="#b-solution-chemical-shifts" title="Link to this heading"></a></h1>
-<p>The validation-selected model predicts chemical shifts in ppm from a SMILES string and an optional solvent. The training partition contains 13,011 molecular connectivities. Models were selected by giving each of 1,501 validation connectivities equal weight. The selected combination (50% 11B-gnn, 50% 11B-gnn-r2) achieved 1.48 ppm validation MAE.</p>
-<p>The complete test set contains 1,517 connectivities and 1,669 measured single-environment observations. Observation MAE is <strong>1.24 ppm</strong>, molecule-weighted MAE is <strong>1.28 ppm</strong>, and the 90th percentile absolute error is 2.35 ppm. Each prediction lists the input atom indices belonging to that symmetry class. Multi-environment site assignments require separate validation.</p>
-<p><a class="reference external" href="https://jiaqingxie.github.io/openmolspec.github.io/#tool-11b">Run a structure online</a> · <a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/releases/download/solution-nmr-v2/openmolspec-11B.zip">Download the model and SDK</a></p>
-<p>Extract the ZIP and run the following commands in its directory.</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"./openmolspec-1.0.0-py3-none-any.whl[phosphorus-gnn,solution-nmr]"</span>
+  <section class="tex2jax_ignore mathjax_ignore" id="b-chemical-shift-prediction">
+<h1>11B chemical shift prediction<a class="headerlink" href="#b-chemical-shift-prediction" title="Link to this heading"></a></h1>
+<p>Predict the 11B chemical shifts of a molecule from its structure. Use the atom indices to display predictions on the molecular graph or compare them with measured peaks.</p>
+<section id="what-goes-in">
+<h2>What goes in<a class="headerlink" href="#what-goes-in" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Field</p></th>
+<th class="head"><p>Meaning</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">smiles</span> <span class="pre">/</span> <span class="pre">geometry</span></code></p></td>
+<td><p>A valid molecular graph and a compatible 3D conformer; atom order must be preserved.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">nucleus</span></code></p></td>
+<td><p>11B; the checkpoint must cover this nucleus.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">reference</span> <span class="pre">peaks</span></code></p></td>
+<td><p>Optional measured ppm values for evaluation; not an inference input.</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="what-comes-out">
+<h2>What comes out<a class="headerlink" href="#what-comes-out" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Field</p></th>
+<th class="head"><p>Meaning</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">prediction_ppm</span></code></p></td>
+<td><p>Per-atom chemical shifts in ppm, with atom indices or a peak list.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">error</span> <span class="pre">/</span> <span class="pre">coverage</span></code></p></td>
+<td><p>Reference-matched errors and peak coverage.</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="a-real-recorded-example">
+<h2>A real recorded example<a class="headerlink" href="#a-real-recorded-example" title="Link to this heading"></a></h2>
+<p>Inspect the input, prediction and reference for the example below. Download the JSON for the complete numerical arrays and additional examples.</p>
+<p><img alt="nmr.forward.11B actual results" src="../_images/nmr-forward-11B.png" /></p>
+<p><a class="reference download internal" download="" href="../_downloads/4ab62cbb7b94929a0ce2626fcf7481ef/nmr-forward-11B.svg"><span class="xref download myst">SVG</span></a> · <a class="reference download internal" download="" href="../_downloads/17be4a4ad06351d3f0e33d5fe0aa846d/nmr-forward-11B.png"><span class="xref download myst">PNG</span></a> · <a class="reference download internal" download="" href="../_downloads/a5190f615a79a3df9a4dd052ef32f7de/nmr-forward-11B.json"><span class="xref download myst">Full input/output JSON</span></a></p>
+<details><summary>Inspect the actual input and output fields</summary>
+<div class="highlight-json notranslate"><div class="highlight"><pre><span></span><span class="p">{</span>
+<span class="w">  </span><span class="nt">"input"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"smiles"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Cc1cnc([B-]23OC(=O)C[C+]2CC(=O)O3)o1"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"atom_indices"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">      </span><span class="mi">5</span>
+<span class="w">    </span><span class="p">]</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"output"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"prediction_ppm"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">      </span><span class="mf">26.116743087768555</span>
+<span class="w">    </span><span class="p">]</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"reference"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"ppm"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">      </span><span class="mf">7.5</span>
+<span class="w">    </span><span class="p">]</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
 </pre></div>
 </div>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">openmolspec.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">SolutionShiftPredictor</span>
-
-<span class="n">model</span> <span class="o">=</span> <span class="n">SolutionShiftPredictor</span><span class="p">(</span><span class="s2">"model"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">model</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="s2">"OB(O)c1ccccc1"</span><span class="p">,</span> <span class="s2">"CDCl3"</span><span class="p">))</span>
+</details>
+</section>
+<section id="actual-evaluation-results">
+<h2>Actual evaluation results<a class="headerlink" href="#actual-evaluation-results" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Dataset / scope</p></th>
+<th class="head"><p>Model / variant</p></th>
+<th class="head"><p>Metric</p></th>
+<th class="head text-right"><p>Value</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>recorded evaluation</p></td>
+<td><p>recorded model</p></td>
+<td><p>mae_ppm</p></td>
+<td class="text-right"><p>8.68453</p></td>
+</tr>
+<tr class="row-odd"><td><p>recorded evaluation</p></td>
+<td><p>recorded model</p></td>
+<td><p>rmse_ppm</p></td>
+<td class="text-right"><p>12.4365</p></td>
+</tr>
+<tr class="row-even"><td><p>recorded evaluation</p></td>
+<td><p>recorded model</p></td>
+<td><p>molecules</p></td>
+<td class="text-right"><p>32</p></td>
+</tr>
+<tr class="row-odd"><td><p>recorded evaluation</p></td>
+<td><p>recorded model</p></td>
+<td><p>atoms</p></td>
+<td class="text-right"><p>32</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="model-and-method">
+<h2>Model and method<a class="headerlink" href="#model-and-method" title="Link to this heading"></a></h2>
+<p>NMRNet encodes the molecular geometry and predicts chemical shifts at the selected atoms. The adapter prepares a conformer, loads the nucleus-specific weights and applies the checkpoint scaler.</p>
+<p>MAE and RMSE are reported in ppm.</p>
+</section>
+<section id="reproduce">
+<h2>Reproduce<a class="headerlink" href="#reproduce" title="Link to this heading"></a></h2>
+<p><a class="reference internal" href="../notebooks/nmr-forward-11B.html"><span class="std std-doc">Notebook with executed figures</span></a> · <a class="reference internal" href="../quickstart.html"><span class="std std-doc">Quick Start</span></a></p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>openmolspec_bench<span class="w"> </span>run<span class="w"> </span>--workspace<span class="w"> </span>/path/to/OpenMolSpec<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--tasks<span class="w"> </span>nmr.forward.11B<span class="w"> </span>--limit<span class="w"> </span><span class="m">8</span><span class="w"> </span>--output<span class="w"> </span>results/nmr-forward-11B-new.json
 </pre></div>
 </div>
+</section>
+<section id="call-and-adapt-this-model">
+<h2>Call and adapt this model<a class="headerlink" href="#call-and-adapt-this-model" title="Link to this heading"></a></h2>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">openmolspec.benchmark</span><span class="w"> </span><span class="kn">import</span> <span class="n">Benchmark</span>
+<span class="n">benchmark</span> <span class="o">=</span> <span class="n">Benchmark</span><span class="p">(</span><span class="n">workspace</span><span class="o">=</span><span class="s1">'/path/to/workspace'</span><span class="p">,</span>
+    <span class="n">python</span><span class="o">=</span><span class="s1">'/path/to/sdk-env/bin/python'</span><span class="p">,</span>
+    <span class="n">models_root</span><span class="o">=</span><span class="s1">'/path/to/models'</span><span class="p">,</span>
+    <span class="n">nmr_python</span><span class="o">=</span><span class="s1">'/path/to/nmr-env/bin/python'</span><span class="p">)</span>
+<span class="n">result</span> <span class="o">=</span> <span class="n">benchmark</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="s1">'nmr.forward.11B'</span><span class="p">,</span> <span class="n">output</span><span class="o">=</span><span class="s1">'11B-results.json'</span><span class="p">,</span> <span class="n">limit</span><span class="o">=</span><span class="mi">32</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>For fine-tuning, use the <a class="reference external" href="https://github.com/Colin-Jay/NMRNet">NMRNet author training implementation</a>, preparing atom-labelled structures/coordinates, target masks and train/validation LMDBs for the selected nucleus. Its <code class="docutils literal notranslate"><span class="pre">atom_regloss_mae</span></code> and <code class="docutils literal notranslate"><span class="pre">atom_regloss_mse</span></code> criteria operate on supervised target atoms. Retain the scaler/reference convention and select the checkpoint on validation data. This author training route is separate from the SDK inference facade.</p>
+<div class="math notranslate nohighlight">
+\[L_{\rm MAE}=\frac{1}{N_{\rm labelled}}\sum_{i\in\mathcal M}|\hat\delta_i-\delta_i|,\qquad L_{\rm MSE}=\frac{1}{N_{\rm labelled}}\sum_{i\in\mathcal M}(\hat\delta_i-\delta_i)^2.\]</div>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Model setting</p></th>
+<th class="head"><p>Value</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Checkpoint</p></td>
+<td><p>NMRNet All-nucleus fold 0</p></td>
+</tr>
+<tr class="row-odd"><td><p>Training domain</p></td>
+<td><p>liquid</p></td>
+</tr>
+<tr class="row-even"><td><p>Shift unit</p></td>
+<td><p>ppm</p></td>
+</tr>
+</tbody>
+</table>
+<details><summary>Source reports and SHA-256 fingerprints</summary>
+<ul class="simple">
+<li><p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/results/bsi_frozen_diagnostic_20261116.json">bsi_frozen_diagnostic_20261116.json</a> — SHA-256 <code class="docutils literal notranslate"><span class="pre">0f7c1f6c9eae12e644753581f785d76b1824f8311d5fccc7ae4afb98d19c65e6</span></code></p></li>
+</ul>
+</details>
+<p><a class="reference external" href="https://github.com/Colin-Jay/NMRNet">Model implementation / 模型实现</a> · <a class="reference internal" href="../model-audit.html"><span class="std std-doc">Model review / 模型检查</span></a></p>
+</section>
+<section id="references">
+<h2>References<a class="headerlink" href="#references" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>Xu, F., Guo, W., Wang, F., Yao, L., Wang, H., Tang, F., Gao, Z., Zhang, L., E, W., Tian, Z.-Q., et al. Toward a unified benchmark and framework for deep learning-based prediction of nuclear magnetic resonance chemical shifts. Nature Computational Science 5, 292–300 (2025). doi:10.1038/s43588-025-00783-z. <a class="reference external" href="https://doi.org/10.1038/s43588-025-00783-z">Source</a></p></li>
+<li><p>OpenDataLab. WanJuan MolSpectra, version 1.0.3. Experimental molecular spectroscopy dataset. <a class="reference external" href="https://opendatalab.com/">Source</a></p></li>
+</ul>
+</section>
 </section>
 
 
@@ -153,8 +301,8 @@
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="nmr-forward-31P.html" class="btn btn-neutral float-left" title="31P solution chemical shifts" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="nmr-forward-29Si.html" class="btn btn-neutral float-right" title="29Si solution chemical shifts" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="nmr-forward-31P.html" class="btn btn-neutral float-left" title="31P chemical shift prediction" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="nmr-forward-29Si.html" class="btn btn-neutral float-right" title="29Si chemical shift prediction" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>

@@ -1,4 +1,4 @@
-/* MindSpec · 书生·识谱 — Live Multi-Turn Agent Harness Chat Studio */
+/* MindSpec · 书生·知微 — Live Multi-Turn Agent Harness Chat Studio */
 (() => {
   'use strict';
 
@@ -215,7 +215,7 @@
 
   function appendMessage(role, content) {
     const box = el('div', `ms-msg ms-msg-${role}`);
-    const roleLbl = el('div', 'ms-msg-role', role === 'user' ? t('You', '你') : t('MindSpec Agent Harness', '书生·识谱 智能体'));
+    const roleLbl = el('div', 'ms-msg-role', role === 'user' ? t('You', '你') : t('MindSpec Agent Harness', '书生·知微 智能体'));
     const bubble = el('div', 'ms-msg-bubble');
     const toolsBox = el('div', 'ms-msg-tools');
     const bodyBox = el('div', 'ms-msg-body');
@@ -240,7 +240,7 @@
       'assistant',
       t(
         'Welcome to **MindSpec Agent Harness**. Ask me to predict **¹H NMR (with integrals)**, **¹³C / ³¹P / ¹⁹F / ¹¹B / ²⁹Si NMR**, **2D HSQC**, or **peak-to-atom assignments** — I will invoke the live MCP spectroscopy tools and render interactive spectra directly here.\n- Works immediately in **Direct Harness** mode, or click **API Settings** above to connect your own DeepSeek / OpenAI-compatible API key for multi-step LLM reasoning.',
-        '欢迎使用 **书生·识谱（MindSpec）智能体对话工作台**。你可以直接让我预测 **¹H 氢谱（含积分与裂分）**、**¹³C / ³¹P / ¹⁹F / ¹¹B / ²⁹Si 核磁**、**2D HSQC** 或进行 **实测峰位指认**，系统会实时调用 MCP 谱学工具并在此直接绘制交互谱图。\n- 开箱支持 **MindSpec 直连工具模式**；点击右上角 **API 设置** 填入你的 DeepSeek / OpenAI 兼容 API Key，即可启用完整多步大模型智能体规划。'
+        '欢迎使用 **书生·知微（MindSpec）智能体对话工作台**。你可以直接让我预测 **¹H 氢谱（含积分与裂分）**、**¹³C / ³¹P / ¹⁹F / ¹¹B / ²⁹Si 核磁**、**2D HSQC** 或进行 **实测峰位指认**，系统会实时调用 MCP 谱学工具并在此直接绘制交互谱图。\n- 开箱支持 **MindSpec 直连工具模式**；点击右上角 **API 设置** 填入你的 DeepSeek / OpenAI 兼容 API Key，即可启用完整多步大模型智能体规划。'
       )
     );
   }
@@ -283,7 +283,7 @@
     saveBtn.textContent = t('Save API Settings', '保存设置');
     input.placeholder = t(
       'Ask MindSpec Harness… e.g. "Predict 1H NMR + integrals of aspirin" or paste SMILES / peaks (Enter to send)',
-      '向书生·识谱提问… 例如“预测阿司匹林的 1H 氢谱和积分”或直接粘贴 SMILES / 实测峰表（回车发送）'
+      '向书生·知微提问… 例如“预测阿司匹林的 1H 氢谱和积分”或直接粘贴 SMILES / 实测峰表（回车发送）'
     );
     sendBtn.textContent = busy ? t('Running…', '运行中…') : t('Send ↗', '发送 ↗');
     promptBtns.forEach(({ btn, item }) => {

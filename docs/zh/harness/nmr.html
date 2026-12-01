@@ -70,9 +70,8 @@
 <li class="toctree-l2"><a class="reference internal" href="cli.html">Command line</a></li>
 <li class="toctree-l2"><a class="reference internal" href="mcp.html">MCP tools</a></li>
 <li class="toctree-l2 current"><a class="current reference internal" href="#">NMR Spectra Harness</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="#id1">已发布的溶液核磁预测器</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#id2">输出</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#id3">参考文献</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id1">输出</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id2">参考文献</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="ms.html">MS Spectra Harness</a></li>
@@ -134,20 +133,7 @@
 </pre></div>
 </div>
 <section id="id1">
-<h2>已发布的溶液核磁预测器<a class="headerlink" href="#id1" title="Link to this heading"></a></h2>
-<p>对于 ¹H、¹¹B、²⁹Si、³¹P 和 ¹⁹F，<code class="docutils literal notranslate"><span class="pre">root</span></code> 可以是解压后包含 <code class="docutils literal notranslate"><span class="pre">model.json</span></code> 的目录，也可以是按核种分子目录的模型库。<code class="docutils literal notranslate"><span class="pre">python</span></code> 指向已安装相应依赖的解释器。结果包含模型校验值、以 ppm 为单位的化学位移和原子编号。运行 ¹³C 五折模型时，将 <code class="docutils literal notranslate"><span class="pre">root</span></code> 指向上游 <code class="docutils literal notranslate"><span class="pre">nmrnetpp</span></code> 目录的上一级，并指定 <code class="docutils literal notranslate"><span class="pre">backend=&quot;nmrnetpp&quot;</span></code>。SDK 中名为 <code class="docutils literal notranslate"><span class="pre">NMRNet</span></code> 的类可单独调用原始逐原子基线。</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">openmolspec.harness</span><span class="w"> </span><span class="kn">import</span> <span class="n">SpectraHarness</span>
-
-<span class="n">out</span> <span class="o">=</span> <span class="n">SpectraHarness</span><span class="p">()</span><span class="o">.</span><span class="n">run</span><span class="p">(</span>
-    <span class="s2">"nmr.forward.31P"</span><span class="p">,</span> <span class="p">{</span><span class="s2">"smiles"</span><span class="p">:</span> <span class="s2">"CCOP(=O)(OCC)OCC"</span><span class="p">,</span> <span class="s2">"solvent"</span><span class="p">:</span> <span class="s2">"CDCl3"</span><span class="p">},</span>
-    <span class="p">{</span><span class="s2">"root"</span><span class="p">:</span> <span class="s2">"model"</span><span class="p">,</span> <span class="s2">"python"</span><span class="p">:</span> <span class="s2">"/path/to/solution-nmr/bin/python"</span><span class="p">},</span>
-<span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">out</span><span class="p">[</span><span class="s2">"result"</span><span class="p">][</span><span class="s2">"records"</span><span class="p">][</span><span class="mi">0</span><span class="p">][</span><span class="s2">"prediction_ppm"</span><span class="p">])</span>
-</pre></div>
-</div>
-</section>
-<section id="id2">
-<h2>输出<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
+<h2>输出<a class="headerlink" href="#id1" title="Link to this heading"></a></h2>
 <div class="highlight-json notranslate"><div class="highlight"><pre><span></span><span class="p">{</span>
 <span class="w">  </span><span class="nt">"records"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
 <span class="w">    </span><span class="p">{</span>
@@ -169,8 +155,8 @@
 </div>
 <p><a class="reference internal" href="../tasks/nmr-forward-13C.html"><span class="std std-doc">Task guide / 任务指南</span></a> · <a class="reference internal" href="../api-reference/module-harness.html"><span class="std std-doc">Python API</span></a></p>
 </section>
-<section id="id3">
-<h2>参考文献<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
+<section id="id2">
+<h2>参考文献<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
 <ul class="simple">
 <li><p>DeepSeek-AI. DeepSeek Harness: modular agent tools and execution infrastructure. Software repository. Accessed 18 November 2026. <a class="reference external" href="https://github.com/deepseek-ai/deepseek-harness">Source</a></p></li>
 <li><p>Xu, F., Guo, W., Wang, F., Yao, L., Wang, H., Tang, F., Gao, Z., Zhang, L., E, W., Tian, Z.-Q., et al. Toward a unified benchmark and framework for deep learning-based prediction of nuclear magnetic resonance chemical shifts. Nature Computational Science 5, 292–300 (2025). doi:10.1038/s43588-025-00783-z. <a class="reference external" href="https://doi.org/10.1038/s43588-025-00783-z">Source</a></p></li>

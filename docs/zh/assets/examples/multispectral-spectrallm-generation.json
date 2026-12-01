@@ -1,10 +1,11 @@
 {
   "task": "multispectral.spectrallm.generation",
-  "enabled": true,
-  "training_performed": false,
+  "enabled": false,
   "source_files": [],
-  "source_hashes": {},
   "runs": [],
   "examples": [],
-  "status": "awaiting_evaluation"
+  "selection_policy": "First recorded example in the cited run; not selected by prediction quality.",
+  "training_performed": false,
+  "source_hashes": {},
+  "status": "deferred_by_user"
 }

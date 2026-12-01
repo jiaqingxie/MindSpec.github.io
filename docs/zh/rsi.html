@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>递归自进化闭环（RSI） — MindSpec · 书生·知微</title>
+  <style>
+    :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:rgba(15,23,42,.09); --accent:#4f46e5; --teal:#0d9488; --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(16px); background:rgba(10,14,28,.9); color:#f8fafc; border-bottom:1px solid rgba(255,255,255,.08); }
+    .wrap { max-width:920px; margin:0 auto; padding:0 24px; }
+    .nav { display:flex; align-items:center; justify-content:space-between; height:60px; gap:16px; }
+    .nav a { color:#cbd5e1; text-decoration:none; font-size:13.5px; font-weight:500; }
+    .nav a:hover { color:#fff; }
+    .brand { color:#fff!important; font-weight:700; letter-spacing:-.02em; display:flex; align-items:center; gap:10px; }
+    .brand span { font-size:12px; padding:2px 8px; border-radius:999px; background:rgba(99,102,241,.22); color:#c7d2fe; }
+    main { padding:42px 0 80px; }
+    .hero { background:linear-gradient(135deg,#090d1c,#131b36 60%,#162447); color:#f8fafc; border-radius:20px; padding:34px 36px; margin-bottom:28px; box-shadow:0 18px 44px rgba(15,23,42,.12); }
+    .eyebrow { display:inline-block; font:600 11px/1 var(--mono); letter-spacing:.1em; text-transform:uppercase; color:#5eead4; margin-bottom:10px; }
+    .hero h1 { margin:0 0 10px; font-size:clamp(26px,3.4vw,38px); letter-spacing:-.035em; line-height:1.15; }
+    .hero p { margin:0; color:#cbd5e1; max-width:680px; font-size:15.5px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:26px 28px; margin-bottom:20px; box-shadow:0 4px 20px rgba(15,23,42,.04); }
+    h2 { margin:0 0 12px; font-size:20px; letter-spacing:-.025em; color:var(--ink); }
+    h3 { margin:18px 0 8px; font-size:15.5px; color:#1e293b; }
+    p { margin:0 0 12px; color:var(--muted); }
+    ul { margin:0 0 12px; padding-left:20px; color:var(--muted); }
+    li { margin-bottom:6px; }
+    code { font-family:var(--mono); font-size:13px; background:#f1f5f9; color:#312e81; padding:2px 6px; border-radius:6px; }
+    pre { margin:12px 0; padding:16px 18px; border-radius:12px; background:#0b1020; color:#e2e8f0; overflow:auto; font:13px/1.6 var(--mono); }
+    pre code { background:none; color:inherit; padding:0; }
+    .grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-top:14px; }
+    .metric { padding:16px; border-radius:12px; border:1px solid var(--line); background:#f8fafc; }
+    .metric b { display:block; font-size:14px; color:var(--ink); margin-bottom:4px; }
+    .metric span { font-size:13px; color:var(--muted); }
+    .pill-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    .btn { display:inline-flex; align-items:center; gap:6px; padding:9px 16px; border-radius:999px; text-decoration:none; font-size:13.5px; font-weight:600; }
+    .btn-primary { background:#4f46e5; color:#fff; }
+    .btn-ghost { background:rgba(255,255,255,.1); color:#e2e8f0; border:1px solid rgba(255,255,255,.18); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="../../index.html">MindSpec · 书生·知微 <span>RSI Docs</span></a>
+      <div style="display:flex;gap:18px;align-items:center;">
+        <a href="../../index.html#rsi">在线体验 RSI</a>
+        <a href="index.html">全部文档</a>
+        <a href="../rsi.html">English</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <span class="eyebrow">RECURSIVE SELF-IMPROVEMENT · PHYSICAL CLOSED LOOP</span>
+      <h1>递归自进化闭环（RSI）</h1>
+      <p>以可验证的分子式、¹H 积分与正向波谱模拟误差作为奖励信号，驱动智能体自修正与昇腾 910B2 增量微调。</p>
+      <div class="pill-row">
+        <a class="btn btn-primary" href="../../index.html#rsi">在线体验 RSI →</a>
+        <a class="btn btn-ghost" href="../../index.html#agent-demo">打开智能体对话</a>
+      </div>
+    </section>
+    
+<div class="card">
+  <h2>1. 物理波谱闭环自进化架构</h2>
+  <p>MindSpec（书生·知微）将递归自进化（RSI）牢牢锚定在可验证的化学物理定律与正向波谱模拟误差上，彻底避免纯语言模型自我反思带来的幻觉漂移。</p>
+  <pre><code>用户提问 / 实测实验波谱（¹H / ¹³C / 积分 / 分子式）
+  ──► MindSpec Agent Harness（MCP 工具链 + 常驻热推理池）
+  ──► 物理闭环验证器 [nmr.verify.closed_loop]
+        • R1 (25%)：RDKit 化合价校验、分子式守恒与不饱和度 (IHD)
+        • R2 (25%)：¹H 质子总数与实验积分守恒
+        • R3 (50%)：正向 ¹H / ¹³C 模拟与实验峰最优匹配 MAE
+  ──► Reward &lt; 0.78：输出残差诊断 ──► 智能体下一轮自动定向修正
+  ──► Reward ≥ 0.78：写入高置信轨迹库 (.runtime/rsi-trajectories.jsonl)
+  ──► 自动导出精选 SFT + DPO 偏好对 ──► 华为昇腾 910B2 双卡 HCCL 增量微调</code></pre>
+  <div class="grid3">
+    <div class="metric"><b>R1 · 分子式与结构守恒 (25%)</b><span>RDKit 价态规范化、精确分子式匹配与不饱和度核算；分子式不符时总分上限锁死 0.35。</span></div>
+    <div class="metric"><b>R2 · ¹H 积分守恒 (25%)</b><span>基于分子拓扑计算精确质子总数并对比实测总积分：<code>exp(-|ΔH| / max(1, 0.25·H))</code>。</span></div>
+    <div class="metric"><b>R3 · 正向模拟闭环误差 (50%)</b><span>调用 MindSpec 常驻预测器生成正向 ¹H/¹³C 化学位移，计算最优一一对应 MAE 与峰数一致性。</span></div>
+  </div>
+</div>
+<div class="card">
+  <h2>2. 线上接口、MCP 工具与 Python SDK</h2>
+  <h3>Python SDK 调用</h3>
+  <pre><code>from openmolspec.rsi import verify_closed_loop
+
+report = verify_closed_loop(
+    "CC(=O)Oc1ccccc1C(=O)O",
+    target_1h=[2.30, 7.17, 7.26, 7.33, 7.97, 12.83],
+    target_formula="C9H8O4",
+    target_protons=8,
+    solvent="CDCl3",
+)
+print(report["reward"], report["passed"], report["diagnostics"])</code></pre>
+  <h3>MCP 工具与 HTTP 接口</h3>
+  <ul>
+    <li><b>MCP 工具</b>：<code>spectra_verify_closed_loop(smiles, target_1h, target_13c, target_formula, target_protons, solvent)</code></li>
+    <li><b>在线任务接口</b>：<code>POST /api/runs</code> 提交 <code>{"kind": "tool", "task": "nmr.verify.closed_loop", "inputs": {...}}</code></li>
+    <li><b>实时遥测接口</b>：<code>GET /api/rsi/status</code> 获取累计闭环验证数、通过率、平均奖励与最新记录。</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. 轨迹导出与昇腾 910B2 轻量化自进化飞轮</h2>
+  <p>在华为昇腾集群（<code>ailab-d</code>，2× Ascend 910B2）上，MindSpec 仅需约 <b>301 MB</b> 核心谱学轻量权重（不含庞大的 SpecMol / SpectraLLM），即可原生通过 <code>torch_npu + HCCL DDP</code> 运行闭环验证与增量微调。</p>
+  <pre><code># 命令行执行单条闭环验证并记入轨迹库
+python scripts/run_rsi_loop.py --mode verify \
+  --smiles "CC(=O)Oc1ccccc1C(=O)O" \
+  --target-1h "2.30, 7.17, 7.26, 7.33, 7.97, 12.83" \
+  --target-formula C9H8O4 --target-protons 8
+
+# 一键导出高分 SFT 样本、DPO 偏好对及昇腾双卡训练清单
+python scripts/run_rsi_loop.py --mode export \
+  --log .runtime/rsi-trajectories.jsonl --output .runtime/rsi-export</code></pre>
+</div>
+
+  </main>
+</body>
+</html>

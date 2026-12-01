@@ -197,12 +197,9 @@
     "example_count": 0
   },
   "spectroscopy.qa": {
-    "status": "recorded_results",
-    "sources": [
-      "specmol_qa_first_token4.json",
-      "specmol_qa32.json"
-    ],
-    "example_count": 6
+    "status": "deferred_by_user",
+    "sources": [],
+    "example_count": 0
   },
   "spectroscopy.reranking": {
     "status": "recorded_results",
@@ -261,37 +258,8 @@
     "figure": "gallery/ms-annotation-magma.png"
   },
   "multispectral.spectrallm.generation": {
-    "status": "awaiting_evaluation",
+    "status": "deferred_by_user",
     "sources": [],
     "example_count": 0
-  },
-  "nmr.hsqc.transpeaknet": {
-    "status": "recorded_results",
-    "sources": [
-      "transpeaknet_hsqc_479.json"
-    ],
-    "example_count": 1,
-    "figure": "gallery/nmr-hsqc-transpeaknet.png"
-  },
-  "vibrational.retrieval.ir": {
-    "status": "recorded_results",
-    "sources": [
-      "vib_reference_library4096.json"
-    ],
-    "example_count": 3
-  },
-  "vibrational.retrieval.raman": {
-    "status": "recorded_results",
-    "sources": [
-      "vib_reference_library4096.json"
-    ],
-    "example_count": 3
-  },
-  "ms.annotation.mechfrag": {
-    "status": "recorded_results",
-    "sources": [
-      "mechfrag_fragment_annotations.json"
-    ],
-    "example_count": 3
   }
 }

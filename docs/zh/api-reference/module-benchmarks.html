@@ -143,9 +143,9 @@
 <li><p><strong>python</strong> (<em>str</em><em> or </em><em>None</em><em>, </em><em>default None</em>) -- Interpreter used to launch the benchmark command.</p></li>
 <li><p><strong>**assets</strong> -- Model/data locations accepted by the benchmark CLI: <code class="docutils literal notranslate"><span class="pre">models_root</span></code>,
 <code class="docutils literal notranslate"><span class="pre">portable_root</span></code>, <code class="docutils literal notranslate"><span class="pre">alignment_checkpoint</span></code>, <code class="docutils literal notranslate"><span class="pre">generation_checkpoint</span></code>,
-<code class="docutils literal notranslate"><span class="pre">transpeaknet_source</span></code>, <code class="docutils literal notranslate"><span class="pre">nmr_python</span></code>, <code class="docutils literal notranslate"><span class="pre">ms_python</span></code>, <code class="docutils literal notranslate"><span class="pre">solvent_library</span></code>, <code class="docutils literal notranslate"><span class="pre">ms_source</span></code>,
+<code class="docutils literal notranslate"><span class="pre">nmr_python</span></code>, <code class="docutils literal notranslate"><span class="pre">ms_python</span></code>, <code class="docutils literal notranslate"><span class="pre">solvent_library</span></code>, <code class="docutils literal notranslate"><span class="pre">ms_source</span></code>,
 <code class="docutils literal notranslate"><span class="pre">ms_weights</span></code>, <code class="docutils literal notranslate"><span class="pre">ms_input_csv</span></code>, <code class="docutils literal notranslate"><span class="pre">ms_metadata_tsv</span></code>, <code class="docutils literal notranslate"><span class="pre">magma_source</span></code>,
-<code class="docutils literal notranslate"><span class="pre">gap_lmdb</span></code>, <code class="docutils literal notranslate"><span class="pre">fp_inference_root</span></code> and <code class="docutils literal notranslate"><span class="pre">solution_shift_root</span></code>.</p></li>
+<code class="docutils literal notranslate"><span class="pre">gap_lmdb</span></code> and <code class="docutils literal notranslate"><span class="pre">fp_inference_root</span></code>.</p></li>
 </ul>
 </dd>
 </dl>
@@ -158,7 +158,7 @@
 <p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/benchmark.py#L10">Source code</a></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="openmolspec.benchmark.Benchmark.run">
-<span class="sig-name descname"><span class="pre">run</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tasks</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">output</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">datasets</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">limit</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">32</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">42</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sampling</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'reservoir'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">device</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'cpu'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">allow_cross_domain_diagnostic</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">solution_reference</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'test'</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#openmolspec.benchmark.Benchmark.run" title="Link to this definition"></a></dt>
+<span class="sig-name descname"><span class="pre">run</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tasks</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">output</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">datasets</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">limit</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">32</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">42</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sampling</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'reservoir'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">device</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'cpu'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">allow_cross_domain_diagnostic</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#openmolspec.benchmark.Benchmark.run" title="Link to this definition"></a></dt>
 <dd><p>Evaluate selected tasks and save their predictions and metrics.</p>
 <dl class="field-list simple">
 <dt class="field-odd">参数<span class="colon">:</span></dt>
@@ -172,7 +172,6 @@
 <li><p><strong>device</strong> (<em>str</em><em>, </em><em>default 'cpu'</em>) -- Model runtime device.</p></li>
 <li><p><strong>allow_cross_domain_diagnostic</strong> (<em>bool</em><em>, </em><em>default False</em>) -- Enable the F/P comparison of solid-state model predictions with
 solution-reference records. The result retains both domain labels.</p></li>
-<li><p><strong>solution_reference</strong> (<em>{&quot;test&quot;</em><em>, </em><em>&quot;historical-pool&quot;}</em><em>, </em><em>default &quot;test&quot;</em>) -- Reference set for the fitted 19F and 31P solution models.</p></li>
 </ul>
 </dd>
 <dt class="field-even">返回<span class="colon">:</span></dt>
@@ -189,7 +188,7 @@ predictions and model/data fingerprints.</p>
 </ul>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/benchmark.py#L43">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/benchmark.py#L42">Source code</a></p>
 </dd></dl>
 
 </dd></dl>
@@ -212,7 +211,7 @@ predictions and model/data fingerprints.</p>
 <dd class="field-odd"><p>dict</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/benchmark.py#L108">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/benchmark.py#L102">Source code</a></p>
 </dd></dl>
 
 </section>

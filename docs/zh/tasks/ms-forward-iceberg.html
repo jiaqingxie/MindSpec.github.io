@@ -65,7 +65,6 @@
 <li class="toctree-l3"><a class="reference internal" href="ms-forward-glacier.html">使用 GLACIER 预测 MS/MS</a></li>
 <li class="toctree-l3 current"><a class="current reference internal" href="#">使用 ICEBERG 预测 MS/MS</a></li>
 <li class="toctree-l3"><a class="reference internal" href="ms-annotation-magma.html">MS/MS 碎片指认</a></li>
-<li class="toctree-l3"><a class="reference internal" href="ms-annotation-mechfrag.html">MechFrag-MS 碎片候选指认</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="vibrational.html">红外 / 拉曼 IR / Raman</a></li>
@@ -124,15 +123,7 @@
 <h1>使用 ICEBERG 预测 MS/MS<a class="headerlink" href="#iceberg-ms-ms" title="Link to this heading"></a></h1>
 <p>在指定采集条件下预测分子的碎片质量和强度。</p>
 <section id="id1">
-<h2>新增结构复核<a class="headerlink" href="#id1" title="Link to this heading"></a></h2>
-<p>先在 280 个可评分的验证结构上做五折验证并锁定设置，复核样本排除了首轮测试的全部 384 种结构。在另抽的 1,024 种 MassSpecGym 结构中，875 种得到配对分数，其余 149 种未计分。校准前后的平均余弦为 0.5118 和 0.5175，差值的配对 95% 区间为 [+0.0018, +0.0096]。发布模型在经过评测的采集条件及至多 40 个重原子的分子上采用所选校准。复核时使用一个 CPU 线程，SDK 可通过 <code class="docutils literal notranslate"><span class="pre">author_baseline=True</span></code> 复算原始输出。 <a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/results/forward_confirmation_iceberg.json">配对评测记录</a></p>
-</section>
-<section id="id2">
-<h2>验证与独立测试<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
-<p>在 MassSpecGym 上给 ICEBERG 比较了 189 组峰强变换、前体峰权重与保留峰数设置。验证集和测试集各抽取 384 种结构，分别有 280 和 327 种结构获得可评分预测。在同一批 327 种测试结构上，默认模型的平均余弦相似度为 0.5050，验证集选中的设置为 0.5112。差值的配对 95% 区间为 [-0.0004, 0.0127]，首轮比较后保留了原模型输出。</p>
-</section>
-<section id="id3">
-<h2>输入是什么<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
+<h2>输入是什么<a class="headerlink" href="#id1" title="Link to this heading"></a></h2>
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head"><p>Field</p></th>
@@ -152,8 +143,8 @@
 </tbody>
 </table>
 </section>
-<section id="id4">
-<h2>输出是什么<a class="headerlink" href="#id4" title="Link to this heading"></a></h2>
+<section id="id2">
+<h2>输出是什么<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head"><p>Field</p></th>
@@ -170,17 +161,17 @@
 </tbody>
 </table>
 </section>
-<section id="id5">
-<h2>真实运行案例<a class="headerlink" href="#id5" title="Link to this heading"></a></h2>
+<section id="id3">
+<h2>真实运行案例<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
 <p>下面展示示例的输入、预测与参考。下载 JSON 可获取完整数值数组及更多示例。</p>
 <p><img alt="ms.forward.iceberg actual results" src="../_images/ms-forward-iceberg.png" /></p>
 <p><a class="reference download internal" download="" href="../_downloads/0401473d65819df24a46d6d73cbf5e23/ms-forward-iceberg.svg"><span class="xref download myst">SVG</span></a> · <a class="reference download internal" download="" href="../_downloads/626efc5e0725692b63b0d129c0b5664f/ms-forward-iceberg.png"><span class="xref download myst">PNG</span></a> · <a class="reference download internal" download="" href="../_downloads/106444e13af4bcf3db949de561b66033/ms-forward-iceberg.json"><span class="xref download myst">Full input/output JSON</span></a></p>
-<section id="id6">
-<h3>示例 2<a class="headerlink" href="#id6" title="Link to this heading"></a></h3>
+<section id="id4">
+<h3>示例 2<a class="headerlink" href="#id4" title="Link to this heading"></a></h3>
 <p><img alt="ms.forward.iceberg example 2" src="../_images/ms-forward-iceberg-example-2.png" /></p>
 </section>
-<section id="id7">
-<h3>示例 3<a class="headerlink" href="#id7" title="Link to this heading"></a></h3>
+<section id="id5">
+<h3>示例 3<a class="headerlink" href="#id5" title="Link to this heading"></a></h3>
 <p><img alt="ms.forward.iceberg example 3" src="../_images/ms-forward-iceberg-example-3.png" /></p>
 <details><summary>展开查看实际输入与输出字段</summary>
 <div class="highlight-json notranslate"><div class="highlight"><pre><span></span><span class="p">{</span>
@@ -250,8 +241,8 @@
 </details>
 </section>
 </section>
-<section id="id8">
-<h2>实际评测结果<a class="headerlink" href="#id8" title="Link to this heading"></a></h2>
+<section id="id6">
+<h2>实际评测结果<a class="headerlink" href="#id6" title="Link to this heading"></a></h2>
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head"><p>Dataset / scope</p></th>
@@ -274,21 +265,21 @@
 </tbody>
 </table>
 </section>
-<section id="id9">
-<h2>模型与方法<a class="headerlink" href="#id9" title="Link to this heading"></a></h2>
+<section id="id7">
+<h2>模型与方法<a class="headerlink" href="#id7" title="Link to this heading"></a></h2>
 <p>ICEBERG 接收分子结构、加合物、碰撞能和仪器类型，通过碎片与强度预测模块生成 MS/MS 峰表。</p>
 <p>使用余弦相似度与熵相似度比较预测谱和实测谱。</p>
 </section>
-<section id="id10">
-<h2>复现方式<a class="headerlink" href="#id10" title="Link to this heading"></a></h2>
+<section id="id8">
+<h2>复现方式<a class="headerlink" href="#id8" title="Link to this heading"></a></h2>
 <p><a class="reference internal" href="../notebooks/ms-forward-iceberg.html"><span class="std std-doc">Notebook with executed figures</span></a> · <a class="reference internal" href="../quickstart.html"><span class="std std-doc">Quick Start</span></a></p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>openmolspec_bench<span class="w"> </span>run<span class="w"> </span>--workspace<span class="w"> </span>/path/to/OpenMolSpec<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--tasks<span class="w"> </span>ms.forward.iceberg<span class="w"> </span>--limit<span class="w"> </span><span class="m">8</span><span class="w"> </span>--output<span class="w"> </span>results/ms-forward-iceberg-new.json
 </pre></div>
 </div>
 </section>
-<section id="id11">
-<h2>调用模型与微调<a class="headerlink" href="#id11" title="Link to this heading"></a></h2>
+<section id="id9">
+<h2>调用模型与微调<a class="headerlink" href="#id9" title="Link to this heading"></a></h2>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">openmolspec.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">MSPredictor</span>
 <span class="n">model</span> <span class="o">=</span> <span class="n">MSPredictor</span><span class="p">(</span><span class="n">model</span><span class="o">=</span><span class="s1">'iceberg'</span><span class="p">,</span> <span class="n">source</span><span class="o">=</span><span class="s1">'/path/to/ms-pred'</span><span class="p">,</span>
     <span class="n">weights</span><span class="o">=</span><span class="s1">'/path/to/weights'</span><span class="p">,</span> <span class="n">python</span><span class="o">=</span><span class="s1">'/path/to/ms-env/bin/python'</span><span class="p">)</span>
@@ -306,8 +297,8 @@
 </details>
 <p><a class="reference external" href="https://github.com/coleygroup/ms-pred">Model implementation / 模型实现</a> · <a class="reference internal" href="../model-audit.html"><span class="std std-doc">Model review / 模型检查</span></a></p>
 </section>
-<section id="id12">
-<h2>参考文献<a class="headerlink" href="#id12" title="Link to this heading"></a></h2>
+<section id="id10">
+<h2>参考文献<a class="headerlink" href="#id10" title="Link to this heading"></a></h2>
 <ul class="simple">
 <li><p>Wang, R., Manjrekar, M., Mahjour, B., Avila-Pacheco, J., et al. Neural Spectral Prediction for Structure Elucidation with Tandem Mass Spectrometry. bioRxiv (2025). doi:10.1101/2025.05.28.656653. <a class="reference external" href="https://doi.org/10.1101/2025.05.28.656653">Source</a></p></li>
 <li><p>Bushuiev, R., Bushuiev, A., de Jonge, N. F., Young, A., et al. MassSpecGym: A benchmark for the discovery and identification of molecules. Advances in Neural Information Processing Systems 37, Datasets and Benchmarks Track (2024). arXiv:2410.23326. <a class="reference external" href="https://arxiv.org/abs/2410.23326">Source</a></p></li>

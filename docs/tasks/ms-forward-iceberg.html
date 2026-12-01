@@ -64,7 +64,6 @@
 <li class="toctree-l3"><a class="reference internal" href="ms-forward-glacier.html">MS/MS prediction with GLACIER</a></li>
 <li class="toctree-l3 current"><a class="current reference internal" href="#">MS/MS prediction with ICEBERG</a></li>
 <li class="toctree-l3"><a class="reference internal" href="ms-annotation-magma.html">MS/MS fragment annotation</a></li>
-<li class="toctree-l3"><a class="reference internal" href="ms-annotation-mechfrag.html">MS/MS fragment candidates with MechFrag-MS</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="vibrational.html">IR / Raman</a></li>
@@ -122,14 +121,6 @@
   <section class="tex2jax_ignore mathjax_ignore" id="ms-ms-prediction-with-iceberg">
 <h1>MS/MS prediction with ICEBERG<a class="headerlink" href="#ms-ms-prediction-with-iceberg" title="Link to this heading"></a></h1>
 <p>Predict the fragment masses and intensities of a molecule under specified acquisition conditions.</p>
-<section id="independent-confirmation">
-<h2>Independent confirmation<a class="headerlink" href="#independent-confirmation" title="Link to this heading"></a></h2>
-<p>Settings were fixed by five-fold validation on 280 scored structures. All 384 original test structures were excluded from the confirmation sample. On the same 875 scored molecules out of 1,024 additional MassSpecGym structures, mean cosine was 0.5118 before calibration and 0.5175 after calibration. The paired 95% interval for the change was [+0.0018, +0.0096]. The 149 remaining structures were skipped. The released predictor applies the selected calibration for the tested acquisition conditions and structures with up to 40 heavy atoms. Use one CPU thread for confirmation and set <code class="docutils literal notranslate"><span class="pre">author_baseline=True</span></code> in the SDK to reproduce the original output. <a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/results/forward_confirmation_iceberg.json">Paired comparison</a></p>
-</section>
-<section id="validation-and-held-out-comparison">
-<h2>Validation and held-out comparison<a class="headerlink" href="#validation-and-held-out-comparison" title="Link to this heading"></a></h2>
-<p>ICEBERG was evaluated with 189 combinations of intensity scaling, precursor weighting and retained peak count. Of 384 sampled structures per MassSpecGym split, 280 validation and 327 test structures produced a scored prediction. On those same 327 test structures, mean cosine was 0.5050 for the default and 0.5112 for the validation-selected setting. The paired 95% interval for the difference was [-0.0004, 0.0127]. The original model was retained after this first comparison.</p>
-</section>
 <section id="what-goes-in">
 <h2>What goes in<a class="headerlink" href="#what-goes-in" title="Link to this heading"></a></h2>
 <table class="docutils align-default">

@@ -2,14 +2,6 @@
 
 Predict the fragment masses and intensities of a molecule under specified acquisition conditions.
 
-## Independent confirmation
-
-Settings were fixed by five-fold validation on 280 scored structures. All 384 original test structures were excluded from the confirmation sample. On the same 875 scored molecules out of 1,024 additional MassSpecGym structures, mean cosine was 0.6009 before calibration and 0.6039 after calibration. The paired 95% interval for the change was [+0.0005, +0.0056]. The 149 remaining structures were skipped. The released predictor applies the selected calibration for the tested acquisition conditions and structures with up to 40 heavy atoms. Use one CPU thread for confirmation and set `author_baseline=True` in the SDK to reproduce the original output. [Paired comparison](https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/results/forward_confirmation_glacier.json)
-
-## Validation and held-out comparison
-
-GLACIER was evaluated with 189 combinations of intensity scaling, precursor weighting and retained peak count. Of 384 sampled structures per MassSpecGym split, 280 validation and 327 test structures produced a scored prediction. On those same 327 test structures, mean cosine was 0.5828 for the default and 0.5831 for the validation-selected setting. The paired 95% interval for the difference was [-0.0044, 0.0051]. The original model was retained after this first comparison.
-
 ## What goes in
 
 | Field | Meaning |

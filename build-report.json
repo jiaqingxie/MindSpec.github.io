@@ -5,7 +5,7 @@
   "executed_tutorials": 90,
   "cleaned_nmr_molecular_identities": 2678511,
   "interactive_molecular_isomers": 2,
-  "manual_html_pages": 412,
+  "manual_html_pages": 382,
   "manual_languages": [
     "en",
     "zh"
@@ -28,5 +28,5 @@
   ],
   "cdn_dependencies": false,
   "online_inference_requires_api": true,
-  "target": "https://jiaqingxie.github.io/openmolspec.github.io/"
+  "target": "https://jiaqingxie.github.io/MindSpec.github.io/"
 }

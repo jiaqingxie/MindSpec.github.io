@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SpecMol 谱学问答 &mdash; OpenMolSpec v1.0</title>
+  <title>谱学问答 / 推理 &mdash; OpenMolSpec v1.0</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
@@ -63,10 +63,9 @@
 <li class="toctree-l1 current"><a class="reference internal" href="index.html">教程</a><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="datasets-overview.html">探索谱学数据集</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ms-annotation-magma.html">MS/MS 碎片指认</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ms-annotation-mechfrag.html">MechFrag-MS 碎片候选指认</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ms-forward-glacier.html">使用 GLACIER 预测 MS/MS</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ms-forward-iceberg.html">使用 ICEBERG 预测 MS/MS</a></li>
-<li class="toctree-l2"><a class="reference internal" href="multispectral-spectrallm-generation.html">SpectraLLM 多谱结构生成</a></li>
+<li class="toctree-l2"><a class="reference internal" href="multispectral-spectrallm-generation.html">多谱 → 结构（SpectraLLM）</a></li>
 <li class="toctree-l2"><a class="reference internal" href="nmr-assignment.html">峰到原子的指认</a></li>
 <li class="toctree-l2"><a class="reference internal" href="nmr-formula.html">谱图 → 分子式</a></li>
 <li class="toctree-l2"><a class="reference internal" href="nmr-forward-11B.html">11B 化学位移预测</a></li>
@@ -78,7 +77,6 @@
 <li class="toctree-l2"><a class="reference internal" href="nmr-generation-c.html">从 ¹³C NMR 解析结构</a></li>
 <li class="toctree-l2"><a class="reference internal" href="nmr-generation-h.html">从 ¹H NMR 解析结构</a></li>
 <li class="toctree-l2"><a class="reference internal" href="nmr-generation-hc.html">从 ¹H + ¹³C NMR 解析结构</a></li>
-<li class="toctree-l2"><a class="reference internal" href="nmr-hsqc-transpeaknet.html">HSQC 交叉峰预测</a></li>
 <li class="toctree-l2"><a class="reference internal" href="nmr-retrieval-c-m2s.html">结构到谱检索：¹³C</a></li>
 <li class="toctree-l2"><a class="reference internal" href="nmr-retrieval-c-s2m.html">谱到结构检索：¹³C</a></li>
 <li class="toctree-l2"><a class="reference internal" href="nmr-retrieval-h-m2s.html">结构到谱检索：¹H</a></li>
@@ -88,7 +86,7 @@
 <li class="toctree-l2"><a class="reference internal" href="nmr-solvent_transfer.html">跨溶剂化学位移迁移</a></li>
 <li class="toctree-l2"><a class="reference internal" href="sdk-inference.html">Python SDK：真实 NMR 推理</a></li>
 <li class="toctree-l2"><a class="reference internal" href="sdk-training-preflight.html">训练数据准备与启动前检查</a></li>
-<li class="toctree-l2 current"><a class="current reference internal" href="#">SpecMol 谱学问答</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">谱学问答 / 推理</a></li>
 <li class="toctree-l2"><a class="reference internal" href="spectroscopy-reranking.html">候选重排：IR + Raman</a></li>
 <li class="toctree-l2"><a class="reference internal" href="spectroscopy-reranking-hc.html">候选重排：IR + Raman + NMR</a></li>
 <li class="toctree-l2"><a class="reference internal" href="theory-ms-isotopes.html">质谱：同位素包络与分辨率</a></li>
@@ -104,8 +102,6 @@
 <li class="toctree-l2"><a class="reference internal" href="vibrational-generation-hc.html">结构生成：IR + Raman + NMR</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vibrational-retrieval.html">结构检索：IR + Raman</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vibrational-retrieval-hc.html">结构检索：IR + Raman + NMR</a></li>
-<li class="toctree-l2"><a class="reference internal" href="vibrational-retrieval-ir.html">IR 单谱到结构检索</a></li>
-<li class="toctree-l2"><a class="reference internal" href="vibrational-retrieval-raman.html">Raman 单谱到结构检索</a></li>
 <li class="toctree-l2"><a class="reference internal" href="index.html#theory-simulations">Theory simulations / 理论模拟</a></li>
 <li class="toctree-l2"><a class="reference internal" href="index.html#nmr">核磁共振 NMR</a></li>
 <li class="toctree-l2"><a class="reference internal" href="index.html#ms">质谱 MS</a></li>
@@ -140,7 +136,7 @@
   <ul class="wy-breadcrumbs">
       <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
           <li class="breadcrumb-item"><a href="index.html">教程</a></li>
-      <li class="breadcrumb-item active">SpecMol 谱学问答</li>
+      <li class="breadcrumb-item active">谱学问答 / 推理</li>
       <li class="wy-breadcrumbs-aside">
             <a href="../_sources/notebooks/spectroscopy-qa.ipynb.txt" rel="nofollow"> 查看页面源码</a>
       </li>
@@ -154,10 +150,9 @@
     <p><a class="btn btn-neutral" href="../../downloads/notebooks/spectroscopy-qa.zh.ipynb" download>下载 notebook</a></p>
   
   
-  <section class="tex2jax_ignore mathjax_ignore" id="specmol">
-<h1>SpecMol 谱学问答<a class="headerlink" href="#specmol" title="Link to this heading"></a></h1>
-<p>针对输入谱图文本提问。</p>
-<p>将问题与谱图文本交给发布的 SpecMol-7B 聊天模型。</p>
+  <section class="tex2jax_ignore mathjax_ignore" id="id1">
+<h1>谱学问答 / 推理<a class="headerlink" href="#id1" title="Link to this heading"></a></h1>
+<p>其他谱学任务。</p>
 <p>本教程读取保存的预测，解释输入输出字段，并评估结果。最后给出在新数据集上运行模型的命令。</p>
 <div class="cell config_scroll_outputs docutils container">
 <div class="cell_input docutils container">
@@ -178,55 +173,12 @@
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Task: spectroscopy.qa
-Examples: 6
+Examples: 0
 </pre></div>
 </div>
 </div>
 </div>
-<p>将问题与谱图文本交给发布的 SpecMol-7B 聊天模型。</p>
-<p>统计完整回答的选项正确率和格式有效率，首个 token 的诊断单列。</p>
-<div class="cell config_scroll_outputs docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">display</span><span class="p">(</span><span class="n">Markdown</span><span class="p">(</span><span class="n">results_table</span><span class="p">(</span><span class="n">evidence</span><span class="p">,</span> <span class="kc">False</span><span class="p">)))</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">evidence</span><span class="p">[</span><span class="s1">'status'</span><span class="p">])</span>
-<span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">evidence</span><span class="p">[</span><span class="s1">'examples'</span><span class="p">][:</span><span class="mi">3</span><span class="p">]:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">compact</span><span class="p">(</span><span class="n">row</span><span class="p">),</span> <span class="n">ensure_ascii</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">indent</span><span class="o">=</span><span class="mi">2</span><span class="p">))</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<p>| Dataset / scope | Model / variant | Metric | Value |
-| --- | --- | --- | ---: |
-| First token only / 4 NMR counting questions | recorded model | examples | 4 |
-| First token only / 4 NMR counting questions | recorded model | unrestricted_first_token_hits | 0 |
-| First token only / 4 NMR counting questions | recorded model | four_choice_hits | 0 |
-| Full generated responses / 32 examples | recorded model | examples | 32 |
-| Full generated responses / 32 examples | recorded model | exact_rate | 0.125 |
-| Full generated responses / 32 examples | recorded model | format_valid_rate | 0.90625 |</p>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>recorded_results
-{
-  "target": "D",
-  "first_token": "A",
-  "forced_choice": "A",
-  "prompt_sha256": "516228008a5fa802263c63ec9844e18f7f5a1e53e89d3ebe97f8973433d8dbfc"
-}
-{
-  "target": "B",
-  "first_token": "&lt;",
-  "forced_choice": "D",
-  "prompt_sha256": "dfeb0eb0d39689fc5960e77bd8ee3910141657f05e9e9d88203c88f1ce8c1265"
-}
-{
-  "target": "B",
-  "first_token": "A",
-  "forced_choice": "A",
-  "prompt_sha256": "350d27704be9911354ef9b451cdeb6b6580afe15e79576a311eb3837b0df2776"
-}
-</pre></div>
-</div>
-</div>
-</div>
-<p><a class="reference internal" href="../tasks/spectroscopy-qa.html"><span class="std std-doc">Task guide</span></a></p>
+<p>用户已暂停此任务，本轮不运行模型，也不展示新的科学评分。</p>
 </section>
 
 

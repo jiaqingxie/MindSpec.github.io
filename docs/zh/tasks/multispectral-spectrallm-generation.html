@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SpectraLLM 多谱结构生成 &mdash; OpenMolSpec v1.0</title>
+  <title>多谱 → 结构（SpectraLLM） &mdash; OpenMolSpec v1.0</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
@@ -25,8 +25,8 @@
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="索引" href="../genindex.html" />
     <link rel="search" title="搜索" href="../search.html" />
-    <link rel="next" title="暂不推进" href="deferred.html" />
-    <link rel="prev" title="候选重排：IR + Raman + NMR" href="spectroscopy-reranking-hc.html" /> 
+    <link rel="next" title="模型与训练" href="../model-audit.html" />
+    <link rel="prev" title="谱学问答 / 推理" href="spectroscopy-qa.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -61,16 +61,13 @@
 <li class="toctree-l2"><a class="reference internal" href="nmr.html">核磁共振 NMR</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ms.html">质谱 MS</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vibrational.html">红外 / 拉曼 IR / Raman</a></li>
-<li class="toctree-l2 current"><a class="reference internal" href="multimodal.html">多谱联合</a><ul class="current">
-<li class="toctree-l3"><a class="reference internal" href="vibrational-gap-ir_raman_hc.html">由 IR + Raman + NMR 预测 HOMO–LUMO 能隙</a></li>
-<li class="toctree-l3"><a class="reference internal" href="spectroscopy-qa.html">SpecMol 谱学问答</a></li>
-<li class="toctree-l3"><a class="reference internal" href="vibrational-retrieval-hc.html">结构检索：IR + Raman + NMR</a></li>
-<li class="toctree-l3"><a class="reference internal" href="vibrational-generation-hc.html">结构生成：IR + Raman + NMR</a></li>
-<li class="toctree-l3"><a class="reference internal" href="spectroscopy-reranking-hc.html">候选重排：IR + Raman + NMR</a></li>
-<li class="toctree-l3 current"><a class="current reference internal" href="#">SpectraLLM 多谱结构生成</a></li>
+<li class="toctree-l2"><a class="reference internal" href="multimodal.html">多谱联合</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="deferred.html">暂不推进</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="nmr-formula.html">谱图 → 分子式</a></li>
+<li class="toctree-l3"><a class="reference internal" href="spectroscopy-qa.html">谱学问答 / 推理</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">多谱 → 结构（SpectraLLM）</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="deferred.html">暂不推进</a></li>
 <li class="toctree-l2"><a class="reference internal" href="index.html#nmr"><span class="xref myst">核磁共振 NMR</span></a></li>
 <li class="toctree-l2"><a class="reference internal" href="index.html#ms"><span class="xref myst">质谱 MS</span></a></li>
 <li class="toctree-l2"><a class="reference internal" href="index.html#ir-raman"><span class="xref myst">红外 / 拉曼 IR / Raman</span></a></li>
@@ -107,8 +104,8 @@
   <ul class="wy-breadcrumbs">
       <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
           <li class="breadcrumb-item"><a href="index.html">按谱型浏览任务</a></li>
-          <li class="breadcrumb-item"><a href="multimodal.html">多谱联合</a></li>
-      <li class="breadcrumb-item active">SpectraLLM 多谱结构生成</li>
+          <li class="breadcrumb-item"><a href="deferred.html">暂不推进</a></li>
+      <li class="breadcrumb-item active">多谱 → 结构（SpectraLLM）</li>
       <li class="wy-breadcrumbs-aside">
             <a href="../_sources/tasks/multispectral-spectrallm-generation.md.txt" rel="nofollow"> 查看页面源码</a>
       </li>
@@ -121,49 +118,9 @@
   
   
   <section class="tex2jax_ignore mathjax_ignore" id="spectrallm">
-<h1>SpectraLLM 多谱结构生成<a class="headerlink" href="#spectrallm" title="Link to this heading"></a></h1>
-<p>11 月 24 日快照中，SpectraLLM 评测已暂停。仍可通过本地权重接口调用。</p>
-<p>根据多谱文本生成分子结构。</p>
-<p>32B 权重读取作者提供的系统消息与谱图问题，参考 SMILES 仅用于评分。</p>
-<p>统计格式有效率及规范 SMILES 完全匹配率。</p>
-<table class="docutils align-default">
-<thead>
-<tr class="row-odd"><th class="head"><p>Field</p></th>
-<th class="head"><p>Meaning</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">spectrum</span></code></p></td>
-<td><p>按作者格式提供的谱图文本。</p></td>
-</tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">model_config.checkpoint</span></code></p></td>
-<td><p>本地合并权重目录。</p></td>
-</tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">system</span></code></p></td>
-<td><p>作者题例中的可选系统消息。</p></td>
-</tr>
-</tbody>
-</table>
-<table class="docutils align-default">
-<thead>
-<tr class="row-odd"><th class="head"><p>Field</p></th>
-<th class="head"><p>Meaning</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">answer</span></code></p></td>
-<td><p>模型解码得到的完整回答。</p></td>
-</tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">prompt_sha256</span> <span class="pre">/</span> <span class="pre">provenance</span></code></p></td>
-<td><p>提示文本指纹及模型信息。</p></td>
-</tr>
-</tbody>
-</table>
-<p><a class="reference download internal" download="" href="../_downloads/594953d75e58a0bdd392cf6c8b697b5c/multispectral-spectrallm-generation.json"><span class="xref download myst">Evidence / 运行记录</span></a> · <a class="reference internal" href="../harness/mcp.html"><span class="std std-doc">MCP</span></a></p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>openmolspec_bench<span class="w"> </span>run<span class="w"> </span>--workspace<span class="w"> </span>/path/to/OpenMolSpec<span class="w"> </span>--tasks<span class="w"> </span>multispectral.spectrallm.generation<span class="w"> </span>--language-checkpoint<span class="w"> </span>/path/to/SpectraLLM_32B<span class="w"> </span>--language-data<span class="w"> </span>/path/to/QM9S.jsonl<span class="w"> </span>--device<span class="w"> </span>cuda<span class="w"> </span>--limit<span class="w"> </span><span class="m">8</span><span class="w"> </span>--output<span class="w"> </span>results/multispectral-spectrallm-generation.json
-</pre></div>
-</div>
-<p><a class="reference external" href="https://github.com/OPilgrim/SpectraLLM">Model / 模型</a></p>
+<h1>多谱 → 结构（SpectraLLM）<a class="headerlink" href="#spectrallm" title="Link to this heading"></a></h1>
+<p>其他谱学任务。</p>
+<p>按用户要求暂不推进，本轮不展示新的模型结果。</p>
 </section>
 
 
@@ -171,8 +128,8 @@
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="页脚">
-        <a href="spectroscopy-reranking-hc.html" class="btn btn-neutral float-left" title="候选重排：IR + Raman + NMR" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
-        <a href="deferred.html" class="btn btn-neutral float-right" title="暂不推进" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="spectroscopy-qa.html" class="btn btn-neutral float-left" title="谱学问答 / 推理" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
+        <a href="../model-audit.html" class="btn btn-neutral float-right" title="模型与训练" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>

@@ -65,11 +65,9 @@
 <li class="toctree-l2"><a class="reference internal" href="vibrational.html">红外 / 拉曼 IR / Raman</a></li>
 <li class="toctree-l2 current"><a class="reference internal" href="multimodal.html">多谱联合</a><ul class="current">
 <li class="toctree-l3"><a class="reference internal" href="vibrational-gap-ir_raman_hc.html">由 IR + Raman + NMR 预测 HOMO–LUMO 能隙</a></li>
-<li class="toctree-l3"><a class="reference internal" href="spectroscopy-qa.html">SpecMol 谱学问答</a></li>
 <li class="toctree-l3"><a class="reference internal" href="vibrational-retrieval-hc.html">结构检索：IR + Raman + NMR</a></li>
 <li class="toctree-l3 current"><a class="current reference internal" href="#">结构生成：IR + Raman + NMR</a></li>
 <li class="toctree-l3"><a class="reference internal" href="spectroscopy-reranking-hc.html">候选重排：IR + Raman + NMR</a></li>
-<li class="toctree-l3"><a class="reference internal" href="multispectral-spectrallm-generation.html">SpectraLLM 多谱结构生成</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="deferred.html">暂不推进</a></li>
@@ -126,11 +124,7 @@
 <h1>结构生成：IR + Raman + NMR<a class="headerlink" href="#ir-raman-nmr" title="Link to this heading"></a></h1>
 <p>从分子谱图生成结构。</p>
 <section id="id1">
-<h2>生成候选的顺序<a class="headerlink" href="#id1" title="Link to this heading"></a></h2>
-<p>解码时对有效规范结构去重，保留第一次出现的位置。SDK 按该顺序展示候选，并返回 ITM 匹配概率、beam 排名和 ITM 排名。传入 <code class="docutils literal notranslate"><span class="pre">ranking=&quot;itm&quot;</span></code> 可复现原始匹配头的顺序。同一组 64 个查询中，默认首位命中 48 个、前三命中 57 个，单用 ITM 顺序分别命中 44 个和 54 个。 另取与上述 64 个结构去重的 24 个结构，两种排序的 Top-1 都是 14/24，Top-3 都是 19/24。</p>
-</section>
-<section id="id2">
-<h2>输入是什么<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
+<h2>输入是什么<a class="headerlink" href="#id1" title="Link to this heading"></a></h2>
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head"><p>Field</p></th>
@@ -147,8 +141,8 @@
 </tbody>
 </table>
 </section>
-<section id="id3">
-<h2>输出是什么<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
+<section id="id2">
+<h2>输出是什么<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head"><p>Field</p></th>
@@ -157,7 +151,7 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">SMILES</span> <span class="pre">candidates</span></code></p></td>
-<td><p>从 10 条 beam 中取有效规范结构并按首次出现去重。SDK 默认保留该顺序，同时返回 ITM 排名。</p></td>
+<td><p>解码后有效、规范化且去重的结构；完整输入路径使用 beam 10 和 ITM 重排。</p></td>
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">top-k</span></code></p></td>
 <td><p>分别报告生成与重排后的 top-k；不提供分子式。</p></td>
@@ -165,8 +159,8 @@
 </tbody>
 </table>
 </section>
-<section id="id4">
-<h2>真实运行案例<a class="headerlink" href="#id4" title="Link to this heading"></a></h2>
+<section id="id3">
+<h2>真实运行案例<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
 <p>下面展示示例的输入、预测与参考。下载 JSON 可获取完整数值数组及更多示例。</p>
 <p><img alt="vibrational.generation.hc actual results" src="../_images/vibrational-generation-hc.png" /></p>
 <p><a class="reference download internal" download="" href="../_downloads/cdaa6006a0466f930f5177c3432929f9/vibrational-generation-hc.svg"><span class="xref download myst">SVG</span></a> · <a class="reference download internal" download="" href="../_downloads/752fff4fab86baabfa9699594dc9cc36/vibrational-generation-hc.png"><span class="xref download myst">PNG</span></a> · <a class="reference download internal" download="" href="../_downloads/9dd5cfd75bcd8dae9b0b9d906078d8d1/vibrational-generation-hc.json"><span class="xref download myst">Full input/output JSON</span></a></p>
@@ -235,8 +229,8 @@
 </div>
 </details>
 </section>
-<section id="id5">
-<h2>实际评测结果<a class="headerlink" href="#id5" title="Link to this heading"></a></h2>
+<section id="id4">
+<h2>实际评测结果<a class="headerlink" href="#id4" title="Link to this heading"></a></h2>
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head"><p>Dataset / scope</p></th>
@@ -304,21 +298,21 @@
 </tbody>
 </table>
 </section>
-<section id="id6">
-<h2>模型与方法<a class="headerlink" href="#id6" title="Link to this heading"></a></h2>
+<section id="id5">
+<h2>模型与方法<a class="headerlink" href="#id5" title="Link to this heading"></a></h2>
 <p>openSpec 模型通过 Vib2Mol 编码谱通道。生成使用 beam search 和分子匹配分数；检索比较嵌入，候选重排使用匹配头。</p>
 <p>生成报告 top-k 准确率，排序报告 Recall&#64;k 与 MRR。</p>
 </section>
-<section id="id7">
-<h2>复现方式<a class="headerlink" href="#id7" title="Link to this heading"></a></h2>
+<section id="id6">
+<h2>复现方式<a class="headerlink" href="#id6" title="Link to this heading"></a></h2>
 <p><a class="reference internal" href="../notebooks/vibrational-generation-hc.html"><span class="std std-doc">Notebook with executed figures</span></a> · <a class="reference internal" href="../quickstart.html"><span class="std std-doc">Quick Start</span></a></p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>openmolspec_bench<span class="w"> </span>run<span class="w"> </span>--workspace<span class="w"> </span>/path/to/OpenMolSpec<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--tasks<span class="w"> </span>vibrational.generation.hc<span class="w"> </span>--limit<span class="w"> </span><span class="m">8</span><span class="w"> </span>--output<span class="w"> </span>results/vibrational-generation-hc-new.json
 </pre></div>
 </div>
 </section>
-<section id="id8">
-<h2>调用模型与微调<a class="headerlink" href="#id8" title="Link to this heading"></a></h2>
+<section id="id7">
+<h2>调用模型与微调<a class="headerlink" href="#id7" title="Link to this heading"></a></h2>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">openmolspec.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">Vib2Mol</span>
 <span class="n">model</span> <span class="o">=</span> <span class="n">Vib2Mol</span><span class="p">(</span><span class="n">root</span><span class="o">=</span><span class="s1">'/path/to/portable-models'</span><span class="p">,</span>
     <span class="n">python</span><span class="o">=</span><span class="s1">'/path/to/vibrational-env/bin/python'</span><span class="p">)</span>
@@ -335,8 +329,8 @@
 </details>
 <p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/tree/release/openmolspec-v1/documentation/assets/benchmarks">Model implementation / 模型实现</a> · <a class="reference internal" href="../model-audit.html"><span class="std std-doc">Model review / 模型检查</span></a></p>
 </section>
-<section id="id9">
-<h2>参考文献<a class="headerlink" href="#id9" title="Link to this heading"></a></h2>
+<section id="id8">
+<h2>参考文献<a class="headerlink" href="#id8" title="Link to this heading"></a></h2>
 <ul class="simple">
 <li><p>OpenMolSpec contributors. openSpec models and benchmark training workflows. Source archive, v1.0 (2026). <a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/tree/release/openmolspec-v1/documentation/assets/benchmarks">Source</a></p></li>
 <li><p>OpenMolSpec contributors. OpenMolSpec: Chemical spectroscopy datasets, models and learning workflows. Software release v1.0 (2026). <a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/releases/tag/v1.0">Source</a></p></li>

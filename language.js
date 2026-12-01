@@ -1,8 +1,8 @@
 (() => {
   'use strict';
   const phrases = {
-    'MindSpec · 书生·识谱':'书生·识谱 · MindSpec',
-    'Skip to content':'跳到正文','书生·识谱首页':'书生·识谱首页','Open navigation':'展开导航','Main navigation':'主导航',
+    'MindSpec · 书生·知微':'书生·知微 · MindSpec',
+    'Skip to content':'跳到正文','书生·知微首页':'书生·知微首页','Open navigation':'展开导航','Main navigation':'主导航',
     'Benchmarks':'评测','Workspace':'工作台','Explore':'数据探索','Datasets':'数据集','Documentation':'使用文档','Agent Harness':'Agent Harness 智能体',
     'From structure':'从分子结构','to':'到','spectra.':'光谱。','Open workspace':'打开工作台','Assign these HSQC peaks':'指认这组 HSQC 交叉峰',
     'Predict molecular spectra, assign experimental peaks and explore the data behind each model.':'预测分子光谱、指认实验峰，查看各模型所用的数据。',
@@ -132,7 +132,7 @@
     switcher.textContent=zh?'English':'中文';
     switcher.lang=zh?'en':'zh-Hans';
     switcher.setAttribute('aria-label',zh?'Switch to English':'切换为中文');
-    document.title=translate('MindSpec · 书生·识谱');
+    document.title=translate('MindSpec · 书生·知微');
     const prompt=document.getElementById('agent-prompt');
     if(prompt?.dataset.exampleLabel){
       const label=prompt.dataset.exampleLabel, suffix='\n'+prompt.dataset.exampleInputs;
@@ -156,4 +156,36 @@
       else if(!change.target.closest(excluded)){const key=change.attributeName;translateValue(change.target,key,change.target.getAttribute(key),s=>change.target.setAttribute(key,s));}
     }
   }).observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:[...attrs,'href']});
+})();
+
+
+;(function(){
+  function applyRsiZh(){
+    var zh = (document.documentElement.lang || '').toLowerCase().startsWith('zh');
+    var navRsi = document.querySelector('nav a[href="#rsi"]');
+    if(navRsi) navRsi.textContent = zh ? 'RSI 自进化' : 'RSI Loop';
+    var chatBtn = document.querySelector('.hero-btn-glass');
+    if(chatBtn) chatBtn.innerHTML = zh ? '智能体对话 <span aria-hidden="true">→</span>' : 'Agent Chat <span aria-hidden="true">→</span>';
+    var rsiLink = document.querySelector('.hero-text-link[href="#rsi"]');
+    if(rsiLink) rsiLink.innerHTML = zh ? '体验 RSI 物理验证 <span aria-hidden="true">↗</span>' : 'Try RSI Verifier <span aria-hidden="true">↗</span>';
+    var rsiTitle = document.getElementById('rsi-title');
+    if(rsiTitle) rsiTitle.textContent = zh ? '波谱驱动的递归自进化闭环（RSI）' : 'Closed-loop RSI for spectroscopy';
+    var rsiLead = document.querySelector('#rsi .section-heading > p');
+    if(rsiLead) rsiLead.textContent = zh
+      ? '将每一次候选结构与谱峰指认锚定在分子式、¹H 积分守恒与正向波谱模拟 MAE 上，把在线调用自动转化为华为昇腾 910B2 双卡微调的高置信数据飞轮。'
+      : 'Every proposed molecule is scored against deterministic chemical laws, ¹H integral conservation, and forward-simulation MAE—turning online usage into verified SFT/DPO data for Huawei Ascend 910B2 NPU fine-tuning.';
+    var rsiDocCard = document.querySelector('#documentation a[href*="rsi.html"]');
+    if(rsiDocCard){
+      rsiDocCard.setAttribute('href', zh ? 'docs/zh/rsi.html' : 'docs/rsi.html');
+      var h3 = rsiDocCard.querySelector('h3');
+      var p = rsiDocCard.querySelector('p');
+      if(h3) h3.innerHTML = zh ? 'RSI 闭环自进化 <span aria-hidden="true">↗</span>' : 'RSI Closed Loop <span aria-hidden="true">↗</span>';
+      if(p) p.textContent = zh ? '物理 R1/R2/R3 验证器、轨迹导出与昇腾 910B2 增量微调文档。' : 'Physical R1/R2/R3 verifier, SFT/DPO export, and Ascend 910B2 NPU loop.';
+    }
+  }
+  document.addEventListener('DOMContentLoaded', function(){
+    applyRsiZh();
+    var obs = new MutationObserver(applyRsiZh);
+    obs.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  });
 })();

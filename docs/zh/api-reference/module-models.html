@@ -162,7 +162,7 @@ Python interpreter.</p></li>
 </pre></div>
 </div>
 <p>Atom indices follow the zero-based RDKit <code class="docutils literal notranslate"><span class="pre">AddHs</span></code> graph of the input SMILES.</p>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L56">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L54">Source code</a></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="openmolspec.model.NMRNet.from_pretrained">
 <em class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">from_pretrained</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">models_root</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#openmolspec.model.NMRNet.from_pretrained" title="Link to this definition"></a></dt>
@@ -181,7 +181,7 @@ Python interpreter.</p></li>
 <dd class="field-odd"><p><a class="reference internal" href="#openmolspec.model.NMRNet" title="openmolspec.model.NMRNet">NMRNet</a></p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L92">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L90">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -201,7 +201,7 @@ checkpoint information is returned in <code class="docutils literal notranslate"
 <dd class="field-odd"><p>dict</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L109">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L107">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -225,7 +225,7 @@ shifts, residuals and unmatched peaks/sites.</p>
 <dd class="field-odd"><p>dict</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L131">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L129">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -241,7 +241,7 @@ checkpoint paths, runtime interpreter and device settings.</p>
 <dd class="field-even"><p><strong>FileExistsError</strong> -- If the destination already exists.</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L14">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L12">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -262,7 +262,7 @@ checkpoint paths, runtime interpreter and device settings.</p>
 <dd class="field-odd"><p>model instance</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L32">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L30">Source code</a></p>
 </dd></dl>
 
 <dl class="py attribute">
@@ -293,7 +293,7 @@ decoder. The stage also determines the training plan.</p></li>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">ranking</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">retrieve</span><span class="p">(</span><span class="n">query</span><span class="p">,</span> <span class="p">[</span><span class="s1">'CCO'</span><span class="p">,</span> <span class="s1">'COC'</span><span class="p">],</span> <span class="n">top_k</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
 </pre></div>
 </div>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L154">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L152">Source code</a></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="openmolspec.model.NMRTransformer.from_pretrained">
 <em class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">from_pretrained</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">checkpoint</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#openmolspec.model.NMRTransformer.from_pretrained" title="Link to this definition"></a></dt>
@@ -312,7 +312,7 @@ decoder. The stage also determines the training plan.</p></li>
 <dd class="field-odd"><p><a class="reference internal" href="#openmolspec.model.NMRTransformer" title="openmolspec.model.NMRTransformer">NMRTransformer</a></p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L184">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L182">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -336,7 +336,7 @@ molecular-formula agreement.</p>
 <dd class="field-odd"><p>dict</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L201">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L199">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -358,7 +358,7 @@ molecular-formula agreement.</p>
 <dd class="field-odd"><p>dict</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L228">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L226">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -381,7 +381,7 @@ molecular-formula agreement.</p>
 <dd class="field-odd"><p><a class="reference internal" href="module-training.html#openmolspec.training.TrainingPlan" title="openmolspec.training.TrainingPlan">openmolspec.training.TrainingPlan</a></p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L251">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L249">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -400,7 +400,7 @@ updated to use the newly trained checkpoint.</p>
 <dd class="field-odd"><p>dict</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L274">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L272">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -416,7 +416,7 @@ checkpoint paths, runtime interpreter and device settings.</p>
 <dd class="field-even"><p><strong>FileExistsError</strong> -- If the destination already exists.</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L14">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L12">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -437,7 +437,7 @@ checkpoint paths, runtime interpreter and device settings.</p>
 <dd class="field-odd"><p>model instance</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L32">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L30">Source code</a></p>
 </dd></dl>
 
 <dl class="py attribute">
@@ -467,7 +467,7 @@ checkpoint paths, runtime interpreter and device settings.</p>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">gap_ev</span> <span class="o">=</span> <span class="n">result</span><span class="p">[</span><span class="s1">'gap_ev'</span><span class="p">]</span>
 </pre></div>
 </div>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L296">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L294">Source code</a></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="openmolspec.model.GapModel.predict">
 <span class="sig-name descname"><span class="pre">predict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">inputs</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">allow_missing_modalities</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#openmolspec.model.GapModel.predict" title="Link to this definition"></a></dt>
@@ -477,8 +477,7 @@ checkpoint paths, runtime interpreter and device settings.</p>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>inputs</strong> (<em>dict</em>) -- <code class="docutils literal notranslate"><span class="pre">ir</span></code> and <code class="docutils literal notranslate"><span class="pre">raman</span></code> are 1024-point intensity arrays on the
 400–4000 cm⁻¹ grid; <code class="docutils literal notranslate"><span class="pre">nmr_h</span></code> and <code class="docutils literal notranslate"><span class="pre">nmr_c</span></code> contain shifts in ppm.</p></li>
-<li><p><strong>allow_missing_modalities</strong> (<em>bool</em><em>, </em><em>default False</em>) -- IR alone, Raman alone or both use their dedicated vibrational regressor.
-Set this flag for ablations that include a partial NMR input.</p></li>
+<li><p><strong>allow_missing_modalities</strong> (<em>bool</em><em>, </em><em>default False</em>) -- Set to <code class="docutils literal notranslate"><span class="pre">True</span></code> to evaluate a selected subset of channels.</p></li>
 </ul>
 </dd>
 <dt class="field-even">返回<span class="colon">:</span></dt>
@@ -488,7 +487,7 @@ Set this flag for ablations that include a partial NMR input.</p></li>
 <dd class="field-odd"><p>dict</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L320">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L318">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -504,7 +503,7 @@ checkpoint paths, runtime interpreter and device settings.</p>
 <dd class="field-even"><p><strong>FileExistsError</strong> -- If the destination already exists.</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L14">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L12">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -525,7 +524,7 @@ checkpoint paths, runtime interpreter and device settings.</p>
 <dd class="field-odd"><p>model instance</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L32">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L30">Source code</a></p>
 </dd></dl>
 
 <dl class="py attribute">
@@ -550,10 +549,10 @@ and matching checkpoints.</p></li>
 </ul>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L340">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L337">Source code</a></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="openmolspec.model.Vib2Mol.predict">
-<span class="sig-name descname"><span class="pre">predict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">inputs</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">top_k</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">allow_missing_modalities</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ranking</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'beam'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">estimate_missing_nmr</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#openmolspec.model.Vib2Mol.predict" title="Link to this definition"></a></dt>
+<span class="sig-name descname"><span class="pre">predict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">inputs</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">top_k</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">allow_missing_modalities</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#openmolspec.model.Vib2Mol.predict" title="Link to this definition"></a></dt>
 <dd><p>Generate molecular structures from IR, Raman and NMR spectra.</p>
 <dl class="field-list simple">
 <dt class="field-odd">参数<span class="colon">:</span></dt>
@@ -561,38 +560,23 @@ and matching checkpoints.</p></li>
 <li><p><strong>inputs</strong> (<em>dict</em>) -- Spectral arrays with keys <code class="docutils literal notranslate"><span class="pre">ir</span></code>, <code class="docutils literal notranslate"><span class="pre">raman</span></code>, <code class="docutils literal notranslate"><span class="pre">nmr_h</span></code> and <code class="docutils literal notranslate"><span class="pre">nmr_c</span></code>;
 see <a class="reference internal" href="#openmolspec.model.GapModel.predict" title="openmolspec.model.GapModel.predict"><code class="xref py py-meth docutils literal notranslate"><span class="pre">GapModel.predict()</span></code></a> for their units and shapes.</p></li>
 <li><p><strong>top_k</strong> (<em>int</em><em>, </em><em>default 10</em>) -- Number of candidates to return, between 1 and 10.</p></li>
-<li><p><strong>allow_missing_modalities</strong> (<em>bool</em><em>, </em><em>default False</em>) -- Permit additional missing-channel ablations.</p></li>
-<li><p><strong>estimate_missing_nmr</strong> (<em>bool</em><em>, </em><em>default True</em>) -- With only IR and Raman, estimate chemical shifts from the two spectra
-before decoding. The result includes the estimated shifts in ppm.
-Combine False with allow_missing_modalities=True for the unadapted decoder.</p></li>
+<li><p><strong>allow_missing_modalities</strong> (<em>bool</em><em>, </em><em>default False</em>) -- Enable inference on a subset of spectral channels.</p></li>
 </ul>
 </dd>
 <dt class="field-even">返回<span class="colon">:</span></dt>
 <dd class="field-even"><p>Canonical candidate structures, decoding/matching scores and
-checkpoint metadata. The decoder ranks canonical valid beams by default.
-Pass ranking=&quot;itm&quot; to rank by the matching model instead.</p>
+checkpoint metadata, using beam size 10 and ITM reranking.</p>
 </dd>
 <dt class="field-odd">返回类型<span class="colon">:</span></dt>
 <dd class="field-odd"><p>dict</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L355">Source code</a></p>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="openmolspec.model.Vib2Mol.predict_native">
-<span class="sig-name descname"><span class="pre">predict_native</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">inputs</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">formula</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">checkout</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">top_k</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#openmolspec.model.Vib2Mol.predict_native" title="Link to this definition"></a></dt>
-<dd><p>Generate with Xinyu Lu's VB-Mols IR+Raman checkpoint and a supplied formula.</p>
-<p>The checkout must contain the author's model code, tokenizers and released
-MMM generation weights under checkpoints/mols. Supply 1024 points per
-channel on the 400–4000 cm⁻¹ grid. Results include decoded order and
-formula agreement for each valid candidate.</p>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L386">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L352">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="openmolspec.model.Vib2Mol.retrieve">
-<span class="sig-name descname"><span class="pre">retrieve</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">inputs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">candidates</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">top_k</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rerank</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">allow_missing_modalities</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">estimate_missing_nmr</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">shortlist</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#openmolspec.model.Vib2Mol.retrieve" title="Link to this definition"></a></dt>
+<span class="sig-name descname"><span class="pre">retrieve</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">inputs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">candidates</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">top_k</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rerank</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">allow_missing_modalities</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#openmolspec.model.Vib2Mol.retrieve" title="Link to this definition"></a></dt>
 <dd><p>Rank a supplied molecular library against a spectral query.</p>
 <dl class="field-list simple">
 <dt class="field-odd">参数<span class="colon">:</span></dt>
@@ -603,8 +587,6 @@ formula agreement for each valid candidate.</p>
 <li><p><strong>rerank</strong> (<em>bool</em><em>, </em><em>default False</em>) -- Use the ITM matching head when <code class="docutils literal notranslate"><span class="pre">True</span></code>; otherwise use embedding
 cosine similarity.</p></li>
 <li><p><strong>allow_missing_modalities</strong> (<em>bool</em><em>, </em><em>default False</em>) -- Enable inference with selected channels omitted.</p></li>
-<li><p><strong>estimate_missing_nmr</strong> (<em>bool</em><em>, </em><em>default False</em>) -- Estimate H/C shifts from measured IR and Raman with the fitted adapter.</p></li>
-<li><p><strong>shortlist</strong> (<em>int</em><em> or </em><em>None</em>) -- Apply ITM to this many embedding-ranked candidates. With None, score the full supplied library.</p></li>
 </ul>
 </dd>
 <dt class="field-even">返回<span class="colon">:</span></dt>
@@ -615,7 +597,7 @@ and their scores in descending order.</p>
 <dd class="field-odd"><p>dict</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L397">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L376">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -631,7 +613,7 @@ checkpoint paths, runtime interpreter and device settings.</p>
 <dd class="field-even"><p><strong>FileExistsError</strong> -- If the destination already exists.</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L14">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L12">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -652,7 +634,7 @@ checkpoint paths, runtime interpreter and device settings.</p>
 <dd class="field-odd"><p>model instance</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L32">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L30">Source code</a></p>
 </dd></dl>
 
 <dl class="py attribute">
@@ -665,7 +647,7 @@ checkpoint paths, runtime interpreter and device settings.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="openmolspec.model.MSPredictor">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">openmolspec.model.</span></span><span class="sig-name descname"><span class="pre">MSPredictor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">model</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">source</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">weights</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">python</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">device</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'cpu'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">author_baseline</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#openmolspec.model.MSPredictor" title="Link to this definition"></a></dt>
+<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">openmolspec.model.</span></span><span class="sig-name descname"><span class="pre">MSPredictor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">model</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">source</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">weights</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">python</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">device</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'cpu'</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#openmolspec.model.MSPredictor" title="Link to this definition"></a></dt>
 <dd><p>Predict tandem mass spectra with GLACIER or ICEBERG.</p>
 <dl class="field-list simple">
 <dt class="field-odd">参数<span class="colon">:</span></dt>
@@ -675,11 +657,10 @@ checkpoint paths, runtime interpreter and device settings.</p>
 <li><p><strong>weights</strong> (<em>str</em><em> or </em><em>pathlib.Path</em>) -- Checkpoint or checkpoint directory for the selected architecture.</p></li>
 <li><p><strong>python</strong> (<em>str</em><em> or </em><em>None</em><em>, </em><em>default None</em>) -- Interpreter of the MS model environment.</p></li>
 <li><p><strong>device</strong> (<em>str</em><em>, </em><em>default 'cpu'</em>) -- Inference device.</p></li>
-<li><p><strong>author_baseline</strong> (<em>bool</em><em>, </em><em>default False</em>) -- Return the original checkpoint intensities for comparison.</p></li>
 </ul>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L434">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L405">Source code</a></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="openmolspec.model.MSPredictor.predict">
 <span class="sig-name descname"><span class="pre">predict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">smiles</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">adduct</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">collision_energy</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">instrument</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">precursor_mz</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#openmolspec.model.MSPredictor.predict" title="Link to this definition"></a></dt>
@@ -701,7 +682,7 @@ checkpoint paths, runtime interpreter and device settings.</p>
 <dd class="field-odd"><p>dict</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L463">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L430">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -717,7 +698,7 @@ checkpoint paths, runtime interpreter and device settings.</p>
 <dd class="field-even"><p><strong>FileExistsError</strong> -- If the destination already exists.</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L14">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L12">Source code</a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -738,7 +719,7 @@ checkpoint paths, runtime interpreter and device settings.</p>
 <dd class="field-odd"><p>model instance</p>
 </dd>
 </dl>
-<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L32">Source code</a></p>
+<p><a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/blob/release/openmolspec-v1/src/openmolspec/model.py#L30">Source code</a></p>
 </dd></dl>
 
 <dl class="py attribute">

@@ -63,10 +63,9 @@
 <li class="toctree-l1 current"><a class="reference internal" href="index.html">教程</a><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="datasets-overview.html">探索谱学数据集</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ms-annotation-magma.html">MS/MS 碎片指认</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ms-annotation-mechfrag.html">MechFrag-MS 碎片候选指认</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ms-forward-glacier.html">使用 GLACIER 预测 MS/MS</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ms-forward-iceberg.html">使用 ICEBERG 预测 MS/MS</a></li>
-<li class="toctree-l2"><a class="reference internal" href="multispectral-spectrallm-generation.html">SpectraLLM 多谱结构生成</a></li>
+<li class="toctree-l2"><a class="reference internal" href="multispectral-spectrallm-generation.html">多谱 → 结构（SpectraLLM）</a></li>
 <li class="toctree-l2"><a class="reference internal" href="nmr-assignment.html">峰到原子的指认</a></li>
 <li class="toctree-l2"><a class="reference internal" href="nmr-formula.html">谱图 → 分子式</a></li>
 <li class="toctree-l2"><a class="reference internal" href="nmr-forward-11B.html">11B 化学位移预测</a></li>
@@ -78,7 +77,6 @@
 <li class="toctree-l2"><a class="reference internal" href="nmr-generation-c.html">从 ¹³C NMR 解析结构</a></li>
 <li class="toctree-l2"><a class="reference internal" href="nmr-generation-h.html">从 ¹H NMR 解析结构</a></li>
 <li class="toctree-l2"><a class="reference internal" href="nmr-generation-hc.html">从 ¹H + ¹³C NMR 解析结构</a></li>
-<li class="toctree-l2"><a class="reference internal" href="nmr-hsqc-transpeaknet.html">HSQC 交叉峰预测</a></li>
 <li class="toctree-l2"><a class="reference internal" href="nmr-retrieval-c-m2s.html">结构到谱检索：¹³C</a></li>
 <li class="toctree-l2"><a class="reference internal" href="nmr-retrieval-c-s2m.html">谱到结构检索：¹³C</a></li>
 <li class="toctree-l2"><a class="reference internal" href="nmr-retrieval-h-m2s.html">结构到谱检索：¹H</a></li>
@@ -88,7 +86,7 @@
 <li class="toctree-l2"><a class="reference internal" href="nmr-solvent_transfer.html">跨溶剂化学位移迁移</a></li>
 <li class="toctree-l2"><a class="reference internal" href="sdk-inference.html">Python SDK：真实 NMR 推理</a></li>
 <li class="toctree-l2"><a class="reference internal" href="sdk-training-preflight.html">训练数据准备与启动前检查</a></li>
-<li class="toctree-l2"><a class="reference internal" href="spectroscopy-qa.html">SpecMol 谱学问答</a></li>
+<li class="toctree-l2"><a class="reference internal" href="spectroscopy-qa.html">谱学问答 / 推理</a></li>
 <li class="toctree-l2"><a class="reference internal" href="spectroscopy-reranking.html">候选重排：IR + Raman</a></li>
 <li class="toctree-l2"><a class="reference internal" href="spectroscopy-reranking-hc.html">候选重排：IR + Raman + NMR</a></li>
 <li class="toctree-l2 current"><a class="current reference internal" href="#">质谱：同位素包络与分辨率</a></li>
@@ -104,8 +102,6 @@
 <li class="toctree-l2"><a class="reference internal" href="vibrational-generation-hc.html">结构生成：IR + Raman + NMR</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vibrational-retrieval.html">结构检索：IR + Raman</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vibrational-retrieval-hc.html">结构检索：IR + Raman + NMR</a></li>
-<li class="toctree-l2"><a class="reference internal" href="vibrational-retrieval-ir.html">IR 单谱到结构检索</a></li>
-<li class="toctree-l2"><a class="reference internal" href="vibrational-retrieval-raman.html">Raman 单谱到结构检索</a></li>
 <li class="toctree-l2"><a class="reference internal" href="index.html#theory-simulations">Theory simulations / 理论模拟</a></li>
 <li class="toctree-l2"><a class="reference internal" href="index.html#nmr">核磁共振 NMR</a></li>
 <li class="toctree-l2"><a class="reference internal" href="index.html#ms">质谱 MS</a></li>
@@ -229,17 +225,17 @@ Scope: carbon isotope contribution only; not an experimental MS/MS spectrum.
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/tmp/ipykernel_1212/2404734664.py:3: UserWarning: Glyph 8321 (\N{SUBSCRIPT ONE}) missing from font(s) Arial.
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/tmp/ipykernel_1162/2404734664.py:3: UserWarning: Glyph 8321 (\N{SUBSCRIPT ONE}) missing from font(s) Arial.
   fig.tight_layout(w_pad=2)
-/tmp/ipykernel_1212/2404734664.py:3: UserWarning: Glyph 8320 (\N{SUBSCRIPT ZERO}) missing from font(s) Arial.
+/tmp/ipykernel_1162/2404734664.py:3: UserWarning: Glyph 8320 (\N{SUBSCRIPT ZERO}) missing from font(s) Arial.
   fig.tight_layout(w_pad=2)
-/tmp/ipykernel_1212/2404734664.py:5: UserWarning: Glyph 8321 (\N{SUBSCRIPT ONE}) missing from font(s) Arial.
+/tmp/ipykernel_1162/2404734664.py:5: UserWarning: Glyph 8321 (\N{SUBSCRIPT ONE}) missing from font(s) Arial.
   fig.savefig(image,format='svg',metadata={'Date':None})
-/tmp/ipykernel_1212/2404734664.py:5: UserWarning: Glyph 8320 (\N{SUBSCRIPT ZERO}) missing from font(s) Arial.
+/tmp/ipykernel_1162/2404734664.py:5: UserWarning: Glyph 8320 (\N{SUBSCRIPT ZERO}) missing from font(s) Arial.
   fig.savefig(image,format='svg',metadata={'Date':None})
 </pre></div>
 </div>
-<img alt="../_images/8d71115217e918d872cdb12ae44df19bf0f74d11d0b7349a731e5b4af00cb977.svg" src="../_images/8d71115217e918d872cdb12ae44df19bf0f74d11d0b7349a731e5b4af00cb977.svg" />
+<img alt="../_images/a48da72c186b68e6c93135b7d97e85cad4eb0e8759ed642e9cc5ee6e3a5403e4.svg" src="../_images/a48da72c186b68e6c93135b7d97e85cad4eb0e8759ed642e9cc5ee6e3a5403e4.svg" />
 </div>
 </div>
 <p><a class="reference internal" href="../theory/index.html"><span class="std std-doc">Theory</span></a> · <a class="reference internal" href="../inversion/index.html"><span class="std std-doc">Inversion</span></a> · <a class="reference internal" href="index.html"><span class="std std-doc">Tutorials</span></a></p>

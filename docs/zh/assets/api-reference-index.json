@@ -113,16 +113,6 @@
       "openmolspec.analysis.visualize_opt_trajectory.main",
       "openmolspec.analysis.visualize_opt_trajectory.ATOM_COLORS"
     ],
-    "openmolspec.assigned_shifts": [
-      "openmolspec.assigned_shifts.assigned_sites",
-      "openmolspec.assigned_shifts.AssignedShiftPredictor",
-      "openmolspec.assigned_shifts.AssignedShiftPredictor.predict",
-      "openmolspec.assigned_shifts.AssignedShiftPredictor.assignment_predictions",
-      "openmolspec.assigned_shifts.merge_peaks",
-      "openmolspec.assigned_shifts.combine_sites",
-      "openmolspec.assigned_shifts.PeakSpectrumPredictor",
-      "openmolspec.assigned_shifts.PeakSpectrumPredictor.predict"
-    ],
     "openmolspec.benchmark": [
       "openmolspec.benchmark.Benchmark",
       "openmolspec.benchmark.Benchmark.run",
@@ -327,7 +317,6 @@
       "openmolspec.model.GapModel.capabilities",
       "openmolspec.model.Vib2Mol",
       "openmolspec.model.Vib2Mol.predict",
-      "openmolspec.model.Vib2Mol.predict_native",
       "openmolspec.model.Vib2Mol.retrieve",
       "openmolspec.model.Vib2Mol.save_config",
       "openmolspec.model.Vib2Mol.from_config",
@@ -338,22 +327,6 @@
       "openmolspec.model.MSPredictor.from_config",
       "openmolspec.model.MSPredictor.capabilities"
     ],
-    "openmolspec.nmrgym_analogs": [
-      "openmolspec.nmrgym_analogs.ProtonSpectrumLibrary",
-      "openmolspec.nmrgym_analogs.ProtonSpectrumLibrary.nearest",
-      "openmolspec.nmrgym_analogs.ProtonSpectrumLibrary.adjust"
-    ],
-    "openmolspec.nmrgym_proton": [
-      "openmolspec.nmrgym_proton.fingerprint_generator",
-      "openmolspec.nmrgym_proton.resample",
-      "openmolspec.nmrgym_proton.proton_features",
-      "openmolspec.nmrgym_proton.NMRGymProtonPredictor",
-      "openmolspec.nmrgym_proton.NMRGymProtonPredictor.predict",
-      "openmolspec.nmrgym_proton.adapter_outputs",
-      "openmolspec.nmrgym_proton.decode",
-      "openmolspec.nmrgym_proton.GRID",
-      "openmolspec.nmrgym_proton.FP_SIZE"
-    ],
     "openmolspec.parsing.gaussian": [
       "openmolspec.parsing.gaussian.lorentzian_broadening",
       "openmolspec.parsing.gaussian.raman_intensity",
@@ -363,26 +336,6 @@
     ],
     "openmolspec.parsing.trajectory": [
       "openmolspec.parsing.trajectory.parse_gaussian_trajectory"
-    ],
-    "openmolspec.peak_learning": [
-      "openmolspec.peak_learning.environments",
-      "openmolspec.peak_learning.estimate",
-      "openmolspec.peak_learning.PeakLearningPredictor",
-      "openmolspec.peak_learning.PeakLearningPredictor.predict"
-    ],
-    "openmolspec.phosphorus_gnn": [
-      "openmolspec.phosphorus_gnn.GraphIndex",
-      "openmolspec.phosphorus_gnn.GraphIndex.add",
-      "openmolspec.phosphorus_gnn.GraphIndex.arrays",
-      "openmolspec.phosphorus_gnn.index_tensor",
-      "openmolspec.phosphorus_gnn.graph_batch",
-      "openmolspec.phosphorus_gnn.PhosphorusGNN",
-      "openmolspec.phosphorus_gnn.PhosphorusGNN.forward",
-      "openmolspec.phosphorus_gnn.PhosphorusGNNPredictor",
-      "openmolspec.phosphorus_gnn.PhosphorusGNNPredictor.predict",
-      "openmolspec.phosphorus_gnn.DEPTH",
-      "openmolspec.phosphorus_gnn.ATOM_DIMS",
-      "openmolspec.phosphorus_gnn.BOND_DIM"
     ],
     "openmolspec.plotting": [
       "openmolspec.plotting.arial_path",
@@ -472,20 +425,6 @@
       "openmolspec.release.validation.validate_release",
       "openmolspec.release.validation.VALIDATION_VERSION"
     ],
-    "openmolspec.solution_shifts": [
-      "openmolspec.solution_shifts.solvent_id",
-      "openmolspec.solution_shifts.analyte",
-      "openmolspec.solution_shifts.site_features",
-      "openmolspec.solution_shifts.root_estimate",
-      "openmolspec.solution_shifts.feature_matrix",
-      "openmolspec.solution_shifts.SolutionShiftPredictor",
-      "openmolspec.solution_shifts.SolutionShiftPredictor.predict",
-      "openmolspec.solution_shifts.main",
-      "openmolspec.solution_shifts.NUCLEI",
-      "openmolspec.solution_shifts.BINS",
-      "openmolspec.solution_shifts.SOLVENTS",
-      "openmolspec.solution_shifts.N_FEATURES"
-    ],
     "openmolspec.split": [
       "openmolspec.split.scaffold_group_id",
       "openmolspec.split.molecular_group",
@@ -513,9 +452,6 @@
       "openmolspec.training.TrainingPlan.learning_rate",
       "openmolspec.training.TrainingPlan.seed",
       "openmolspec.training.TrainingPlan.parameters"
-    ],
-    "openmolspec.ultranmr_input": [
-      "openmolspec.ultranmr_input.decoder_inputs"
     ],
     "openmolspec.workflows.frequency": [
       "openmolspec.workflows.frequency.extract_frequency"
@@ -577,6 +513,6 @@
       "openmolspec.release.build_splits"
     ]
   },
-  "module_count": 59,
-  "object_count": 458
+  "module_count": 52,
+  "object_count": 408
 }

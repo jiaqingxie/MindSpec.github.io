@@ -20,10 +20,10 @@
    "id": "ac0bb5c7667d",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-11-24T10:05:50.090892Z",
-     "iopub.status.busy": "2026-11-24T10:05:50.090625Z",
-     "iopub.status.idle": "2026-11-24T10:05:50.129050Z",
-     "shell.execute_reply": "2026-11-24T10:05:50.126396Z"
+     "iopub.execute_input": "2026-11-17T20:13:14.968859Z",
+     "iopub.status.busy": "2026-11-17T20:13:14.968198Z",
+     "iopub.status.idle": "2026-11-17T20:13:14.998468Z",
+     "shell.execute_reply": "2026-11-17T20:13:14.997421Z"
     }
    },
    "outputs": [
@@ -78,10 +78,10 @@
    "id": "9dc13745fc08",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-11-24T10:05:50.131139Z",
-     "iopub.status.busy": "2026-11-24T10:05:50.130966Z",
-     "iopub.status.idle": "2026-11-24T10:05:50.136687Z",
-     "shell.execute_reply": "2026-11-24T10:05:50.135410Z"
+     "iopub.execute_input": "2026-11-17T20:13:15.000670Z",
+     "iopub.status.busy": "2026-11-17T20:13:15.000185Z",
+     "iopub.status.idle": "2026-11-17T20:13:15.005977Z",
+     "shell.execute_reply": "2026-11-17T20:13:15.004974Z"
     }
    },
    "outputs": [
@@ -745,7 +745,7 @@
    "source": [
     "## Evaluate the predictions\n",
     "\n",
-    "Evaluate correct experimental peak-to-site assignments, counting unmatched peaks as incorrect. The assigned-site backend accepts symmetry-equivalent sites.\n",
+    "Peak coverage and matched-peak MAE summarize the assignment.\n",
     "\n",
     "The table gives the dataset and metric for each run. The following calculation recomputes summary values from the plotted predictions."
    ]
@@ -756,10 +756,10 @@
    "id": "ded1cd56c121",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-11-24T10:05:50.138505Z",
-     "iopub.status.busy": "2026-11-24T10:05:50.138284Z",
-     "iopub.status.idle": "2026-11-24T10:05:50.500962Z",
-     "shell.execute_reply": "2026-11-24T10:05:50.499514Z"
+     "iopub.execute_input": "2026-11-17T20:13:15.007988Z",
+     "iopub.status.busy": "2026-11-17T20:13:15.007771Z",
+     "iopub.status.idle": "2026-11-17T20:13:15.341830Z",
+     "shell.execute_reply": "2026-11-17T20:13:15.340633Z"
     }
    },
    "outputs": [
@@ -816,10 +816,10 @@
    "id": "91afcbfe45e5",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-11-24T10:05:50.503203Z",
-     "iopub.status.busy": "2026-11-24T10:05:50.502974Z",
-     "iopub.status.idle": "2026-11-24T10:05:52.344157Z",
-     "shell.execute_reply": "2026-11-24T10:05:52.342860Z"
+     "iopub.execute_input": "2026-11-17T20:13:15.343808Z",
+     "iopub.status.busy": "2026-11-17T20:13:15.343472Z",
+     "iopub.status.idle": "2026-11-17T20:13:16.855007Z",
+     "shell.execute_reply": "2026-11-17T20:13:16.853939Z"
     }
    },
    "outputs": [
@@ -1206,11 +1206,11 @@
   ],
   "openmolspec_execution": {
    "engine": "jupyter",
-   "evaluation_index_sha256": "250e5f79ad07913c972f05b004161fc200b29763e8acc108508a0e92a4ce27b5",
-   "evidence_sha256": "4d972c07e0dda81254b516aa9de76046f73230561586e6b17404b3d2541141f4",
+   "evaluation_index_sha256": "8302e777ace15736883697b46976a838791c48a1c92583fee806aa011163cb7f",
+   "evidence_sha256": "d679e81adc04621772dc663681ebd520c7d62c945410e5b81d1386c52c8ee178",
    "model_execution_enabled": false,
    "scope": "real_input_output_recomputed_diagnostics_and_scientific_figures",
-   "source_sha256": "88c671a6b6d80430cdd078aa677bb5691bc4d0b34f18c55c16508205bfb19828",
+   "source_sha256": "2e486212011cc943c2ce4a00b6c5d0e836833e12f685b08bef2ab883aa683be3",
    "training_performed": false
   }
  },

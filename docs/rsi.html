@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recursive Self-Improvement (RSI) — MindSpec · 书生·知微</title>
+  <style>
+    :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:rgba(15,23,42,.09); --accent:#4f46e5; --teal:#0d9488; --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(16px); background:rgba(10,14,28,.9); color:#f8fafc; border-bottom:1px solid rgba(255,255,255,.08); }
+    .wrap { max-width:920px; margin:0 auto; padding:0 24px; }
+    .nav { display:flex; align-items:center; justify-content:space-between; height:60px; gap:16px; }
+    .nav a { color:#cbd5e1; text-decoration:none; font-size:13.5px; font-weight:500; }
+    .nav a:hover { color:#fff; }
+    .brand { color:#fff!important; font-weight:700; letter-spacing:-.02em; display:flex; align-items:center; gap:10px; }
+    .brand span { font-size:12px; padding:2px 8px; border-radius:999px; background:rgba(99,102,241,.22); color:#c7d2fe; }
+    main { padding:42px 0 80px; }
+    .hero { background:linear-gradient(135deg,#090d1c,#131b36 60%,#162447); color:#f8fafc; border-radius:20px; padding:34px 36px; margin-bottom:28px; box-shadow:0 18px 44px rgba(15,23,42,.12); }
+    .eyebrow { display:inline-block; font:600 11px/1 var(--mono); letter-spacing:.1em; text-transform:uppercase; color:#5eead4; margin-bottom:10px; }
+    .hero h1 { margin:0 0 10px; font-size:clamp(26px,3.4vw,38px); letter-spacing:-.035em; line-height:1.15; }
+    .hero p { margin:0; color:#cbd5e1; max-width:680px; font-size:15.5px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:26px 28px; margin-bottom:20px; box-shadow:0 4px 20px rgba(15,23,42,.04); }
+    h2 { margin:0 0 12px; font-size:20px; letter-spacing:-.025em; color:var(--ink); }
+    h3 { margin:18px 0 8px; font-size:15.5px; color:#1e293b; }
+    p { margin:0 0 12px; color:var(--muted); }
+    ul { margin:0 0 12px; padding-left:20px; color:var(--muted); }
+    li { margin-bottom:6px; }
+    code { font-family:var(--mono); font-size:13px; background:#f1f5f9; color:#312e81; padding:2px 6px; border-radius:6px; }
+    pre { margin:12px 0; padding:16px 18px; border-radius:12px; background:#0b1020; color:#e2e8f0; overflow:auto; font:13px/1.6 var(--mono); }
+    pre code { background:none; color:inherit; padding:0; }
+    .grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-top:14px; }
+    .metric { padding:16px; border-radius:12px; border:1px solid var(--line); background:#f8fafc; }
+    .metric b { display:block; font-size:14px; color:var(--ink); margin-bottom:4px; }
+    .metric span { font-size:13px; color:var(--muted); }
+    .pill-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    .btn { display:inline-flex; align-items:center; gap:6px; padding:9px 16px; border-radius:999px; text-decoration:none; font-size:13.5px; font-weight:600; }
+    .btn-primary { background:#4f46e5; color:#fff; }
+    .btn-ghost { background:rgba(255,255,255,.1); color:#e2e8f0; border:1px solid rgba(255,255,255,.18); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="../index.html">MindSpec · 书生·知微 <span>RSI Docs</span></a>
+      <div style="display:flex;gap:18px;align-items:center;">
+        <a href="../index.html#rsi">Live RSI Demo</a>
+        <a href="index.html">All Docs</a>
+        <a href="zh/rsi.html">中文</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <span class="eyebrow">RECURSIVE SELF-IMPROVEMENT · PHYSICAL CLOSED LOOP</span>
+      <h1>Recursive Self-Improvement (RSI)</h1>
+      <p>Verifiable physical & spectral closed-loop rewards turning every hypothesis and assignment into a self-improving flywheel on Ascend 910B2 NPUs.</p>
+      <div class="pill-row">
+        <a class="btn btn-primary" href="../index.html#rsi">Live RSI Demo →</a>
+        <a class="btn btn-ghost" href="../index.html#agent-demo">Open Agent Chat</a>
+      </div>
+    </section>
+    
+<div class="card">
+  <h2>1. Closed-Loop Physical Architecture</h2>
+  <p>MindSpec anchors Recursive Self-Improvement (RSI) in deterministic chemical laws and fast forward spectroscopy simulation—eliminating unconstrained LLM self-critique drift.</p>
+  <pre><code>User / Experimental Spectrum (1H / 13C / Integrals / Formula)
+  ──► MindSpec Agent Harness (MCP Tools + Warm Worker Pool)
+  ──► Physical Closed-Loop Verifier [nmr.verify.closed_loop]
+        • R1 (0.25): RDKit valence, canonicalization, exact formula &amp; IHD
+        • R2 (0.25): 1H proton count &amp; integral conservation
+        • R3 (0.50): Forward 1H/13C round-trip optimal-matching MAE
+  ──► Reward &lt; 0.78: Structured residual diagnostics ──► Next-turn Agent refinement
+  ──► Reward ≥ 0.78: Verified trajectory store (.runtime/rsi-trajectories.jsonl)
+  ──► Rejection-Sampled SFT + DPO pairs ──► 2× Huawei Ascend 910B2 HCCL DDP fine-tuning</code></pre>
+  <div class="grid3">
+    <div class="metric"><b>R1 · Formula &amp; Validity (25%)</b><span>RDKit sanitization, exact formula conservation, and degree of unsaturation (IHD). Formula mismatch caps reward at 0.35.</span></div>
+    <div class="metric"><b>R2 · ¹H Integral Balance (25%)</b><span>Exact topological proton count vs measured ¹H integration: <code>exp(-|ΔH| / max(1, 0.25·H))</code>.</span></div>
+    <div class="metric"><b>R3 · Forward-Sim MAE (50%)</b><span>Round-trip ¹H / ¹³C shift simulation via warm MindSpec predictors with optimal 1-to-1 peak matching.</span></div>
+  </div>
+</div>
+<div class="card">
+  <h2>2. Live API, MCP Tool &amp; Python SDK</h2>
+  <h3>Python SDK</h3>
+  <pre><code>from openmolspec.rsi import verify_closed_loop
+
+report = verify_closed_loop(
+    "CC(=O)Oc1ccccc1C(=O)O",
+    target_1h=[2.30, 7.17, 7.26, 7.33, 7.97, 12.83],
+    target_formula="C9H8O4",
+    target_protons=8,
+    solvent="CDCl3",
+)
+print(report["reward"], report["passed"], report["diagnostics"])</code></pre>
+  <h3>MCP Tool &amp; HTTP Endpoints</h3>
+  <ul>
+    <li><b>MCP tool</b>: <code>spectra_verify_closed_loop(smiles, target_1h, target_13c, target_formula, target_protons, solvent)</code></li>
+    <li><b>Online API task</b>: <code>POST /api/runs</code> with <code>{"kind": "tool", "task": "nmr.verify.closed_loop", "inputs": {...}}</code></li>
+    <li><b>Live RSI telemetry</b>: <code>GET /api/rsi/status</code> returns verification counts, pass rate, mean reward, and recent runs.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>3. Dataset Export &amp; Ascend 910B2 NPU Flywheel</h2>
+  <p>MindSpec runs its entire lightweight spectroscopy core (~301 MB across PeakSpectrumPredictor, SolutionShiftPredictor, TransPeakNet, and Spec2Struct—excluding oversized LLMs) natively on <b>2× Huawei Ascend 910B2 NPUs</b> with HCCL DDP.</p>
+  <pre><code># Verify and log a candidate from CLI
+python scripts/run_rsi_loop.py --mode verify \
+  --smiles "CC(=O)Oc1ccccc1C(=O)O" \
+  --target-1h "2.30, 7.17, 7.26, 7.33, 7.97, 12.83" \
+  --target-formula C9H8O4 --target-protons 8
+
+# Export Rejection-Sampled SFT + DPO pairs + Ascend 910B2 manifest
+python scripts/run_rsi_loop.py --mode export \
+  --log .runtime/rsi-trajectories.jsonl --output .runtime/rsi-export</code></pre>
+</div>
+
+  </main>
+</body>
+</html>
