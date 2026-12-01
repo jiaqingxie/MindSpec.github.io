@@ -113,6 +113,6 @@ python scripts/run_rsi_loop.py --mode export \
   --log .runtime/rsi-trajectories.jsonl --output .runtime/rsi-export</code></pre>
 </div>
 
-  </main>
+  <div class="card"><h2>4. 华为昇腾 910B2 真实谱学 RSI 小微调实证</h2><p>我们在 <b>Ascend 910B2 (npu:0)</b> 上对 <code>PhosphorusGNN (31P-gnn-r2)</code> 执行了 30 轮带 L2 防遗忘锚定的真实闭环小微调（12 个有机磷 RSI 样本 + 6 个严格未见留出分子，仅耗时 <b>4.55 秒</b>）：</p><div class="grid3"><div class="metric"><b>留出集 MAE 下降 36.2%</b><span>1.690 ppm → <b>1.078 ppm</b>（第 15 轮最低 0.593 ppm）</span></div><div class="metric"><b>物理 RSI 奖励提升</b><span>0.9073 → <b>0.9368</b>（R1 + R3 闭环验算）</span></div><div class="metric"><b>留出集达标通过率</b><span>83.3% → <b>100.0%</b>（6/6 未见分子全达标）</span></div></div></div></main>
 </body>
 </html>

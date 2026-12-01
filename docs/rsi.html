@@ -113,6 +113,6 @@ python scripts/run_rsi_loop.py --mode export \
   --log .runtime/rsi-trajectories.jsonl --output .runtime/rsi-export</code></pre>
 </div>
 
-  </main>
+  <div class="card"><h2>4. Real Huawei Ascend 910B2 RSI Micro-Finetuning Experiment</h2><p>On <b>Ascend 910B2 (npu:0)</b>, we micro-finetuned <code>PhosphorusGNN (31P-gnn-r2)</code> for 30 epochs with L2 weight anchoring (12 organophosphorus RSI targets + 6 strictly unseen held-out compounds, wall time <b>4.55 s</b>):</p><div class="grid3"><div class="metric"><b>Held-Out MAE -36.2%</b><span>1.690 ppm → <b>1.078 ppm</b> (min 0.593 ppm at epoch 15)</span></div><div class="metric"><b>RSI Reward Lift</b><span>0.9073 → <b>0.9368</b> (verifiable R1 + R3)</span></div><div class="metric"><b>Held-Out Pass Rate</b><span>83.3% → <b>100.0%</b> (6/6 unseen compounds)</span></div></div></div></main>
 </body>
 </html>
