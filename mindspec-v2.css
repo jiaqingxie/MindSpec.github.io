@@ -772,7 +772,7 @@ body.oms-portal .tool-results tbody tr:last-child td { border-bottom: none; }
 .ms-chat-composer textarea:focus { outline: none; background: #ffffff; border-color: var(--teal); box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14); }
 .ms-chat-send, .ms-send-btn {
   appearance: none; border: 0; border-radius: 12px; padding: 12px 22px;
-  font-size: 14px; font-weight: 700; color: #ffffff; background: var(--ink); cursor: pointer;
+  font-size: 14px; font-weight: 700; color: #ffffff !important; background: var(--ink) !important; cursor: pointer;
   transition: background 0.15s ease, transform 0.15s ease;
 }
 .ms-chat-send:hover, .ms-send-btn:hover { background: var(--teal); transform: translateY(-1px); }
@@ -930,3 +930,68 @@ body.oms-portal .footer-brand small { color: #94a3b8 !important; margin-left: 6p
 body.oms-portal .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
 body.oms-portal .footer-links a { color: #cbd5e1 !important; text-decoration: none; font-size: 13.5px; }
 body.oms-portal .footer-links a:hover { color: #5eead4 !important; }
+
+
+/* Surgical grid & scroll-margin polish */
+#studio, #tool, #agent-demo, #rsi, #benchmarks, #dataset, #documentation {
+  scroll-margin-top: 78px;
+}
+body.oms-portal .tool-shell > .tool-tabs {
+  grid-column: 1;
+  grid-row: 2 / span 2;
+}
+body.oms-portal .tool-shell > #workflow-guide {
+  grid-column: 2;
+  padding: 16px 28px 14px !important;
+  background: #fafcff;
+  border-bottom: 1px solid var(--line);
+  margin: 0 !important;
+}
+body.oms-portal .tool-shell > #workflow-guide p {
+  margin: 0 0 8px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+body.oms-portal .tool-shell > #workflow-guide dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 0;
+}
+body.oms-portal .tool-shell > #workflow-guide dt {
+  font: 700 11px/1.2 var(--mono);
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 3px;
+}
+body.oms-portal .tool-shell > #workflow-guide dd {
+  margin: 0;
+  font-size: 12.8px;
+  color: var(--muted);
+}
+body.oms-portal .tool-shell > #tool-workspace {
+  grid-column: 2;
+  display: grid !important;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr) !important;
+  width: 100% !important;
+}
+@media (max-width: 1040px) {
+  body.oms-portal .tool-shell > #tool-workspace { grid-template-columns: 1fr !important; }
+  body.oms-portal .tool-shell > .tool-tabs { grid-row: auto; }
+  body.oms-portal .tool-shell > #workflow-guide,
+  body.oms-portal .tool-shell > #tool-workspace { grid-column: 1; }
+}
+body.oms-portal .tool-shell .tool-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 12px 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+body.oms-portal .ms-studio-panel[data-studio-panel="workbench"] > .section-footnote,
+body.oms-portal .ms-studio-panel[data-studio-panel="workbench"] > .dataset-summary {
+  margin: 14px 22px;
+}

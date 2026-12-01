@@ -65,6 +65,18 @@
     set("#ms-g2-t", "毫秒级热池 + 精确 ¹H 积分", "Millisecond warm pool & ¹H integrals");
     set("#ms-g2-p", "常驻内存模型池覆盖 ¹H（含精确质子积分与裂分）、¹³C（67ms）、³¹P/¹⁹F/¹¹B/²⁹Si 与 2D HSQC。", "Persistent warm workers predict ¹H (with exact integrals & multiplicity), ¹³C (67 ms), heteronuclei, and 2D HSQC.");
     set("#ms-g3-t", "RSI 物理闭环与昇腾 910B2", "Physical RSI & Ascend 910B2");
+    set("#rsi-card-title", "四阶段物理可验证自进化飞轮", "4-Stage Verifiable Self-Improvement Flywheel");
+    set("#rsi-lbl-1", "闭环验证次数", "Closed-Loop Runs");
+    set("#rsi-lbl-2", "平均 Reward", "Mean Reward");
+    set("#rsi-lbl-3", "累计在线调用", "Total Online Runs");
+    set("#rsi-s1-t", "智能体提出假设", "Hypothesize via Agent Harness");
+    set("#rsi-s1-p", "基于实验 NMR / MS / IR 提问生成候选 SMILES 与完整 MCP 工具调用轨迹。", "Proposes candidate SMILES & MCP tool traces from NMR / MS / IR queries.");
+    set("#rsi-s2-t", "毫秒级正向波谱模拟", "Forward Spectral Round-Trip");
+    set("#rsi-s2-p", "常驻热推理池在 70 ms 内完成 ¹H（含积分）与 ¹³C 化学位移回推模拟。", "Warm Worker Pool simulates ¹H (with integrals) & ¹³C shifts in < 70 ms.");
+    set("#rsi-s3-t", "R1 · R2 · R3 物理验证器", "Physical Verifier (R1 · R2 · R3)");
+    set("#rsi-s3-p", "联合核对分子式/不饱和度（25%）、¹H 质子积分守恒（25%）与最优峰匹配 MAE（50%）。", "Scores formula/IHD (25%), ¹H integral conservation (25%), and shift MAE (50%).");
+    set("#rsi-s4-t", "华为昇腾 910B2 轻量化进化", "Ascend 910B2 NPU Evolution");
+    set("#rsi-s4-p", "自动沉淀高置信 SFT 样本与 DPO 偏好对，驱动双卡昇腾 910B2 HCCL 增量微调。", "Exports verified SFT traces & DPO preference pairs for 2× Ascend 910B2 HCCL fine-tuning.");
     set("#ms-g3-p", "结合分子式、¹H 积分守恒与正向模拟 MAE 实时打分，自动沉淀高质量数据供华为昇腾 910B2 轻量化微调。", "Scores every hypothesis via formula, ¹H integral balance, and forward MAE—feeding lightweight Ascend 910B2 fine-tuning.");
   }
 
