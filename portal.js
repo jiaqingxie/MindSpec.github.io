@@ -6,9 +6,9 @@
  'use strict';
  const $=(s,parent=document)=>parent.querySelector(s);
  const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
- const configuration=await fetch('assets/service-config.json').then(r=>r.json()).catch(()=>({}));
+ const configuration=await fetch('assets/service-config.json?v='+Date.now()).then(r=>r.json()).catch(()=>({}));
  const local=['127.0.0.1','localhost'].includes(location.hostname);
- const api=local?'http://127.0.0.1:8721':configuration.api_base;
+ const api=configuration.api_base||(local?'http://127.0.0.1:8721':'');
  let connected=false,agentAvailable=true,active='structure',busy=false,lastRun=null, availableTools=null;
  const solutionNuclei={
   '31P':{label:'³¹P',symbol:'P',element:'phosphorus',smiles:'CCOP(=O)(OCC)OCC',example:'triethyl phosphate'},
@@ -79,8 +79,10 @@
  function showAvailability(){
   const indicator=$('#service-status');
   const llmLive=Boolean(lastStatus?.server_llm_configured);
-  indicator.textContent=connected?(llmLive?'MindSpec tools & LLM agent online':'MindSpec tools & Harness online (Direct / BYOK API)'):'Model service is reconnecting';
-  indicator.dataset.ready=String(connected);
+  if(indicator){
+   indicator.textContent=connected?(llmLive?'MindSpec tools & LLM agent online':'MindSpec tools & Harness online (Direct / BYOK API)'):'Model service is reconnecting';
+   indicator.dataset.ready=String(connected);
+  }
   const go=$('#run-agent');
   if(go){go.disabled=busy||!connected;go.title='';}
   const hint=$('#agent-availability');if(hint)hint.hidden=connected;
@@ -186,7 +188,7 @@
    if(s.conditions?.length>1)detail.append(el('p','sample-meta','Combined peak list from '+s.conditions.length+' acquisitions.'));
   });
   const actions=el('div','sample-actions');const save=el('button','button-secondary','Download record');save.type='button';save.onclick=()=>download(sample,sample.id+'.json');
-  const use=el('button','button-primary','Use this structure');use.type='button';use.onclick=()=>{switchTab('structure');$('#tool-smiles').value=sample.smiles;location.hash='tool';};actions.append(use,save);detail.append(actions);
+  const use=el('button','button-primary','Open in MindSpec App →');use.type='button';use.onclick=()=>{if(workspace){switchTab('structure');$('#tool-smiles').value=sample.smiles;location.hash='tool';}else{window.location.href='app/?smiles='+encodeURIComponent(sample.smiles);}};actions.append(use,save);detail.append(actions);
   const fields=el('details','sample-fields');fields.append(el('summary','','Inspect record fields'));fields.append(el('pre','',JSON.stringify(sample,null,2)));detail.append(fields);
   recordList.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===sample.id)));
  }
@@ -680,9 +682,11 @@
   }
   const response=el('div','tool-response');response.append(trace,output);workspace.append(form,response);if(name==='agent')showAvailability();
  }
- document.querySelectorAll('[data-tool-tab]').forEach(b=>b.onclick=()=>switchTab(b.dataset.toolTab));switchTab('structure');
+ if(workspace){
+  document.querySelectorAll('[data-tool-tab]').forEach(b=>b.onclick=()=>switchTab(b.dataset.toolTab));switchTab('structure');
+ }
  async function loadLinkedExample(){
-  if(busy)return;
+  if(busy||!workspace)return;
   const saved=location.hash.match(/^#run-([0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12})$/i);
   if(saved){switchTab('structure');run({},$('#tool-results'),$('#live-tool-progress'),saved[1]);$('#tool-workspace').scrollIntoView();return;}
   const nucleus=Object.keys(solutionNuclei).find(key=>location.hash==='#tool-'+key.toLowerCase());

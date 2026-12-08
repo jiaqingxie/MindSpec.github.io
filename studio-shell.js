@@ -1,26 +1,6 @@
 (() => {
-  const TAB_KEYS = ["workbench", "chat", "rsi"];
-
   function isZh() {
     return (document.documentElement.lang || "").toLowerCase().startsWith("zh");
-  }
-
-  function setStudioTab(tab, opts = {}) {
-    if (!TAB_KEYS.includes(tab)) tab = "workbench";
-    document.querySelectorAll("[data-studio-tab]").forEach((btn) => {
-      const active = btn.getAttribute("data-studio-tab") === tab;
-      btn.setAttribute("aria-selected", active ? "true" : "false");
-      btn.classList.toggle("is-active", active);
-    });
-    document.querySelectorAll("[data-studio-panel]").forEach((panel) => {
-      const active = panel.getAttribute("data-studio-panel") === tab;
-      panel.hidden = !active;
-      panel.classList.toggle("is-active", active);
-    });
-    if (opts.scroll) {
-      const studio = document.getElementById("studio");
-      if (studio) studio.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
   }
 
   function renderStudioCopy() {
@@ -34,37 +14,54 @@
       if (el) el.innerHTML = zh ? zhHtml : enHtml;
     };
 
-    setHtml("#portal-title", "分子波谱，<br><em>洞微析理。</em>", "Molecular spectra,<br><em>decoded.</em>");
+    setHtml(
+      "#portal-title",
+      "分子波谱，<br><em>洞微析理。</em>",
+      "Molecular spectra,<br><em>decoded.</em>",
+    );
     set(
       ".hero-description",
-      "面向有机化学与波谱解析的统一科学平台——输入 SMILES、中文分子名或实验峰表，毫秒级获得 ¹H 积分裂分、¹³C 碳谱、2D HSQC 指认与 RSI 物理闭环验证。",
-      "A unified spectroscopy instrument for organic chemistry—enter a SMILES, name, or measured peaks for millisecond ¹H integrals, ¹³C shifts, 2D HSQC assignments, and RSI closed-loop verification."
+      "面向有机化学与波谱解析的统一科学平台——点击进入独立清爽的在线对话工作空间，支持在线画分子、上传光谱、毫秒级 ¹H 积分裂分、¹³C 碳谱、2D HSQC 指认与 RSI 物理闭环验证。",
+      "A unified spectroscopy platform for organic chemistry—launch the clean standalone conversational workspace for Ketcher drawing, spectrum upload, millisecond ¹H integrals, ¹³C shifts, 2D HSQC assignments, and RSI closed-loop verification.",
     );
-    set("#ms-cta-workbench", "打开谱学工作台 →", "Open Workbench →");
-    set("#ms-cta-chat", "与智能体对话", "Ask AI Agent");
+    set("#ms-cta-workbench", "进入独立谱学空间 →", "Launch MindSpec App →");
+    set("#ms-cta-chat", "接入外部 MCP Agent", "Connect External MCP");
     set("#ms-proof-1", "实测核磁氢碳谱", "Experimental H/C spectra");
     set("#ms-proof-2", "¹³C 热池推理耗时", "Warm ¹³C inference");
     set("#ms-proof-3", "昇腾 910B2 原生适配", "Ascend 910B2 native");
 
-    set("#ms-studio-title", "在线谱学平台", "Interactive Spectroscopy Studio");
-    set("#ms-studio-sub", "工作台预测、自然语言智能体与 RSI 物理闭环验证，同一入口无缝切换。", "Structured workbench, live agent chat, and RSI physical verification in one instrument.");
-    set('[data-studio-tab="workbench"] .tab-label', "谱学工作台", "Workbench");
-    set('[data-studio-tab="chat"] .tab-label', "智能体对话", "Agent Chat");
-    set('[data-studio-tab="rsi"] .tab-label', "RSI 物理闭环", "RSI Closed Loop");
+    set("#ms-nav-app", "在线应用", "Web App");
+    set("#ms-nav-cap", "核心能力", "Capabilities");
 
-    set("#ms-wb-step-1", "① 选择左侧谱学任务", "① Choose a task");
-    set("#ms-wb-step-2", "② 输入 SMILES / 中文分子名 / 峰表", "② Enter SMILES, name, or peaks");
-    set("#ms-wb-step-3", "③ 实时查看交互谱图与 ¹H 积分", "③ Inspect spectrum & ¹H integrals");
-    set("#ms-studio-badge", "书生·析微 · ¹H/¹³C 热池在线", "MindSpec · ¹H/¹³C Warm Pool Live");
-    set("#ms-cases-summary", "展开查看 4 组完整多步 MCP 智能体录制案例", "View 4 recorded multi-step MCP Agent cases");
+    set("#ms-launch-eyebrow", "MINDSPEC WEB APP · 独立清爽对话工作空间", "MINDSPEC WEB APP · STANDALONE WORKSPACE");
+    set("#ms-launch-title", "从一个分子，开始探索", "Start exploring from a single molecule");
+    set(
+      "#ms-launch-sub",
+      "全新独立的清爽对话式网页端——保留专注无干扰的画布体验，内置 Ketcher 画分子、2D/3D 交互预览与光谱缩放图，由智能体自动调度 28 项 MindSpec MCP 谱学工具。",
+      "A calm, dedicated full-screen React workspace with in-browser Ketcher drawing, 2D/3D structure previews, zoomable spectra, and live routing across 28 MindSpec MCP tools.",
+    );
+    set("#ms-launch-btn", "打开独立网页端 →", "Open Clean Web App →");
+    set("#ms-launch-mcp", "外部 Agent MCP 配置", "External MCP Guide");
+    set("#ms-launch-f1", "Ketcher 在线画分子 · 2D / 3D 交互预览", "Ketcher editor · 2D / 3D viewer");
+    set("#ms-launch-f2", "28 项 MCP 工具 · ¹H 积分 / ¹³C / 2D HSQC / IR / MS", "28 MCP tools · NMR / HSQC / IR / MS");
+    set("#ms-launch-f3", "公网免登录即用 · 可选自带 DeepSeek API Key", "Zero-login access · Optional BYOK API");
+    set("#ms-launch-quick-lbl", "或带入示例问题直接跳转：", "Or jump straight in with an example:");
+    set("#ms-q1", "阿司匹林 ¹H 氢谱与积分 →", "Aspirin ¹H NMR + integrals →");
+    set("#ms-q2", "丁腈 2D HSQC 交叉峰 →", "Butanenitrile 2D HSQC →");
+    set("#ms-q3", "槲皮素 14 峰位原子指认 →", "Quercetin 14-peak assignment →");
+    set("#ms-q4", "乙醇 IR / Raman 理论光谱 →", "Ethanol IR / Raman spectra →");
 
     set("#ms-guide-eyebrow", "CORE CAPABILITIES · 核心能力", "CORE CAPABILITIES");
     set("#ms-guide-title", "从日常解谱到持续进化的三步闭环", "Three stages from routine analysis to self-improvement");
     set("#ms-g1-t", "统一鲁棒输入", "Robust unified input");
-    set("#ms-g1-p", "直接支持 SMILES、中英文常见分子名、文献氢碳谱峰表与统一 JSON，自动清洗标点并规范化结构。", "Accepts SMILES, EN/ZH molecule names, journal peak lists, and unified JSON with automatic normalization.");
+    set("#ms-g1-p", "直接支持手绘结构、SMILES、中英文常见分子名、实验峰表与光谱文件，自动规范化输入并校验边界。", "Accepts drawn structures, SMILES, EN/ZH molecule names, journal peak lists, and CSV/XYZ uploads with automatic validation.");
     set("#ms-g2-t", "毫秒级热池 + 精确 ¹H 积分", "Millisecond warm pool & ¹H integrals");
-    set("#ms-g2-p", "常驻内存模型池覆盖 ¹H（含精确质子积分与裂分）、¹³C（67ms）、³¹P/¹⁹F/¹¹B/²⁹Si 与 2D HSQC。", "Persistent warm workers predict ¹H (with exact integrals & multiplicity), ¹³C (67 ms), heteronuclei, and 2D HSQC.");
+    set("#ms-g2-p", "常驻内存模型池覆盖 ¹H（含精确质子积分与裂分）、¹³C（67ms）、³¹P/¹⁹F/¹¹B/²⁹Si、2D HSQC、IR/Raman 与 MS/MS。", "Persistent warm workers predict ¹H (with exact integrals & multiplicity), ¹³C (67 ms), heteronuclei, 2D HSQC, IR/Raman, and MS/MS.");
     set("#ms-g3-t", "RSI 物理闭环与昇腾 910B2", "Physical RSI & Ascend 910B2");
+    set("#ms-g3-p", "结合分子式、¹H 积分守恒与正向模拟 MAE 实时打分，自动沉淀高质量数据供华为昇腾 910B2 轻量化微调。", "Scores every hypothesis via formula, ¹H integral balance, and forward MAE—feeding lightweight Ascend 910B2 fine-tuning.");
+
+    set("#ms-rsi-section-eyebrow", "SPECRSI · 物理可验证自进化闭环", "SPECRSI · VERIFIABLE PHYSICAL CLOSED LOOP");
+    set("#ms-rsi-section-title", "RSI 物理闭环验证与昇腾 910B2 进化飞轮", "RSI Physical Closed Loop & Ascend 910B2 Flywheel");
     set("#rsi-card-title", "四阶段物理可验证自进化飞轮", "4-Stage Verifiable Self-Improvement Flywheel");
     set("#rsi-lbl-1", "闭环验证次数", "Closed-Loop Runs");
     set("#rsi-lbl-2", "平均 Reward", "Mean Reward");
@@ -77,49 +74,15 @@
     set("#rsi-s3-p", "联合核对分子式/不饱和度（25%）、¹H 质子积分守恒（25%）与最优峰匹配 MAE（50%）。", "Scores formula/IHD (25%), ¹H integral conservation (25%), and shift MAE (50%).");
     set("#rsi-s4-t", "华为昇腾 910B2 轻量化进化", "Ascend 910B2 NPU Evolution");
     set("#rsi-s4-p", "自动沉淀高置信 SFT 样本与 DPO 偏好对，驱动双卡昇腾 910B2 HCCL 增量微调。", "Exports verified SFT traces & DPO preference pairs for 2× Ascend 910B2 HCCL fine-tuning.");
-    set("#ms-g3-p", "结合分子式、¹H 积分守恒与正向模拟 MAE 实时打分，自动沉淀高质量数据供华为昇腾 910B2 轻量化微调。", "Scores every hypothesis via formula, ¹H integral balance, and forward MAE—feeding lightweight Ascend 910B2 fine-tuning.");
-  }
-
-  function handleHashRouting() {
-    const h = (window.location.hash || "").toLowerCase();
-    if (h === "#agent-demo") {
-      setStudioTab("chat", { scroll: true });
-    } else if (h === "#rsi") {
-      setStudioTab("rsi", { scroll: true });
-    } else if (h === "#tool" || h === "#tool-hsqc" || h === "#tool-sucrose" || h === "#studio") {
-      setStudioTab("workbench");
-    }
   }
 
   function init() {
-    document.querySelectorAll("[data-studio-tab]").forEach((btn) => {
-      btn.addEventListener("click", () => setStudioTab(btn.getAttribute("data-studio-tab")));
-    });
-
-    const ctaWb = document.getElementById("ms-cta-workbench");
-    if (ctaWb) ctaWb.addEventListener("click", (e) => { e.preventDefault(); setStudioTab("workbench", { scroll: true }); });
-    const ctaChat = document.getElementById("ms-cta-chat");
-    if (ctaChat) ctaChat.addEventListener("click", (e) => { e.preventDefault(); setStudioTab("chat", { scroll: true }); });
-
-    document.querySelectorAll('a[href="#tool"], a[href="#tool-hsqc"], a[href="#tool-sucrose"], a[href="#agent-demo"], a[href="#rsi"]').forEach((a) => {
-      a.addEventListener("click", (e) => {
-        const href = a.getAttribute("href");
-        e.preventDefault();
-        if (href === "#rsi") setStudioTab("rsi", { scroll: true });
-        else if (href === "#agent-demo") setStudioTab("chat", { scroll: true });
-        else setStudioTab("workbench", { scroll: true });
-        history.replaceState(null, "", href);
-      });
-    });
-
     renderStudioCopy();
     document.addEventListener("oms:language", renderStudioCopy);
-    new MutationObserver(renderStudioCopy).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
-
-    setStudioTab("workbench");
-    handleHashRouting();
-    window.addEventListener("hashchange", handleHashRouting);
-    window.mindspecStudio = { setStudioTab };
+    new MutationObserver(renderStudioCopy).observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["lang"],
+    });
   }
 
   document.addEventListener("DOMContentLoaded", init);
