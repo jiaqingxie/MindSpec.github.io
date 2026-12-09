@@ -21,14 +21,16 @@
     );
     set(
       ".hero-description",
-      "面向有机化学与波谱解析的统一科学平台——点击进入独立清爽的在线对话工作空间，支持在线画分子、上传光谱、毫秒级 ¹H 积分裂分、¹³C 碳谱、2D HSQC 指认与 RSI 物理闭环验证。",
-      "A unified spectroscopy platform for organic chemistry—launch the clean standalone conversational workspace for Ketcher drawing, spectrum upload, millisecond ¹H integrals, ¹³C shifts, 2D HSQC assignments, and RSI closed-loop verification.",
+      "面向有机化学与全谱学解析的统一科学基础设施（v1.1.0）——覆盖 56 项全谱学任务、79.7% 多谱联合结构解析、毫秒级热池推理与 4B–32B 双语智能体物理闭环。",
+      "An auditable full-spectrum spectroscopy ecosystem (v1.1.0)—56 active tasks across NMR, MS, IR/Raman, UV-Vis, HPLC & raw signals, 79.7% multi-spectrum elucidation, 1–6 ms warm inference, and 99.4% bilingual MCP agents.",
     );
     set("#ms-cta-workbench", "进入独立谱学空间 →", "Launch MindSpec App →");
     set("#ms-cta-chat", "接入外部 MCP Agent", "Connect External MCP");
-    set("#ms-proof-1", "实测核磁氢碳谱", "Experimental H/C spectra");
-    set("#ms-proof-2", "¹³C 热池推理耗时", "Warm ¹³C inference");
-    set("#ms-proof-3", "昇腾 910B2 原生适配", "Ascend 910B2 native");
+    set("#ms-cta-paper", "技术报告 PDF ↓", "Tech Report PDF ↓");
+    set("#ms-proof-1", "活跃全谱学任务 (v1.1)", "Active tasks (v1.1.0)");
+    set("#ms-proof-2", "核磁热池推理耗时", "Warm NMR latency");
+    set("#ms-proof-3", "多谱联合解析 Top-1", "Multi-spec Top-1");
+    set("#ms-proof-4", "14B 双语智能体路由", "14B bilingual agent");
 
     set("#ms-nav-app", "在线应用", "Web App");
     set("#ms-nav-cap", "核心能力", "Capabilities");
