@@ -868,7 +868,10 @@
       try {
         const resp = await fetch(apiBase + '/api/rsi/discover', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: {
+            'Content-Type': 'application/json',
+            ...(apiBase.includes('ngrok') ? { 'ngrok-skip-browser-warning': '1' } : {}),
+          },
           body: JSON.stringify(payload),
         });
         const res = await resp.json();

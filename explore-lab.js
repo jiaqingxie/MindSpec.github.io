@@ -170,10 +170,11 @@
   async function lookup(){
     if(pending || !query.trim())return;
     const smiles=query.trim(),modality=mode;
-    const base=['127.0.0.1','localhost'].includes(location.hostname)?'http://127.0.0.1:8721':config.api_base;
+    const base=config.api_base||(['127.0.0.1','localhost'].includes(location.hostname)?'http://127.0.0.1:8721':'');
     async function request(path, payload){
       if(!base)throw new TypeError('No API configured');
-      const res=await fetch(base+path,{method:payload?'POST':'GET',headers:payload?{'Content-Type':'application/json'}:undefined,
+      const headers={...(payload?{'Content-Type':'application/json'}:{}),...(base.includes('ngrok')?{'ngrok-skip-browser-warning':'1'}:{})};
+      const res=await fetch(base+path,{method:payload?'POST':'GET',headers:Object.keys(headers).length?headers:undefined,
         body:payload?JSON.stringify(payload):undefined,signal:AbortSignal.timeout(20000)});
       if(!res.ok){
         if(res.status===404||res.status>=500)throw new TypeError('API unavailable');

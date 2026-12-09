@@ -69,7 +69,9 @@
  const workspace=$('#tool-workspace');
  async function request(path,body){
   if(!api)throw Error('The model service is not configured.');
-  const response=await fetch(api+path,{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json'}:undefined,body:body?JSON.stringify(body):undefined,signal:AbortSignal.timeout(20000)});
+  const headers={...(body?{'Content-Type':'application/json'}:{})};
+  if(api.includes('ngrok'))headers['ngrok-skip-browser-warning']='1';
+  const response=await fetch(api+path,{method:body?'POST':'GET',headers:Object.keys(headers).length?headers:undefined,body:body?JSON.stringify(body):undefined,signal:AbortSignal.timeout(20000)});
   let result;
   try{result=await response.json();}catch(e){if(response.ok)throw e;}
   if(!response.ok){const failure=Error(result?.error||'The service could not complete this request');failure.retryable=response.status>=500;throw failure;}

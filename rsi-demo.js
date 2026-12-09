@@ -155,10 +155,15 @@
       chipsEl.appendChild(b);
     });
 
+    const apiHeaders = (extra = {}) => ({
+      ...(apiBase.includes("ngrok") ? { "ngrok-skip-browser-warning": "1" } : {}),
+      ...extra,
+    });
+
     async function refreshTelemetry() {
       if (!apiBase) return;
       try {
-        const res = await fetch(apiBase + "/api/rsi/status");
+        const res = await fetch(apiBase + "/api/rsi/status", { headers: apiHeaders() });
         if (!res.ok) return;
         const st = await res.json();
         const cEl = document.getElementById("rsi-kpi-count");
@@ -187,7 +192,7 @@
 
         const subResp = await fetch(apiBase + "/api/runs", {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
+          headers: apiHeaders({ "Content-Type": "application/json" }),
           body: JSON.stringify({ kind: "tool", task: "nmr.verify.closed_loop", inputs }),
         });
         const sub = await subResp.json();
@@ -195,7 +200,7 @@
 
         for (let i = 0; i < 40; i++) {
           await new Promise((r) => setTimeout(r, i < 4 ? 200 : 350));
-          const poll = await (await fetch(apiBase + "/api/runs/" + sub.id)).json();
+          const poll = await (await fetch(apiBase + "/api/runs/" + sub.id, { headers: apiHeaders() })).json();
           if (poll.status === "completed") {
             const ms = Math.round(performance.now() - t0);
             metaEl.textContent = (isZh() ? "闭环耗时 " : "Verified in ") + ms + " ms";
