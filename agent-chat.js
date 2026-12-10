@@ -68,16 +68,16 @@
   const baseSpan = el('span');
   const baseInput = el('input');
   baseInput.type = 'url';
-  baseInput.placeholder = 'https://hapiopen.cc/v1';
-  baseInput.value = saved.base_url || 'https://hapiopen.cc/v1';
+  baseInput.placeholder = 'https://discovery-api.intern-ai.org.cn/v1';
+  baseInput.value = saved.base_url || 'https://discovery-api.intern-ai.org.cn/v1';
   baseLabel.append(baseSpan, baseInput);
 
   const modelLabel = el('label');
   const modelSpan = el('span');
   const modelInput = el('input');
   modelInput.type = 'text';
-  modelInput.placeholder = 'deepseek-v4.1-flash';
-  modelInput.value = saved.model || 'deepseek-v4.1-flash';
+  modelInput.placeholder = 'deepseek-v4.1-flash-1017';
+  modelInput.value = saved.model || 'deepseek-v4.1-flash-1017';
   modelLabel.append(modelSpan, modelInput);
 
   const keyLabel = el('label');
@@ -102,8 +102,8 @@
   };
   const persistSettings = () => {
     const prov = {
-      base_url: baseInput.value.trim() || 'https://hapiopen.cc/v1',
-      model: modelInput.value.trim() || 'deepseek-v4.1-flash',
+      base_url: baseInput.value.trim() || 'https://discovery-api.intern-ai.org.cn/v1',
+      model: modelInput.value.trim() || 'deepseek-v4.1-flash-1017',
       api_key: keyInput.value.trim(),
     };
     saveProvider(prov);

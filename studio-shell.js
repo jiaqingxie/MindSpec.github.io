@@ -39,14 +39,14 @@
     set("#ms-launch-title", "从一个分子，开始探索", "Start exploring from a single molecule");
     set(
       "#ms-launch-sub",
-      "全新独立的清爽对话式网页端——保留专注无干扰的画布体验，内置 Ketcher 画分子、2D/3D 交互预览与光谱缩放图，由智能体自动调度 28 项 MindSpec MCP 谱学工具。",
-      "A calm, dedicated full-screen React workspace with in-browser Ketcher drawing, 2D/3D structure previews, zoomable spectra, and live routing across 28 MindSpec MCP tools.",
+      "全新独立的清爽对话式网页端——保留专注无干扰的画布体验，内置 Ketcher 画分子、2D/3D 交互预览与光谱缩放图，由端砚大模型智能体自动调度 66 项 MindSpec MCP 谱学工具（完整覆盖 v1.1.0 全部 56 项谱学任务）。",
+      "A calm, dedicated full-screen React workspace with in-browser Ketcher drawing, 2D/3D structure previews, zoomable spectra, and live routing across 66 MindSpec MCP tools covering all 56 v1.1.0 spectroscopy tasks.",
     );
     set("#ms-launch-btn", "打开独立网页端 →", "Open Clean Web App →");
     set("#ms-launch-mcp", "外部 Agent MCP 配置", "External MCP Guide");
     set("#ms-launch-f1", "Ketcher 在线画分子 · 2D / 3D 交互预览", "Ketcher editor · 2D / 3D viewer");
-    set("#ms-launch-f2", "28 项 MCP 工具 · ¹H 积分 / ¹³C / 2D HSQC / IR / MS", "28 MCP tools · NMR / HSQC / IR / MS");
-    set("#ms-launch-f3", "公网免登录即用 · 可选自带 DeepSeek API Key", "Zero-login access · Optional BYOK API");
+    set("#ms-launch-f2", "66 项 MCP 工具 · 1D/2D/重核 NMR · MS/EI-MS · IR/UV-Vis · HPLC · SignalNet", "66 MCP tools · All 56 v1.1.0 tasks (NMR / MS / IR / UV / HPLC / Signal)");
+    set("#ms-launch-f3", "端砚 TokenPlan 免费算力直连 · 免登录即用（可选自带 API Key）", "Powered by InternAI TokenPlan · Zero-login (Optional BYOK)");
     set("#ms-launch-quick-lbl", "或带入示例问题直接跳转：", "Or jump straight in with an example:");
     set("#ms-q1", "阿司匹林 ¹H 氢谱与积分 →", "Aspirin ¹H NMR + integrals →");
     set("#ms-q2", "丁腈 2D HSQC 交叉峰 →", "Butanenitrile 2D HSQC →");
