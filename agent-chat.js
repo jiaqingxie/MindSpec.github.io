@@ -16,8 +16,30 @@
     return n;
   };
 
-  // Load ephemeral BYOK settings from sessionStorage (cleared when browser tab closes; NEVER written to server DB)
+  // Load ephemeral BYOK settings from sessionStorage & selected InternAI model from localStorage
   const STORE_KEY = 'mindspec_agent_provider_v1';
+  const MODEL_KEY = 'mindspec_selected_model_v1';
+  const FALLBACK_MODELS = [
+    { id: 'Sage-A1.5', label: 'Sage-A1.5（推荐 · 稳快）' },
+    { id: 'intern-s2', label: '书生 · Intern-S2（深度推理）' },
+    { id: 'deepseek-v4.1-flash-1017', label: 'DeepSeek-V4.1-Flash（极速）' },
+    { id: 'glm-5.3', label: 'GLM-5.3（1M 长上下文）' },
+    { id: 'Agents-A1', label: 'Agents-A1（工具专精）' },
+    { id: 'Sage-S2.1-Flash', label: 'Sage-S2.1-Flash（轻量）' },
+    { id: 'Atria-Dawn', label: 'Atria-Dawn（科学探索）' },
+  ];
+  function loadSelectedModel() {
+    try {
+      return (localStorage.getItem(MODEL_KEY) || '').trim() || 'Sage-A1.5';
+    } catch {
+      return 'Sage-A1.5';
+    }
+  }
+  function saveSelectedModel(id) {
+    try {
+      localStorage.setItem(MODEL_KEY, id || 'Sage-A1.5');
+    } catch {}
+  }
   function loadProvider() {
     try {
       return JSON.parse(sessionStorage.getItem(STORE_KEY) || '{}');
@@ -51,11 +73,32 @@
   const statusDot = el('i');
   const statusText = el('span');
   statusBadge.append(statusDot, statusText);
+  const modelSelect = el('select', 'ms-chat-hdr-btn');
+  modelSelect.setAttribute('aria-label', '选择端砚在线模型');
+  modelSelect.style.maxWidth = '195px';
+  modelSelect.style.cursor = 'pointer';
+  const populateModelSelect = (opts) => {
+    const list = Array.isArray(opts) && opts.length ? opts : FALLBACK_MODELS;
+    const current = loadSelectedModel();
+    modelSelect.replaceChildren();
+    for (const item of list) {
+      const o = document.createElement('option');
+      o.value = item.id;
+      o.textContent = item.tag ? `${item.label} · ${item.tag}` : item.label;
+      if (item.id === current) o.selected = true;
+      modelSelect.append(o);
+    }
+  };
+  populateModelSelect(FALLBACK_MODELS);
+  modelSelect.onchange = () => {
+    saveSelectedModel(modelSelect.value);
+    updateBadge();
+  };
   const apiToggle = el('button', 'ms-chat-hdr-btn');
   apiToggle.type = 'button';
   const clearBtn = el('button', 'ms-chat-hdr-btn');
   clearBtn.type = 'button';
-  actions.append(statusBadge, apiToggle, clearBtn);
+  actions.append(statusBadge, modelSelect, apiToggle, clearBtn);
   header.append(titleGroup, actions);
 
   // Collapsible API Settings Drawer
@@ -76,8 +119,8 @@
   const modelSpan = el('span');
   const modelInput = el('input');
   modelInput.type = 'text';
-  modelInput.placeholder = 'deepseek-v4.1-flash-1017';
-  modelInput.value = saved.model || 'deepseek-v4.1-flash-1017';
+  modelInput.placeholder = 'Sage-A1.5';
+  modelInput.value = saved.model || 'Sage-A1.5';
   modelLabel.append(modelSpan, modelInput);
 
   const keyLabel = el('label');
@@ -103,7 +146,7 @@
   const persistSettings = () => {
     const prov = {
       base_url: baseInput.value.trim() || 'https://discovery-api.intern-ai.org.cn/v1',
-      model: modelInput.value.trim() || 'deepseek-v4.1-flash-1017',
+      model: modelInput.value.trim() || 'Sage-A1.5',
       api_key: keyInput.value.trim(),
     };
     saveProvider(prov);
@@ -248,8 +291,8 @@
     appendMessage(
       'assistant',
       t(
-        'Welcome to **MindSpec Agent Harness**. Ask me to predict **¹H NMR (with integrals)**, **¹³C / ³¹P / ¹⁹F / ¹¹B / ²⁹Si NMR**, **2D HSQC**, or **peak-to-atom assignments** — I will invoke the live MCP spectroscopy tools and render interactive spectra directly here.\n- Works immediately in **Direct Harness** mode, or click **API Settings** above to connect your own DeepSeek / OpenAI-compatible API key for multi-step LLM reasoning.',
-        '欢迎使用 **书生·析微（MindSpec）智能体对话工作台**。你可以直接让我预测 **¹H 氢谱（含积分与裂分）**、**¹³C / ³¹P / ¹⁹F / ¹¹B / ²⁹Si 核磁**、**2D HSQC** 或进行 **实测峰位指认**，系统会实时调用 MCP 谱学工具并在此直接绘制交互谱图。\n- 开箱支持 **MindSpec 直连工具模式**；点击右上角 **API 设置** 填入你的 DeepSeek / OpenAI 兼容 API Key，即可启用完整多步大模型智能体规划。'
+        'Welcome to **MindSpec Agent Harness** powered by **InternAI TokenPlan** (7 selectable models + 66 live spectroscopy MCP tools). Ask for **1D/2D NMR**, **IR/Raman**, **ESI/EI-MS**, **HOMO–LUMO gap**, or **peak assignments** — pick any model from the selector above with no API key required.',
+        '欢迎使用 **书生·析微（MindSpec）智能体工作台**，默认由 **端砚 TokenPlan** 免费托管（支持顶部下拉自由切换 7 款大模型，直连全部 66 项谱学 MCP 工具）。可直接预测 **1D/2D/杂核 NMR、IR/Raman、ESI/EI-MS、HOMO–LUMO 能隙、峰位指认与多谱联合解析**，免配 API Key 开箱即用。'
       )
     );
   }
@@ -268,7 +311,8 @@
     if (hasByok) {
       statusText.textContent = t(`BYOK LLM · ${modelInput.value.trim() || 'custom'}`, `自定义 API · ${modelInput.value.trim() || '已配置'}`);
     } else if (hasServerLlm) {
-      statusText.textContent = t(`Live LLM · ${serverStatus.model}`, `大模型在线 · ${serverStatus.model}`);
+      const chosen = modelSelect.value || serverStatus.model || 'Sage-A1.5';
+      statusText.textContent = t(`TokenPlan · ${chosen}`, `端砚在线 · ${chosen}`);
     } else {
       statusText.textContent = t('Direct Harness Online (Click API Settings for LLM)', '直连工具在线（可配 API 开启大模型）');
     }
@@ -327,10 +371,12 @@
     };
     if (keyInput.value.trim()) {
       payload.provider = {
-        base_url: baseInput.value.trim() || 'https://hapiopen.cc/v1',
-        model: modelInput.value.trim() || 'deepseek-v4.1-flash',
+        base_url: baseInput.value.trim() || 'https://discovery-api.intern-ai.org.cn/v1',
+        model: modelInput.value.trim() || 'Sage-A1.5',
         api_key: keyInput.value.trim(),
       };
+    } else if (modelSelect.value) {
+      payload.model = modelSelect.value;
     }
 
     try {
@@ -364,7 +410,7 @@
           const item = el('div', 'ms-h-step ' + (done ? 'is-done' : 'is-running'));
           item.append(
             el('span', 'ms-h-tag', t('04 LLM Stream', '04 模型实时输出')),
-            el('span', 'ms-h-val', done ? (liveStream.model || 'Done') : `${liveStream.model || 'DeepSeek'} ${zh() ? '流式生成中…' : 'streaming…'}`)
+            el('span', 'ms-h-val', done ? (liveStream.model || 'Done') : `${liveStream.model || '端砚模型'} ${zh() ? '流式生成中…' : 'streaming…'}`)
           );
           reply.harnessBox.append(item);
         }
@@ -432,7 +478,7 @@
           reply.bodyBox.replaceChildren(renderMarkdownLite(live.content));
           feed.scrollTop = feed.scrollHeight;
         } else if (live?.reasoning) {
-          reply.bodyBox.textContent = t(`DeepSeek reasoning… ${elapsed} s`, `DeepSeek 正在深度思考… ${elapsed} s`);
+          reply.bodyBox.textContent = t(`${live?.model || 'Model'} reasoning… ${elapsed} s`, `${live?.model || '端砚模型'} 正在深度思考… ${elapsed} s`);
         } else {
           reply.bodyBox.textContent = t(`Running MindSpec Harness… ${elapsed} s`, `正在运行 书生·析微 Harness… ${elapsed} s`);
         }
@@ -464,6 +510,9 @@
     serverStatus = e.detail?.status || null;
     if (serverStatus?.default_base_url && !saved.base_url) baseInput.value = serverStatus.default_base_url;
     if (serverStatus?.default_model && !saved.model) modelInput.value = serverStatus.default_model;
+    if (Array.isArray(serverStatus?.model_options) && serverStatus.model_options.length) {
+      populateModelSelect(serverStatus.model_options);
+    }
     updateBadge();
   });
 
