@@ -7,7 +7,7 @@
       "ownership": "our_prepared_view_of_external_measurements",
       "source": "NMRSpec / NMRTrans benchmark",
       "split": "test",
-      "path": "/mnt/shared-storage-user/xiejiaqing/MindSpec/data/align_eval/nmrspec_test/test.jsonl",
+      "path": "WORKSPACE/MindSpec/data/align_eval/nmrspec_test/test.jsonl",
       "sha256": "256ca2d733db0103e99aad5855bc66b73e3a0bd2117ce2bd3204b63eff0f67a2",
       "records": 10000,
       "h_spectrum_records": 10000,
@@ -145,7 +145,7 @@
       "ownership": "our_prepared_view_of_external_measurements",
       "source": "OpenDataLab / WanJuan experimental patent corpus; team-curated InChI view",
       "split": "test",
-      "path": "/mnt/shared-storage-user/xiejiaqing/MindSpec/data/align_eval/patent_test_10k/test.jsonl",
+      "path": "WORKSPACE/MindSpec/data/align_eval/patent_test_10k/test.jsonl",
       "sha256": "4f90649fce7bbc0d1aa92056baf46ff28ca15b95880f0af8c269b87057e5808a",
       "records": 10000,
       "h_spectrum_records": 10206,
@@ -366,7 +366,7 @@
       "ownership": "our_prepared_view_of_external_measurements",
       "source": "NMRExp",
       "split": "test",
-      "path": "/mnt/shared-storage-user/xiejiaqing/MindSpec/data/align_eval/nmrexp_exp_10k/test.jsonl",
+      "path": "WORKSPACE/MindSpec/data/align_eval/nmrexp_exp_10k/test.jsonl",
       "sha256": "e074dab3cc749e126bea8abc348a46f895dd033e5b45a21cacb28035741a2d11",
       "records": 9183,
       "h_spectrum_records": 9024,
@@ -554,7 +554,7 @@
       "ownership": "our_prepared_view_of_external_measurements",
       "source": "NMRGym",
       "split": "test",
-      "path": "/mnt/shared-storage-user/xiejiaqing/MindSpec/data/align_eval/nmrgym_test/test.jsonl",
+      "path": "WORKSPACE/MindSpec/data/align_eval/nmrgym_test/test.jsonl",
       "sha256": "bf8cb0cdcaf19884349e15230206c6110a29b479b1a04bec7ec0b9e5bff3ff9b",
       "records": 10000,
       "h_spectrum_records": 10000,
@@ -742,7 +742,7 @@
       "ownership": "MindSpec_computed_spectra",
       "source": "MindSpec calculated observables; source_dataset identifies molecular-library origins, not experimental spectra",
       "split": "test",
-      "path": "/mnt/shared-storage-user/xiejiaqing/openmolspec-studio-portable/benchmark_data/release_v1_ks200k_hc_nmr_minmax/vib2mol/openspec_test.lmdb",
+      "path": "WORKSPACE/openmolspec-studio-portable/benchmark_data/release_v1_ks200k_hc_nmr_minmax/vib2mol/openspec_test.lmdb",
       "sha256": "736a234607992865136b23b3d091b26323936f08377362a196fe97ceb3bdb6a1",
       "records": 20390,
       "ir_records": 20390,
@@ -5049,7 +5049,7 @@
         "Atom_number_diff_env"
       ],
       "size_bytes": 476631,
-      "path": "/mnt/shared-storage-user/xiejiaqing/data/NMRExp/nmrexp_11B_usable.parquet"
+      "path": "WORKSPACE/data/NMRExp/nmrexp_11B_usable.parquet"
     },
     {
       "id": "nmrexp_13C_usable",
@@ -5068,7 +5068,7 @@
         "Atom_number_diff_env"
       ],
       "size_bytes": 213967272,
-      "path": "/mnt/shared-storage-user/xiejiaqing/data/NMRExp/nmrexp_13C_usable.parquet"
+      "path": "WORKSPACE/data/NMRExp/nmrexp_13C_usable.parquet"
     },
     {
       "id": "nmrexp_19F_usable",
@@ -5087,7 +5087,7 @@
         "Atom_number_diff_env"
       ],
       "size_bytes": 8595638,
-      "path": "/mnt/shared-storage-user/xiejiaqing/data/NMRExp/nmrexp_19F_usable.parquet"
+      "path": "WORKSPACE/data/NMRExp/nmrexp_19F_usable.parquet"
     },
     {
       "id": "nmrexp_1H_usable",
@@ -5106,7 +5106,7 @@
         "Atom_number_diff_env"
       ],
       "size_bytes": 316864911,
-      "path": "/mnt/shared-storage-user/xiejiaqing/data/NMRExp/nmrexp_1H_usable.parquet"
+      "path": "WORKSPACE/data/NMRExp/nmrexp_1H_usable.parquet"
     },
     {
       "id": "nmrexp_29Si_usable",
@@ -5125,7 +5125,7 @@
         "Atom_number_diff_env"
       ],
       "size_bytes": 96470,
-      "path": "/mnt/shared-storage-user/xiejiaqing/data/NMRExp/nmrexp_29Si_usable.parquet"
+      "path": "WORKSPACE/data/NMRExp/nmrexp_29Si_usable.parquet"
     },
     {
       "id": "nmrexp_31P_usable",
@@ -5144,7 +5144,7 @@
         "Atom_number_diff_env"
       ],
       "size_bytes": 1063342,
-      "path": "/mnt/shared-storage-user/xiejiaqing/data/NMRExp/nmrexp_31P_usable.parquet"
+      "path": "WORKSPACE/data/NMRExp/nmrexp_31P_usable.parquet"
     },
     {
       "id": "MassSpecGym_test_full",
@@ -5164,7 +5164,7 @@
         "prec_type": "[M+Na]+",
         "peaks": "[('83.0491', '0.16216216216216217'), ('123.0417', '0.04704704704704705'), ('134.0964', '1.0'), ('141.0509', '0.043043043043043044'), ('156.0781', '0.2032032032032032'), ('202.0836', '0.30430430430430433'), ('216.1383', '0.2032032032032032'), ('244.1308', '0.11911911911911911'), ('266.1135', '0.6256256256256256'), ('284.1254', '0.2782782782782783'), ('302.136', '0.04604604604604605'), ('384.1765', '0.4064064064064064')]"
       },
-      "path": "/mnt/shared-storage-user/xiejiaqing/MassSpecGym-MAGMA-annotation/data/MassSpecGym_test_full.csv",
+      "path": "WORKSPACE/MassSpecGym-MAGMA-annotation/data/MassSpecGym_test_full.csv",
       "sha256": "1dc029f5e6ac6709aa5bc1c8986859f3f0f6403ea777740ed465e9e254420937",
       "count_scope": "complete CSV scan"
     }
@@ -5173,7 +5173,7 @@
     "ownership": "team_curated_derivative_of_WanJuan_patent_measurements",
     "summary": {
       "format_version": 2,
-      "source": "/mnt/shared-storage-user/luxinyu/nmr_project/model_data/hc_nmr_unique_v1",
+      "source": "WORKSPACE/nmr_project/model_data/hc_nmr_unique_v1",
       "seed": 2026,
       "split_method": "SHA256(seed:representative Murcko scaffold), 80/10/10; one InChI per split",
       "deduplicated_by": "standard_inchi",

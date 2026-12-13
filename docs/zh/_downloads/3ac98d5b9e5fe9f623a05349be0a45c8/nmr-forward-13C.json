@@ -193,28 +193,28 @@
           ],
           "prediction_files": [
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/nmrspec_test_C/fold_0/cv_seed_42_fold_0_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/nmrspec_test_C/fold_0/cv_seed_42_fold_0_valid.out.pkl",
               "sha256": "ff8be665b97813c6218741a871b1863e575e03f3fe1967fab0601eb51e0ae4a5"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/nmrspec_test_C/fold_1/cv_seed_42_fold_1_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/nmrspec_test_C/fold_1/cv_seed_42_fold_1_valid.out.pkl",
               "sha256": "f5786b57c8e9761fc06e4dca51113320c0800e1a88b970eeb97709cad798d7ca"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/nmrspec_test_C/fold_2/cv_seed_42_fold_2_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/nmrspec_test_C/fold_2/cv_seed_42_fold_2_valid.out.pkl",
               "sha256": "663c3ae04aab4124f7fe30000a86e901137c246344c14f3fbd04b8cce707d3d9"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/nmrspec_test_C/fold_3/cv_seed_42_fold_3_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/nmrspec_test_C/fold_3/cv_seed_42_fold_3_valid.out.pkl",
               "sha256": "d0d729c284ec143df94b0c4449c624cf93fafefbccaa5b15a22234e3f9beb68f"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/nmrspec_test_C/fold_4/cv_seed_42_fold_4_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/nmrspec_test_C/fold_4/cv_seed_42_fold_4_valid.out.pkl",
               "sha256": "011807a527d6b2781d5a845a22cd77b0f707a0bbe833d200652602d932928a1e"
             }
           ],
           "metadata": {
-            "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/data_ours/nmrspec_test_C/valid.lmdb",
+            "path": "WORKSPACE/models/nmrnetpp/data_ours/nmrspec_test_C/valid.lmdb",
             "sha256": "af9b3347e8375e4aaedec3866ad116ab6da548224dc80637a0c7d9f1d1395a67"
           }
         },
@@ -401,28 +401,28 @@
           ],
           "prediction_files": [
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/nmrspec_test_C/cv_seed_42_fold_0/cv_seed_42_fold_0_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/nmrspec_test_C/cv_seed_42_fold_0/cv_seed_42_fold_0_valid.out.pkl",
               "sha256": "dbba172609bd6a6f903486044e2560c709fc8ddf763b72ed3961ebb03a6f212d"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/nmrspec_test_C/cv_seed_42_fold_1/cv_seed_42_fold_1_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/nmrspec_test_C/cv_seed_42_fold_1/cv_seed_42_fold_1_valid.out.pkl",
               "sha256": "e64b371393e7f073becffb5b59700a797705d05f394154250cbf52e689dac900"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/nmrspec_test_C/cv_seed_42_fold_2/cv_seed_42_fold_2_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/nmrspec_test_C/cv_seed_42_fold_2/cv_seed_42_fold_2_valid.out.pkl",
               "sha256": "0248c26b7c3b87283ab022c5d058a80179d8276f23553d3f3338acb3f7cbe974"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/nmrspec_test_C/cv_seed_42_fold_3/cv_seed_42_fold_3_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/nmrspec_test_C/cv_seed_42_fold_3/cv_seed_42_fold_3_valid.out.pkl",
               "sha256": "2f7bd6142eae9ef9b908f5b6c163f43ee2534291a673e6e5f61ffd01b9706167"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/nmrspec_test_C/cv_seed_42_fold_4/cv_seed_42_fold_4_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/nmrspec_test_C/cv_seed_42_fold_4/cv_seed_42_fold_4_valid.out.pkl",
               "sha256": "217a5e97e1667e3ed24b22034809b09d79fef5d1e13d9acef7e27b89a85912e6"
             }
           ],
           "metadata": {
-            "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/data_ours/nmrspec_test_C/valid.lmdb",
+            "path": "WORKSPACE/models/nmrnetpp/data_ours/nmrspec_test_C/valid.lmdb",
             "sha256": "af9b3347e8375e4aaedec3866ad116ab6da548224dc80637a0c7d9f1d1395a67"
           }
         }
@@ -618,28 +618,28 @@
           ],
           "prediction_files": [
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/patent_test_10k_C/fold_0/cv_seed_42_fold_0_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/patent_test_10k_C/fold_0/cv_seed_42_fold_0_valid.out.pkl",
               "sha256": "68ccf1c87e2e83ddc74c0e3d9e2d8e51dae4741f67dbf2a56454f4191ccef54c"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/patent_test_10k_C/fold_1/cv_seed_42_fold_1_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/patent_test_10k_C/fold_1/cv_seed_42_fold_1_valid.out.pkl",
               "sha256": "9b029e5e9f8b815dadd322e41e4f74b72b9ba3600b4295e8f21c5f6803a8f34a"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/patent_test_10k_C/fold_2/cv_seed_42_fold_2_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/patent_test_10k_C/fold_2/cv_seed_42_fold_2_valid.out.pkl",
               "sha256": "00412227d457b7ea992ace2ec6fe8453f59c36bef909f46a8b0792e956835496"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/patent_test_10k_C/fold_3/cv_seed_42_fold_3_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/patent_test_10k_C/fold_3/cv_seed_42_fold_3_valid.out.pkl",
               "sha256": "9ff483d6139bc2d00aa45eea4fd78a6426499a78d0c122cfc1d9644c90bcbdfd"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/patent_test_10k_C/fold_4/cv_seed_42_fold_4_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/patent_test_10k_C/fold_4/cv_seed_42_fold_4_valid.out.pkl",
               "sha256": "da71440f67859ae914a11ec888c758986c74133c466130764fb47e9a16aa0cac"
             }
           ],
           "metadata": {
-            "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/data_ours/patent_test_10k_C/valid.lmdb",
+            "path": "WORKSPACE/models/nmrnetpp/data_ours/patent_test_10k_C/valid.lmdb",
             "sha256": "36c2d5bfff146ddada5a7d6a5a2259bcf0a0c5eef70f65fcce8d518c268b7006"
           }
         },
@@ -828,28 +828,28 @@
           ],
           "prediction_files": [
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/patent_test_10k_C/cv_seed_42_fold_0/cv_seed_42_fold_0_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/patent_test_10k_C/cv_seed_42_fold_0/cv_seed_42_fold_0_valid.out.pkl",
               "sha256": "4e8242ce41761a0d6f678eda74bb9b04171a4c7bbe39187f4b759451656bc35f"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/patent_test_10k_C/cv_seed_42_fold_1/cv_seed_42_fold_1_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/patent_test_10k_C/cv_seed_42_fold_1/cv_seed_42_fold_1_valid.out.pkl",
               "sha256": "d4302cca17d1b11f1ebb7afcce3d90a263865e532e6e188db6c825f8441a96d6"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/patent_test_10k_C/cv_seed_42_fold_2/cv_seed_42_fold_2_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/patent_test_10k_C/cv_seed_42_fold_2/cv_seed_42_fold_2_valid.out.pkl",
               "sha256": "3a80f31e87cd210e767201e100c27efc76372aa4463c3dd31cdb7f45eef6002c"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/patent_test_10k_C/cv_seed_42_fold_3/cv_seed_42_fold_3_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/patent_test_10k_C/cv_seed_42_fold_3/cv_seed_42_fold_3_valid.out.pkl",
               "sha256": "601fba2ea2eb5716504cac7a25016f9fda2737f74e1a39fd9ca4374df0dda6b4"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/patent_test_10k_C/cv_seed_42_fold_4/cv_seed_42_fold_4_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/patent_test_10k_C/cv_seed_42_fold_4/cv_seed_42_fold_4_valid.out.pkl",
               "sha256": "153c3bc207cccd0ce47035fd04746a989ed309fc291c8183283209ad887c5805"
             }
           ],
           "metadata": {
-            "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/data_ours/patent_test_10k_C/valid.lmdb",
+            "path": "WORKSPACE/models/nmrnetpp/data_ours/patent_test_10k_C/valid.lmdb",
             "sha256": "36c2d5bfff146ddada5a7d6a5a2259bcf0a0c5eef70f65fcce8d518c268b7006"
           }
         }
@@ -1035,28 +1035,28 @@
           ],
           "prediction_files": [
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/nmrexp_exp_10k_C/fold_0/cv_seed_42_fold_0_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/nmrexp_exp_10k_C/fold_0/cv_seed_42_fold_0_valid.out.pkl",
               "sha256": "624420df347a95de9c4ab9c55bd9d3d58e077ab62fdf3a5295d15500efa88d41"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/nmrexp_exp_10k_C/fold_1/cv_seed_42_fold_1_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/nmrexp_exp_10k_C/fold_1/cv_seed_42_fold_1_valid.out.pkl",
               "sha256": "f2da0f6c17065ba7898a3d651b957492138bada1b1211b819ca24556110a7b55"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/nmrexp_exp_10k_C/fold_2/cv_seed_42_fold_2_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/nmrexp_exp_10k_C/fold_2/cv_seed_42_fold_2_valid.out.pkl",
               "sha256": "8ce0f79260ad800c781ce19261ef7ce48bdc4abe6459c0ab3c58d85641482ea8"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/nmrexp_exp_10k_C/fold_3/cv_seed_42_fold_3_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/nmrexp_exp_10k_C/fold_3/cv_seed_42_fold_3_valid.out.pkl",
               "sha256": "f443fd3774f6676549823c774edc56e16ef59fe9ed6cbf29ea7af0566b9367e0"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/nmrexp_exp_10k_C/fold_4/cv_seed_42_fold_4_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/nmrexp_exp_10k_C/fold_4/cv_seed_42_fold_4_valid.out.pkl",
               "sha256": "b4324b2a31524aba999e0a74cf6135875ad315ca946897c46bb0bc2b8a5a4fc2"
             }
           ],
           "metadata": {
-            "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/data_ours/nmrexp_exp_10k_C/valid.lmdb",
+            "path": "WORKSPACE/models/nmrnetpp/data_ours/nmrexp_exp_10k_C/valid.lmdb",
             "sha256": "d9cf43362937ab92bc78e0573f7c0c7e6107ebb2999e38de24fe4c615bb18bdc"
           }
         },
@@ -1235,28 +1235,28 @@
           ],
           "prediction_files": [
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/nmrexp_exp_10k_C/cv_seed_42_fold_0/cv_seed_42_fold_0_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/nmrexp_exp_10k_C/cv_seed_42_fold_0/cv_seed_42_fold_0_valid.out.pkl",
               "sha256": "25628ad1372776fef019ea606acf61be82e1ac5ce628c78016d11756132d459c"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/nmrexp_exp_10k_C/cv_seed_42_fold_1/cv_seed_42_fold_1_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/nmrexp_exp_10k_C/cv_seed_42_fold_1/cv_seed_42_fold_1_valid.out.pkl",
               "sha256": "d9e21d850ba883aefc896f5124273ff58b4b098d73da0bbebb5e09f965b48c6f"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/nmrexp_exp_10k_C/cv_seed_42_fold_2/cv_seed_42_fold_2_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/nmrexp_exp_10k_C/cv_seed_42_fold_2/cv_seed_42_fold_2_valid.out.pkl",
               "sha256": "2745c884325ff7f89599bc5f8265d27b0b321c749d0abba5330842adde9010d9"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/nmrexp_exp_10k_C/cv_seed_42_fold_3/cv_seed_42_fold_3_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/nmrexp_exp_10k_C/cv_seed_42_fold_3/cv_seed_42_fold_3_valid.out.pkl",
               "sha256": "2386a25f92ba4268a51dc40afde33aa50f7b39d2b697edbcba4333338976c2a8"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/nmrexp_exp_10k_C/cv_seed_42_fold_4/cv_seed_42_fold_4_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/nmrexp_exp_10k_C/cv_seed_42_fold_4/cv_seed_42_fold_4_valid.out.pkl",
               "sha256": "cf0b51a4c4adbed23854caa6b20c7e768daba2bd92c54cd3b5f53bd0acf20fb8"
             }
           ],
           "metadata": {
-            "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/data_ours/nmrexp_exp_10k_C/valid.lmdb",
+            "path": "WORKSPACE/models/nmrnetpp/data_ours/nmrexp_exp_10k_C/valid.lmdb",
             "sha256": "d9cf43362937ab92bc78e0573f7c0c7e6107ebb2999e38de24fe4c615bb18bdc"
           }
         }
@@ -1484,28 +1484,28 @@
           ],
           "prediction_files": [
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/nmrgym_test_C/fold_0/cv_seed_42_fold_0_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/nmrgym_test_C/fold_0/cv_seed_42_fold_0_valid.out.pkl",
               "sha256": "48702d165bde7eb4c6e6d857590db8253490fb7860aebc209a187786f4798709"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/nmrgym_test_C/fold_1/cv_seed_42_fold_1_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/nmrgym_test_C/fold_1/cv_seed_42_fold_1_valid.out.pkl",
               "sha256": "a2ea028e98fc122bb9bc18db9dbea1ff024d5c35c9ae3504da9328c3b4f1ad10"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/nmrgym_test_C/fold_2/cv_seed_42_fold_2_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/nmrgym_test_C/fold_2/cv_seed_42_fold_2_valid.out.pkl",
               "sha256": "ca9baa19a1dcedc6943681055275cc036b532aac82e6073ca00720c001998c05"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/nmrgym_test_C/fold_3/cv_seed_42_fold_3_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/nmrgym_test_C/fold_3/cv_seed_42_fold_3_valid.out.pkl",
               "sha256": "54f56526bb5a88536c6d282fbdd22b0bf519afe0f2c5fc615bf6e4423cebfa13"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnet/results/nmrgym_test_C/fold_4/cv_seed_42_fold_4_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnet/results/nmrgym_test_C/fold_4/cv_seed_42_fold_4_valid.out.pkl",
               "sha256": "ac84289c03b6daa55ecaea1cfa86c3b6e5bdc98c50bf1a37b5532eb8d0ebc992"
             }
           ],
           "metadata": {
-            "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/data_ours/nmrgym_test_C/valid.lmdb",
+            "path": "WORKSPACE/models/nmrnetpp/data_ours/nmrgym_test_C/valid.lmdb",
             "sha256": "338d75001a0c028dd4eacba5c97f47b80460a485f0e6507b0f8eb459898f8d70"
           }
         },
@@ -1726,28 +1726,28 @@
           ],
           "prediction_files": [
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/nmrgym_test_C/cv_seed_42_fold_0/cv_seed_42_fold_0_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/nmrgym_test_C/cv_seed_42_fold_0/cv_seed_42_fold_0_valid.out.pkl",
               "sha256": "0faa36ab353442e1d3c0519a7b309721abfe57289dc1b3e9450f6bf2aab12591"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/nmrgym_test_C/cv_seed_42_fold_1/cv_seed_42_fold_1_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/nmrgym_test_C/cv_seed_42_fold_1/cv_seed_42_fold_1_valid.out.pkl",
               "sha256": "6b29125add86bda481e30aa02896e6a29dc7983b6beaca8f16330c7f0abd0720"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/nmrgym_test_C/cv_seed_42_fold_2/cv_seed_42_fold_2_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/nmrgym_test_C/cv_seed_42_fold_2/cv_seed_42_fold_2_valid.out.pkl",
               "sha256": "779124f5eedc1d38ae050543480722098a0741bb58e577f547f548018ee653b8"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/nmrgym_test_C/cv_seed_42_fold_3/cv_seed_42_fold_3_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/nmrgym_test_C/cv_seed_42_fold_3/cv_seed_42_fold_3_valid.out.pkl",
               "sha256": "f319a60d7c4efa91e9c01fd38fd1d8660709238121ce96c4a0041a20c4a2c101"
             },
             {
-              "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/results/nmrgym_test_C/cv_seed_42_fold_4/cv_seed_42_fold_4_valid.out.pkl",
+              "path": "WORKSPACE/models/nmrnetpp/results/nmrgym_test_C/cv_seed_42_fold_4/cv_seed_42_fold_4_valid.out.pkl",
               "sha256": "2d923b70782fb919285bac59751b2a738ca12f606e933c691fea1a526326ab5c"
             }
           ],
           "metadata": {
-            "path": "/mnt/shared-storage-user/xiejiaqing/models/nmrnetpp/data_ours/nmrgym_test_C/valid.lmdb",
+            "path": "WORKSPACE/models/nmrnetpp/data_ours/nmrgym_test_C/valid.lmdb",
             "sha256": "338d75001a0c028dd4eacba5c97f47b80460a485f0e6507b0f8eb459898f8d70"
           }
         }

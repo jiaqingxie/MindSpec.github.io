@@ -2,22 +2,22 @@
   "completed": true,
   "training_performed": false,
   "source_files": {
-    "/mnt/shared-storage-user/luxinyu/nmr_project/model_data/hc_nmr_inchi_v1/train.jsonl": {
+    "WORKSPACE/nmr_project/model_data/hc_nmr_inchi_v1/train.jsonl": {
       "sha256": "0dc886524d8729874c09b6530932025e6bec89ba8bd3272d3e222debde9a85be",
       "bytes": 2250060361,
       "mtime_ns": 1790221754626411826
     },
-    "/mnt/shared-storage-user/luxinyu/nmr_project/model_data/hc_nmr_inchi_v1/val.jsonl": {
+    "WORKSPACE/nmr_project/model_data/hc_nmr_inchi_v1/val.jsonl": {
       "sha256": "484c228b6ada572f52444cfae8e42371b927f411a47ef076d8e26bd957b867ec",
       "bytes": 264350326,
       "mtime_ns": 1790221754628517460
     },
-    "/mnt/shared-storage-user/luxinyu/nmr_project/model_data/hc_nmr_inchi_v1/test.jsonl": {
+    "WORKSPACE/nmr_project/model_data/hc_nmr_inchi_v1/test.jsonl": {
       "sha256": "27ec1c9ade321559675dd84a880b1825e525a452d479a966a465eccddc8e79ae",
       "bytes": 266794652,
       "mtime_ns": 1790221754631436197
     },
-    "/mnt/shared-storage-user/xiejiaqing/data/NMRExp/NMRexp_10to24_1_1004.parquet": {
+    "WORKSPACE/data/NMRExp/NMRexp_10to24_1_1004.parquet": {
       "sha256": "f438d0052f3b36594e35f7141257b1533be2ec5f1680019e62ee556964281b7d",
       "bytes": 661259287,
       "mtime_ns": 1768879332186759950
