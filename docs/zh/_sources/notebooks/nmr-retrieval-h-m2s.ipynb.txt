@@ -1119,7 +1119,7 @@
     "按任务指南配置环境和权重，在 benchmark runner 中选择本任务，即可评估自己的数据集。\n",
     "\n",
     "```bash\n",
-    "python -m openmolspec_bench run --workspace /path/to/OpenMolSpec \\\n",
+    "python -m openmolspec_bench run --workspace /path/to/MindSpec \\\n",
     "  --tasks nmr.retrieval.h.m2s --limit 8 --output results/nmr-retrieval-h-m2s.json\n",
     "```\n",
     "\n",
@@ -1171,7 +1171,7 @@
    "evidence_sha256": "7f1ed59fd44b34091e40b41794c852f2a79050bc7e5c9562e0ffff260f5506dc",
    "model_execution_enabled": false,
    "scope": "real_input_output_recomputed_diagnostics_and_scientific_figures",
-   "source_sha256": "a74338149b7a1df0538cd528e88f9c298688eaa521414b5304004412d512c284",
+   "source_sha256": "2c06f4ad8b619c1e2d1674938942ff651ff8359cbe352a7a91137d8fd33f97e4",
    "training_performed": false
   }
  },

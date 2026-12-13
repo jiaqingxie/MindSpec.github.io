@@ -1051,7 +1051,7 @@
     "Configure the runtime and weights following the task guide. Select this task in the benchmark runner to evaluate your dataset.\n",
     "\n",
     "```bash\n",
-    "python -m openmolspec_bench run --workspace /path/to/OpenMolSpec \\\n",
+    "python -m openmolspec_bench run --workspace /path/to/MindSpec \\\n",
     "  --tasks vibrational.retrieval --limit 8 --output results/vibrational-retrieval.json\n",
     "```\n",
     "\n",
@@ -1066,8 +1066,8 @@
     "\n",
     "## References\n",
     "\n",
-    "- OpenMolSpec contributors. openSpec models and benchmark training workflows. Source archive, v1.0 (2026). [Source](https://github.com/jiaqingxie/openmolspec-studio-frontend/tree/release/openmolspec-v1/documentation/assets/benchmarks)\n",
-    "- OpenMolSpec contributors. OpenMolSpec: Chemical spectroscopy datasets, models and learning workflows. Software release v1.0 (2026). [Source](https://github.com/jiaqingxie/openmolspec-studio-frontend/releases/tag/v1.0)\n",
+    "- MindSpec contributors. openSpec models and benchmark training workflows. Source archive, v1.0 (2026). [Source](https://github.com/jiaqingxie/openmolspec-studio-frontend/tree/release/openmolspec-v1/documentation/assets/benchmarks)\n",
+    "- MindSpec contributors. MindSpec: Chemical spectroscopy datasets, models and learning workflows. Software release v1.0 (2026). [Source](https://github.com/jiaqingxie/openmolspec-studio-frontend/releases/tag/v1.0)\n",
     "- Yuan, M., Zou, Z. & Hu, W. QMe14S, A Comprehensive and Efficient Spectral Dataset for Small Organic Molecules. arXiv:2501.18876 (2025). [Source](https://arxiv.org/abs/2501.18876)\n",
     "- Zou, Z., Zhang, Y., Liang, L., Wei, M., Leng, J., Jiang, J., Luo, Y. & Hu, W. A deep learning model for predicting selected organic molecular spectra. Nature Computational Science 3, 957–964 (2023). doi:10.1038/s43588-023-00550-y. [Source](https://www.nature.com/articles/s43588-023-00550-y)\n"
    ]
@@ -1104,7 +1104,7 @@
    "evidence_sha256": "6fe861d6c0785154830354764177a5737f8c4fd3e34cdb448e75024312aa386a",
    "model_execution_enabled": false,
    "scope": "real_input_output_recomputed_diagnostics_and_scientific_figures",
-   "source_sha256": "9185d5f5dfb78bae1f075a5c12c1f535b2b3f1981dd525e7f5209d4a33488295",
+   "source_sha256": "845193f76a67f66c1a6edcaffb209eeceaac167929d7a6ce2ad81b329613300a",
    "training_performed": false
   }
  },

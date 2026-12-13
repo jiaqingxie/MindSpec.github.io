@@ -139,7 +139,7 @@
       "}\n",
       "{\n",
       "  \"command\": [\n",
-      "    \"/mnt/shared-storage-user/xiejiaqing/OpenMolSpec/studio/.runtime/docs-sphinx/bin/python\",\n",
+      "    \"/mnt/shared-storage-user/xiejiaqing/MindSpec/studio/.runtime/docs-sphinx/bin/python\",\n",
       "    \"-m\",\n",
       "    \"spec2struct_fork.train\",\n",
       "    \"align\",\n",
@@ -254,7 +254,7 @@
     "## 参考文献\n",
     "\n",
     "- OpenDataLab. WanJuan MolSpectra, version 1.0.3. Experimental molecular spectroscopy dataset. [Source](https://opendatalab.com/)\n",
-    "- OpenMolSpec contributors. OpenMolSpec: Chemical spectroscopy datasets, models and learning workflows. Software release v1.0 (2026). [Source](https://github.com/jiaqingxie/openmolspec-studio-frontend/releases/tag/v1.0)\n"
+    "- MindSpec contributors. MindSpec: Chemical spectroscopy datasets, models and learning workflows. Software release v1.0 (2026). [Source](https://github.com/jiaqingxie/openmolspec-studio-frontend/releases/tag/v1.0)\n"
    ]
   }
  ],
@@ -293,7 +293,7 @@
    "evidence_sha256": "0d57a978fc3bde5d6071c886d095fc8f196a3c64338fbf2388bb2b3da28d6856",
    "model_execution_enabled": false,
    "scope": "real_input_output_recomputed_diagnostics_and_scientific_figures",
-   "source_sha256": "4e32d71506ce4ea445ff31bfe0cfafa8195bf22dc2fe2d3bc43f8e06cca0a4c2",
+   "source_sha256": "93a4311ad5917dfb3f03feb65f49c7855a5d816fcdf1eef85a919292f2d80327",
    "training_performed": false
   },
   "openmolspec_model_execution": false

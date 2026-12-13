@@ -70,7 +70,7 @@ MAE and RMSE are reported in ppm.
 [Notebook with executed figures](../notebooks/nmr-forward-11B.ipynb) · [Quick Start](../quickstart.md)
 
 ```bash
-python -m openmolspec_bench run --workspace /path/to/OpenMolSpec \
+python -m openmolspec_bench run --workspace /path/to/MindSpec \
   --tasks nmr.forward.11B --limit 8 --output results/nmr-forward-11B-new.json
 ```
 

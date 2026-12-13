@@ -1,10 +1,5 @@
 {
   "completed": true,
-  "active_tasks": 37,
-  "scientific_figures": 43,
-  "executed_tutorials": 90,
-  "cleaned_nmr_molecular_identities": 2678511,
-  "interactive_molecular_isomers": 2,
   "manual_html_pages": 382,
   "manual_languages": [
     "en",
@@ -12,13 +7,10 @@
   ],
   "dataset_preview_records": 131,
   "dataset_preview_views": 8,
-  "verified_online_workflows": 13,
-  "agent_demo": "recorded real API and MCP execution",
   "navigation": [
-    "Workspace",
+    "Web App",
+    "Capabilities",
     "Explore",
-    "Agent Harness",
-    "Benchmarks",
     "Documentation",
     "GitHub"
   ],
@@ -26,7 +18,6 @@
     "en",
     "zh-Hans"
   ],
-  "cdn_dependencies": false,
   "online_inference_requires_api": true,
   "target": "https://jiaqingxie.github.io/MindSpec.github.io/"
 }

@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IR and Raman data &mdash; OpenMolSpec v1.0</title>
+  <title>IR and Raman data &mdash; MindSpec v1.0</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
@@ -14,7 +14,7 @@
 
   
     <link rel="shortcut icon" href="../_static/mark.svg"/>
-    <link rel="canonical" href="https://openmolspec.readthedocs.io/en/latest/data/vibrational.html" />
+    <link rel="canonical" href="https://jiaqingxie.github.io/MindSpec.github.io/docs/data/vibrational.html" />
       <script src="../_static/jquery.js?v=5d32c60e"></script>
       <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="../_static/documentation_options.js?v=f2a433a1"></script>
@@ -38,7 +38,7 @@
           
           
           <a href="../index.html" class="icon icon-home">
-            OpenMolSpec
+            MindSpec
               <img src="../_static/openmolspec-dark.svg" class="logo" alt="Logo"/>
           </a>
 <div role="search">
@@ -60,7 +60,7 @@
 <li class="toctree-l2"><a class="reference internal" href="ms.html">Mass spectrometry data</a></li>
 <li class="toctree-l2 current"><a class="current reference internal" href="#">IR and Raman data</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="#experimental-spectra">Experimental spectra</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#openmolspec-computed-test-view">OpenMolSpec computed test view</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#mindspec-computed-test-view">MindSpec computed test view</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#qme14s">QMe14S</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#references">References</a></li>
 </ul>
@@ -68,7 +68,7 @@
 <li class="toctree-l2"><a class="reference internal" href="multimodal.html">Multimodal data</a></li>
 <li class="toctree-l2"><a class="reference internal" href="splits.html">Dataset splits</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comparison.html">Experimental corpus comparison</a></li>
-<li class="toctree-l2"><a class="reference internal" href="index.html#openmolspec-experimental-collection">OpenMolSpec experimental collection</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#mindspec-experimental-collection">MindSpec experimental collection</a></li>
 <li class="toctree-l2"><a class="reference internal" href="index.html#external-experimental-resources">External experimental resources</a></li>
 <li class="toctree-l2"><a class="reference internal" href="index.html#computed-spectra">Computed spectra</a></li>
 <li class="toctree-l2"><a class="reference internal" href="index.html#load-a-dataset">Load a dataset</a></li>
@@ -96,7 +96,7 @@
 
     <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
-          <a href="../index.html">OpenMolSpec</a>
+          <a href="../index.html">MindSpec</a>
       </nav>
 
       <div class="wy-nav-content">
@@ -150,8 +150,8 @@
 </pre></div>
 </div>
 </section>
-<section id="openmolspec-computed-test-view">
-<h2>OpenMolSpec computed test view<a class="headerlink" href="#openmolspec-computed-test-view" title="Link to this heading"></a></h2>
+<section id="mindspec-computed-test-view">
+<h2>MindSpec computed test view<a class="headerlink" href="#mindspec-computed-test-view" title="Link to this heading"></a></h2>
 <p>The openSpec test view contains 20,390 records. Each record provides IR and Raman arrays with 1,024 intensities on a 400–4,000 cm⁻¹ axis, a molecular structure and property targets. H/C shifts retain the checkpoint reference identifier. The HOMO–LUMO gap is stored in Hartree in the LMDB; multiply once by 27.211386245988 to obtain eV. <code class="docutils literal notranslate"><span class="pre">GapModel.predict</span></code> returns eV.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">openmolspec.dataset</span><span class="w"> </span><span class="kn">import</span> <span class="n">molspectra</span>
 
@@ -171,7 +171,7 @@
 <li><p>OpenDataLab. WanJuan MolSpectra, version 1.0.3. Experimental molecular spectroscopy dataset. <a class="reference external" href="https://opendatalab.com/">Source</a></p></li>
 <li><p>Yuan, M., Zou, Z. &amp; Hu, W. QMe14S, A Comprehensive and Efficient Spectral Dataset for Small Organic Molecules. arXiv:2501.18876 (2025). <a class="reference external" href="https://arxiv.org/abs/2501.18876">Source</a></p></li>
 <li><p>Zou, Z., Zhang, Y., Liang, L., Wei, M., Leng, J., Jiang, J., Luo, Y. &amp; Hu, W. A deep learning model for predicting selected organic molecular spectra. Nature Computational Science 3, 957–964 (2023). doi:10.1038/s43588-023-00550-y. <a class="reference external" href="https://www.nature.com/articles/s43588-023-00550-y">Source</a></p></li>
-<li><p>OpenMolSpec contributors. OpenMolSpec: Chemical spectroscopy datasets, models and learning workflows. Software release v1.0 (2026). <a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/releases/tag/v1.0">Source</a></p></li>
+<li><p>MindSpec contributors. MindSpec: Chemical spectroscopy datasets, models and learning workflows. Software release v1.0 (2026). <a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/releases/tag/v1.0">Source</a></p></li>
 </ul>
 </section>
 </section>
@@ -188,7 +188,7 @@
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright 2026, OpenMolSpec contributors.</p>
+    <p>&#169; Copyright 2026, MindSpec contributors.</p>
   </div>
 
   Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a

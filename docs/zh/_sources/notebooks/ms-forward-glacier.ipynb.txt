@@ -1756,7 +1756,7 @@
     "按任务指南配置环境和权重，在 benchmark runner 中选择本任务，即可评估自己的数据集。\n",
     "\n",
     "```bash\n",
-    "python -m openmolspec_bench run --workspace /path/to/OpenMolSpec \\\n",
+    "python -m openmolspec_bench run --workspace /path/to/MindSpec \\\n",
     "  --tasks ms.forward.glacier --limit 8 --output results/ms-forward-glacier.json\n",
     "```\n",
     "\n",
@@ -1807,7 +1807,7 @@
    "evidence_sha256": "efe08d93119877b1c61787f202fc7b7f490166ed11b96a9e9e18c39608df3075",
    "model_execution_enabled": false,
    "scope": "real_input_output_recomputed_diagnostics_and_scientific_figures",
-   "source_sha256": "5ed0dafa920884bba44dc56125506adfa94d7a789f346a64181b6c83505fb91f",
+   "source_sha256": "927db60ed3198f3c0a7ea67214c2b2534c6fa0b6fcb445289aa40cd242b7e4b4",
    "training_performed": false
   }
  },

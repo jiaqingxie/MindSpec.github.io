@@ -672,7 +672,7 @@
     "按任务指南配置环境和权重，在 benchmark runner 中选择本任务，即可评估自己的数据集。\n",
     "\n",
     "```bash\n",
-    "python -m openmolspec_bench run --workspace /path/to/OpenMolSpec \\\n",
+    "python -m openmolspec_bench run --workspace /path/to/MindSpec \\\n",
     "  --tasks nmr.forward.31P --fp-inference-root /path/to/frozen-fp --allow-cross-domain-diagnostic --limit 8 --output results/nmr-forward-31P.json\n",
     "```\n",
     "\n",
@@ -723,7 +723,7 @@
    "evidence_sha256": "2c974cd54e2dbebe810906464f6787d5411129876d989a2dea13d0c4f6d105e3",
    "model_execution_enabled": false,
    "scope": "real_input_output_recomputed_diagnostics_and_scientific_figures",
-   "source_sha256": "742f8b97bbdb2187702a0af08f4af7898f2cb2a58dbe2c1ff7ba763ea7045b22",
+   "source_sha256": "675357b9dc24b554e0136c4e346d8d1fad52db09988812e370a80a3a16a39d95",
    "training_performed": false
   }
  },

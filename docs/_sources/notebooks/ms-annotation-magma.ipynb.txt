@@ -1444,7 +1444,7 @@
     "Configure the runtime and weights following the task guide. Select this task in the benchmark runner to evaluate your dataset.\n",
     "\n",
     "```bash\n",
-    "python -m openmolspec_bench run --workspace /path/to/OpenMolSpec \\\n",
+    "python -m openmolspec_bench run --workspace /path/to/MindSpec \\\n",
     "  --tasks ms.annotation.magma --limit 8 --output results/ms-annotation-magma.json\n",
     "```\n",
     "\n",
@@ -1495,7 +1495,7 @@
    "evidence_sha256": "03ac9524db33e1c9723e95d15207cdafd1266e5cea1966d26ffcd4a1dcaf6197",
    "model_execution_enabled": false,
    "scope": "real_input_output_recomputed_diagnostics_and_scientific_figures",
-   "source_sha256": "082812f45372aad6aca05cf2c2872ddd104ae178a9b9cc1e1ffcb0d25a153830",
+   "source_sha256": "f734d42f94b88b5b15f8064c51f1c63ca4c7251cf1a5e79b00e07e7b1fba5575",
    "training_performed": false
   }
  },

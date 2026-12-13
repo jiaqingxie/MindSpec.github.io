@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Python SDK &mdash; OpenMolSpec v1.0</title>
+  <title>Python SDK &mdash; MindSpec v1.0</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
@@ -14,7 +14,7 @@
 
   
     <link rel="shortcut icon" href="_static/mark.svg"/>
-    <link rel="canonical" href="https://openmolspec.readthedocs.io/en/latest/zh/api.html" />
+    <link rel="canonical" href="https://jiaqingxie.github.io/MindSpec.github.io/docs/zh/api.html" />
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="_static/documentation_options.js?v=f115507d"></script>
@@ -39,7 +39,7 @@
           
           
           <a href="index.html" class="icon icon-home">
-            OpenMolSpec
+            MindSpec
               <img src="_static/openmolspec-dark.svg" class="logo" alt="Logo"/>
           </a>
 <div role="search">
@@ -92,7 +92,7 @@
 
     <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
-          <a href="index.html">OpenMolSpec</a>
+          <a href="index.html">MindSpec</a>
       </nav>
 
       <div class="wy-nav-content">
@@ -114,7 +114,7 @@
   
   <section class="tex2jax_ignore mathjax_ignore" id="python-sdk">
 <h1>Python SDK<a class="headerlink" href="#python-sdk" title="Link to this heading"></a></h1>
-<p>OpenMolSpec 提供流式数据集、谱学模型类、训练计划和评测入口。本节介绍这些接口如何配合使用。安装与首次预测步骤见<a class="reference internal" href="quickstart.html"><span class="std std-doc">快速开始</span></a>。</p>
+<p>MindSpec 提供流式数据集、谱学模型类、训练计划和评测入口。本节介绍这些接口如何配合使用。安装与首次预测步骤见<a class="reference internal" href="quickstart.html"><span class="std std-doc">快速开始</span></a>。</p>
 <section id="id1">
 <h2>数据集对象<a class="headerlink" href="#id1" title="Link to this heading"></a></h2>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">openmolspec.dataset</span><span class="w"> </span><span class="kn">import</span> <span class="n">molspectra</span><span class="p">,</span> <span class="n">list_datasets</span>
@@ -264,7 +264,7 @@
 </tr>
 </tbody>
 </table>
-<p>通过 <code class="docutils literal notranslate"><span class="pre">python=</span></code> 指定各模型的依赖环境，使 OpenMolSpec 客户端可以调用安装了作者实现及权重的解释器。</p>
+<p>通过 <code class="docutils literal notranslate"><span class="pre">python=</span></code> 指定各模型的依赖环境，使 MindSpec 客户端可以调用安装了作者实现及权重的解释器。</p>
 <section id="nmrnet">
 <h3>NMRNet<a class="headerlink" href="#nmrnet" title="Link to this heading"></a></h3>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">openmolspec.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">NMRNet</span>
@@ -348,7 +348,7 @@
 <span class="kn">from</span><span class="w"> </span><span class="nn">openmolspec.benchmark</span><span class="w"> </span><span class="kn">import</span> <span class="n">Benchmark</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="n">list_tasks</span><span class="p">(</span><span class="n">group</span><span class="o">=</span><span class="s2">"nmr"</span><span class="p">))</span>
-<span class="n">benchmark</span> <span class="o">=</span> <span class="n">Benchmark</span><span class="p">(</span><span class="n">workspace</span><span class="o">=</span><span class="s2">"/path/to/OpenMolSpec"</span><span class="p">,</span>
+<span class="n">benchmark</span> <span class="o">=</span> <span class="n">Benchmark</span><span class="p">(</span><span class="n">workspace</span><span class="o">=</span><span class="s2">"/path/to/MindSpec"</span><span class="p">,</span>
     <span class="n">python</span><span class="o">=</span><span class="s2">"/path/to/nmr-env/bin/python"</span><span class="p">,</span> <span class="n">alignment_checkpoint</span><span class="o">=</span><span class="s2">"alignment.pt"</span><span class="p">,</span> <span class="n">nmr_python</span><span class="o">=</span><span class="s2">"/path/to/nmr-env/bin/python"</span><span class="p">)</span>
 <span class="n">report</span> <span class="o">=</span> <span class="n">benchmark</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="s2">"nmr.retrieval.hc.s2m"</span><span class="p">,</span> <span class="n">datasets</span><span class="o">=</span><span class="p">[</span><span class="s2">"nmrspec_test"</span><span class="p">],</span>
     <span class="n">limit</span><span class="o">=</span><span class="mi">64</span><span class="p">,</span> <span class="n">output</span><span class="o">=</span><span class="s2">"results/my-retrieval.json"</span><span class="p">)</span>
@@ -359,10 +359,10 @@
 <section id="id8">
 <h2>参考文献<a class="headerlink" href="#id8" title="Link to this heading"></a></h2>
 <ul class="simple">
-<li><p>OpenMolSpec contributors. OpenMolSpec: Chemical spectroscopy datasets, models and learning workflows. Software release v1.0 (2026). <a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/releases/tag/v1.0">Source</a></p></li>
+<li><p>MindSpec contributors. MindSpec: Chemical spectroscopy datasets, models and learning workflows. Software release v1.0 (2026). <a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/releases/tag/v1.0">Source</a></p></li>
 <li><p>Xu, F., Guo, W., Wang, F., Yao, L., Wang, H., Tang, F., Gao, Z., Zhang, L., E, W., Tian, Z.-Q., et al. Toward a unified benchmark and framework for deep learning-based prediction of nuclear magnetic resonance chemical shifts. Nature Computational Science 5, 292–300 (2025). doi:10.1038/s43588-025-00783-z. <a class="reference external" href="https://doi.org/10.1038/s43588-025-00783-z">Source</a></p></li>
 <li><p>Yang, L., Yang, Z., Xie, J., Wang, Y., Gao, B., Fu, T., Wei, X., Sun, J., Wu, J., He, C., Li, Y. &amp; Gu, Q. NMRTrans: Structure Elucidation from Experimental NMR Spectra via Set Transformers. arXiv:2602.10158 (2026). <a class="reference external" href="https://arxiv.org/abs/2602.10158">Source</a></p></li>
-<li><p>OpenMolSpec contributors. openSpec models and benchmark training workflows. Source archive, v1.0 (2026). <a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/tree/release/openmolspec-v1/documentation/assets/benchmarks">Source</a></p></li>
+<li><p>MindSpec contributors. openSpec models and benchmark training workflows. Source archive, v1.0 (2026). <a class="reference external" href="https://github.com/jiaqingxie/openmolspec-studio-frontend/tree/release/openmolspec-v1/documentation/assets/benchmarks">Source</a></p></li>
 <li><p>Wang, R.-X., Wang, R. &amp; Coley, C. W. GLACIER: Rethinking Mass Spectrum Prediction as an Object Detection Problem. NeurIPS 2026. arXiv:2606.29161 (2026). <a class="reference external" href="https://arxiv.org/abs/2606.29161">Source</a></p></li>
 <li><p>Wang, R., Manjrekar, M., Mahjour, B., Avila-Pacheco, J., et al. Neural Spectral Prediction for Structure Elucidation with Tandem Mass Spectrometry. bioRxiv (2025). doi:10.1101/2025.05.28.656653. <a class="reference external" href="https://doi.org/10.1101/2025.05.28.656653">Source</a></p></li>
 <li><p>NMRInversions.jl contributors. NMRInversions.jl: inversion of NMR relaxation and diffusion measurements. Software and theory documentation. Accessed 18 November 2026. <a class="reference external" href="https://github.com/aris-mav/NMRInversions.jl">Source</a></p></li>
@@ -382,7 +382,7 @@
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; 版权所有 2026, OpenMolSpec contributors。</p>
+    <p>&#169; 版权所有 2026, MindSpec contributors。</p>
   </div>
 
   利用 <a href="https://www.sphinx-doc.org/">Sphinx</a> 构建，使用的 

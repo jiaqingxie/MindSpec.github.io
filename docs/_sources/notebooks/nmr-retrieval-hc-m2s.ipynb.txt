@@ -1086,7 +1086,7 @@
     "Configure the runtime and weights following the task guide. Select this task in the benchmark runner to evaluate your dataset.\n",
     "\n",
     "```bash\n",
-    "python -m openmolspec_bench run --workspace /path/to/OpenMolSpec \\\n",
+    "python -m openmolspec_bench run --workspace /path/to/MindSpec \\\n",
     "  --tasks nmr.retrieval.hc.m2s --limit 8 --output results/nmr-retrieval-hc-m2s.json\n",
     "```\n",
     "\n",
@@ -1138,7 +1138,7 @@
    "evidence_sha256": "d83e8a353e071e478ae9316e82cb089a2a9c5d6493b7a335d91a970e2483c203",
    "model_execution_enabled": false,
    "scope": "real_input_output_recomputed_diagnostics_and_scientific_figures",
-   "source_sha256": "77680dff131c1f4c6ed64cf3f9de75816716a3a965001c24788418281b6ee2f9",
+   "source_sha256": "f3894f4ae8b8b4831a1fbf685fd7eae7c0542632679584fc07a3ff8e0b5d8318",
    "training_performed": false
   }
  },

@@ -615,7 +615,7 @@
     "Configure the runtime and weights following the task guide. Select this task in the benchmark runner to evaluate your dataset.\n",
     "\n",
     "```bash\n",
-    "python -m openmolspec_bench run --workspace /path/to/OpenMolSpec \\\n",
+    "python -m openmolspec_bench run --workspace /path/to/MindSpec \\\n",
     "  --tasks nmr.forward.1H --limit 8 --output results/nmr-forward-1H.json\n",
     "```\n",
     "\n",
@@ -666,7 +666,7 @@
    "evidence_sha256": "66ccabe81054c8194d9571a802e48b190dd4155d65efded6b6b6a7f901334101",
    "model_execution_enabled": false,
    "scope": "real_input_output_recomputed_diagnostics_and_scientific_figures",
-   "source_sha256": "a9f651cd7c9b643e0f9433b723c8467943832b64006c4d11e93027e6c7cceb49",
+   "source_sha256": "f2f085156ca996d4e28fb8652451618c3840c5d464300ff7250a1f06f2f7eb11",
    "training_performed": false
   }
  },

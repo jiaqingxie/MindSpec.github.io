@@ -1,4 +1,4 @@
-# OpenMolSpec
+# MindSpec
 
 ```{toctree}
 :hidden:
@@ -23,11 +23,11 @@ citations
 
 Chemical spectroscopy and deep learning
 
-OpenMolSpec is a Python library for working with molecular spectra. Load experimental and computed datasets, predict spectra and molecular properties, identify structures, and train models with your own data. It supports NMR, mass spectrometry, infrared and Raman spectroscopy.
+MindSpec is a Python library for working with molecular spectra. Load experimental and computed datasets, predict spectra and molecular properties, identify structures, and train models with your own data. It supports NMR, mass spectrometry, infrared and Raman spectroscopy.
 
 ## Getting started
 
-Follow the [Quick start](quickstart.md) to install OpenMolSpec and work through data loading, prediction and training. The [tutorials](notebooks/index.md) explain each step with code, outputs and figures.
+Follow the [Quick start](quickstart.md) to install MindSpec and work through data loading, prediction and training. The [tutorials](notebooks/index.md) explain each step with code, outputs and figures.
 
 ```python
 from openmolspec.dataset import molspectra

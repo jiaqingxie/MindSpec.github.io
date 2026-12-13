@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Inversion &mdash; OpenMolSpec v1.0</title>
+  <title>Inversion &mdash; MindSpec v1.0</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
@@ -14,7 +14,7 @@
 
   
     <link rel="shortcut icon" href="../_static/mark.svg"/>
-    <link rel="canonical" href="https://openmolspec.readthedocs.io/en/latest/inversion/index.html" />
+    <link rel="canonical" href="https://jiaqingxie.github.io/MindSpec.github.io/docs/inversion/index.html" />
       <script src="../_static/jquery.js?v=5d32c60e"></script>
       <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="../_static/documentation_options.js?v=f2a433a1"></script>
@@ -40,7 +40,7 @@
           
           
           <a href="../index.html" class="icon icon-home">
-            OpenMolSpec
+            MindSpec
               <img src="../_static/openmolspec-dark.svg" class="logo" alt="Logo"/>
           </a>
 <div role="search">
@@ -86,7 +86,7 @@
 
     <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
-          <a href="../index.html">OpenMolSpec</a>
+          <a href="../index.html">MindSpec</a>
       </nav>
 
       <div class="wy-nav-content">
@@ -108,7 +108,7 @@
   
   <section class="tex2jax_ignore mathjax_ignore" id="inversion">
 <h1>Inversion<a class="headerlink" href="#inversion" title="Link to this heading"></a></h1>
-<p>NMR inversion estimates relaxation-time or diffusion-coefficient distributions from time-domain measurements. This section integrates the mathematical concepts described in <a class="reference external" href="https://aris-mav.github.io/NMRInversions.jl/stable/theory/">NMRInversions.jl</a> into the OpenMolSpec workflow. The upstream Julia package offers additional algorithms and 2D functionality; the Python API below implements nonnegative quadratic regularization for 1D data.</p>
+<p>NMR inversion estimates relaxation-time or diffusion-coefficient distributions from time-domain measurements. This section integrates the mathematical concepts described in <a class="reference external" href="https://aris-mav.github.io/NMRInversions.jl/stable/theory/">NMRInversions.jl</a> into the MindSpec workflow. The upstream Julia package offers additional algorithms and 2D functionality; the Python API below implements nonnegative quadratic regularization for 1D data.</p>
 <section id="choose-the-kernel">
 <h2>Choose the kernel<a class="headerlink" href="#choose-the-kernel" title="Link to this heading"></a></h2>
 <table class="docutils align-default">
@@ -167,7 +167,7 @@
 <section id="parameter-selection-and-alternatives">
 <h2>Parameter selection and alternatives<a class="headerlink" href="#parameter-selection-and-alternatives" title="Link to this heading"></a></h2>
 <p>Inspect reconstruction, residual structure, distribution stability and sensitivity to alpha/grid. GCV, L-curves and discrepancy criteria are alternative selection strategies. The current Python API accepts alpha explicitly. Sparse L1 regularization and multi-exponential nonlinear fitting make different assumptions; consult the upstream package for its available solvers and automatic selection procedures.</p>
-<p>Run the <a class="reference internal" href="../notebooks/theory-nmr-inversion.html"><span class="std std-doc">simulated inversion tutorial</span></a> to see known components, noisy observations and reconstructed distributions. For <a class="reference external" href="https://aris-mav.github.io/NMRInversions.jl/stable/python/">the upstream Python/Julia integration</a>, follow its installation instructions and API rather than treating OpenMolSpec as an identical implementation.</p>
+<p>Run the <a class="reference internal" href="../notebooks/theory-nmr-inversion.html"><span class="std std-doc">simulated inversion tutorial</span></a> to see known components, noisy observations and reconstructed distributions. For <a class="reference external" href="https://aris-mav.github.io/NMRInversions.jl/stable/python/">the upstream Python/Julia integration</a>, follow its installation instructions and API rather than treating MindSpec as an identical implementation.</p>
 </section>
 <section id="references">
 <h2>References<a class="headerlink" href="#references" title="Link to this heading"></a></h2>
@@ -190,7 +190,7 @@
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright 2026, OpenMolSpec contributors.</p>
+    <p>&#169; Copyright 2026, MindSpec contributors.</p>
   </div>
 
   Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a

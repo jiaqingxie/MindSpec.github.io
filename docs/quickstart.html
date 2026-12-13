@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Quick start &mdash; OpenMolSpec v1.0</title>
+  <title>Quick start &mdash; MindSpec v1.0</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
@@ -14,7 +14,7 @@
 
   
     <link rel="shortcut icon" href="_static/mark.svg"/>
-    <link rel="canonical" href="https://openmolspec.readthedocs.io/en/latest/quickstart.html" />
+    <link rel="canonical" href="https://jiaqingxie.github.io/MindSpec.github.io/docs/quickstart.html" />
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="_static/documentation_options.js?v=f2a433a1"></script>
@@ -25,7 +25,7 @@
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
     <link rel="next" title="Data" href="data/index.html" />
-    <link rel="prev" title="OpenMolSpec" href="index.html" /> 
+    <link rel="prev" title="MindSpec" href="index.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -38,7 +38,7 @@
           
           
           <a href="index.html" class="icon icon-home">
-            OpenMolSpec
+            MindSpec
               <img src="_static/openmolspec-dark.svg" class="logo" alt="Logo"/>
           </a>
 <div role="search">
@@ -55,7 +55,8 @@
         </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
               <ul class="current">
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Quick start</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="#install-openmolspec">1. Install OpenMolSpec</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#use-the-website">Use the website</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#install-mindspec">1. Install MindSpec</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#read-your-first-spectrum">2. Read your first spectrum</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#load-a-complete-dataset">3. Load a complete dataset</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#predict-chemical-shifts">4. Predict chemical shifts</a></li>
@@ -86,7 +87,7 @@
 
     <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
-          <a href="index.html">OpenMolSpec</a>
+          <a href="index.html">MindSpec</a>
       </nav>
 
       <div class="wy-nav-content">
@@ -109,11 +110,16 @@
   <section class="tex2jax_ignore mathjax_ignore" id="quick-start">
 <h1>Quick start<a class="headerlink" href="#quick-start" title="Link to this heading"></a></h1>
 <p>This tutorial takes you from installation to loading an NMR record, predicting chemical shifts and training a model with your own data. Run the commands from the cloned repository so the example files are available.</p>
-<section id="install-openmolspec">
-<h2>1. Install OpenMolSpec<a class="headerlink" href="#install-openmolspec" title="Link to this heading"></a></h2>
+<section id="use-the-website">
+<h2>Use the website<a class="headerlink" href="#use-the-website" title="Link to this heading"></a></h2>
+<p>Open the <a class="reference external" href="https://jiaqingxie.github.io/MindSpec.github.io/app/">workspace</a> to choose a task and inspect its inputs and outputs. The <a class="reference external" href="https://jiaqingxie.github.io/MindSpec.github.io/#introduction">sucrose example</a> loads 11 measured (¹³C, ¹H) HSQC pairs from BMRB bmse000119 in D₂O. Its ¹H and ¹³C traces come from the same sample.</p>
+<p>In <a class="reference external" href="https://jiaqingxie.github.io/MindSpec.github.io/#dataset">Explore</a>, choose a spectrum type and enter SMILES. An exact structure match returns experimental records with provenance. An available predictor handles missing NMR, IR or Raman records. For MS/MS prediction, specify acquisition conditions in the workspace. Browse the paired examples for site-based NMR R² and peak matching. Use the workspace to ask questions in English or Chinese.</p>
+</section>
+<section id="install-mindspec">
+<h2>1. Install MindSpec<a class="headerlink" href="#install-mindspec" title="Link to this heading"></a></h2>
 <p>Use Python 3.10 or newer. Create an environment and install the package with data-format and plotting dependencies.</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>--branch<span class="w"> </span>release/openmolspec-v1<span class="w"> </span>https://github.com/jiaqingxie/openmolspec-studio-frontend.git
-<span class="nb">cd</span><span class="w"> </span>openmolspec-studio-frontend
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>--branch<span class="w"> </span>release/openmolspec-v1<span class="w"> </span>https://github.com/jiaqingxie/openmolspec-studio-frontend.git<span class="w"> </span>MindSpec
+<span class="nb">cd</span><span class="w"> </span>MindSpec
 python3<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>.venv
 <span class="nb">source</span><span class="w"> </span>.venv/bin/activate
 python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>--upgrade<span class="w"> </span>pip
@@ -223,14 +229,14 @@ python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </sp
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="index.html" class="btn btn-neutral float-left" title="OpenMolSpec" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="index.html" class="btn btn-neutral float-left" title="MindSpec" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
         <a href="data/index.html" class="btn btn-neutral float-right" title="Data" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright 2026, OpenMolSpec contributors.</p>
+    <p>&#169; Copyright 2026, MindSpec contributors.</p>
   </div>
 
   Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
